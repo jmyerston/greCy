@@ -5,7 +5,7 @@ from spacy.util import registry
 
 @registry.misc("greCy.load_lookup_table.v1")
 def load_lookup_table(path: str) -> Lookups:
-    data = srsly.read_json(path)
+    data = srsly.read_gzip_json(path) if str(path).endswith(".gz") else srsly.read_json(path)
     lookups = Lookups()
     lookups.add_table("lemma_lookup", data)
     return lookups
