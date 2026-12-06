@@ -27,6 +27,8 @@ def load_norm_table(path: str) -> Lookups:
 #   lemma_rules_groups {"propn": [[rule_set, [Feat=Val,...]], ...]}  most specific first
 #   lemma_rules        {rule_set: [[old_suffix, new_suffix], ...]}
 #   lemma_propn_gender {name: "m" | "f" | "fm"}               optional, breaks ties
+#   lemma_propn_redirect {name: name}                         optional, lemma convention: a name
+#                       spelled otherwise in the convention (Ionic Πυθαγόρης -> Attic Πυθαγόρας)
 # Data: data/lookup_normalization/grc_propn_rule_tables.json
 #       (scripts/lemma_lookup/convert_propn_tables.py)
 # ---------------------------------------------------------------------------------------------
@@ -100,7 +102,7 @@ class GreekPropnLemmatizer(Lemmatizer):
     @classmethod
     def get_lookups_config(cls, mode: str):
         if mode == "rule":
-            return (_PROPN_TABLES, ["lemma_propn_gender"])
+            return (_PROPN_TABLES, ["lemma_propn_gender", "lemma_propn_redirect"])
         return super().get_lookups_config(mode)
 
     def _prepare(self):
@@ -117,6 +119,8 @@ class GreekPropnLemmatizer(Lemmatizer):
         self._exc = self.lookups.get_table("lemma_exc", {}).get("propn", {})
         self._gender = (self.lookups.get_table("lemma_propn_gender", {})
                         if self.lookups.has_table("lemma_propn_gender") else {})
+        self._redirect = (dict(self.lookups.get_table("lemma_propn_redirect", {}))
+                          if self.lookups.has_table("lemma_propn_redirect") else {})
 
     def _tables(self):
         if self._folded is None:
@@ -145,10 +149,12 @@ class GreekPropnLemmatizer(Lemmatizer):
                 continue
             lemma = token.lemma_
             if lemma and lemma[:1].isupper() and lemma != token.text:
-                continue  # the treebank (lookup) already has a name for this form
+                # the treebank (lookup) already has a name for this form; only its spelling may change
+                token.lemma_ = self._redirect.get(lemma, lemma)
+                continue
             new = self.lemmatize(token)
             if new:
-                token.lemma_ = new[0]
+                token.lemma_ = self._redirect.get(new[0], new[0])
             elif lemma and lemma[:1].islower():
                 token.lemma_ = lemma[:1].upper() + lemma[1:]
             elif _GRAVE in _ud.normalize("NFD", token.lemma_ or token.text):

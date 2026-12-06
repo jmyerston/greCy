@@ -94,6 +94,7 @@ def main() -> None:
     ap.add_argument("--canonical", required=True, help="folder holding greCy-tools canonical.py")
     ap.add_argument("--lookup", help="lemma table: {form: lemma} or POS table with a 'form' part")
     ap.add_argument("--out", required=True)
+    ap.add_argument("--redirect", help="TSV with columns name, attic: the convention's spelling of a name")
     ap.add_argument("--exc-min", type=int, default=2)
     ap.add_argument("--exc-share", type=float, default=0.9)
     ap.add_argument("--no-learned-exc", action="store_true")
@@ -164,8 +165,19 @@ def main() -> None:
         lemma_rules[name] = by_key[k]
         groups.append([name, [f"{f}={v}" for f, v in zip(FEATS, k) if v]])
     exc = {f: [lem] for lem, fs in HAND_EXC.items() for f in fs.split()}
+    redirect = {}
+    if a.redirect:
+        for line in open(a.redirect, encoding="utf-8").read().splitlines()[1:]:
+            if line.strip():
+                src, dst = line.split("\t")[:2]
+                redirect[nfc(src)] = nfc(dst)
+        for dst in redirect.values():
+            if dst not in index:
+                index.append(dst)
     out = {"lemma_index": {"propn": index}, "lemma_exc": {"propn": exc}, "lemma_rules": lemma_rules,
            "lemma_rules_groups": {"propn": groups}, "lemma_propn_gender": gender}
+    if redirect:
+        out["lemma_propn_redirect"] = redirect
     if not a.no_learned_exc:
         learned = learn_exceptions(out, a, canon)
         for f, lem in learned.items():
