@@ -6,7 +6,7 @@ spec = importlib.util.spec_from_file_location("cf", str(__import__("pathlib").Pa
 cf = importlib.util.module_from_spec(spec); spec.loader.exec_module(cf)
 
 model, pkl, train_conllu = sys.argv[1:4]
-pkgdir = glob.glob(str(__import__("pathlib").Path(importlib.import_module(model).__file__).parent / f"{model}-*/"))[0]
+pkgdir = glob.glob(str(__import__("pathlib").Path(importlib.util.find_spec(model).origin).parent / f"{model}-*"))[0] + "/"
 N = lambda s: ud.normalize("NFC", s)
 
 # training forms and a leak-free form->lemma table built from the training set only
