@@ -38,12 +38,17 @@ from spacy.pipeline import Lemmatizer
 from spacy.tokens import Doc, Token
 
 _APOS = chr(0x2BC)
+_GRAVE, _ACUTE = chr(0x300), chr(0x301)
 _PROPN_TABLES = ["lemma_rules", "lemma_rules_groups", "lemma_index", "lemma_exc"]
 
 
 def _fold(s: str) -> str:
     """Drop diacritics and the apostrophe, keep case, fold final sigma (as canonical.fold)."""
     return "".join(c for c in _ud.normalize("NFD", s) if not _ud.combining(c)).replace("ς", "σ").replace(_APOS, "")
+
+
+def _acute(s: str) -> str:
+    return _ud.normalize("NFC", _ud.normalize("NFD", s).replace(_GRAVE, _ACUTE))
 
 
 @registry.misc("greCy.load_propn_rule_tables.v1")
@@ -73,8 +78,9 @@ class GreekPropnLemmatizer(Lemmatizer):
     """
 
     def __init__(self, vocab, model=None, name: str = "propn_lemmatizer", *, mode: str = "rule",
-                 overwrite: bool = False, scorer=None):
+                 overwrite: bool = False, scorer=None, backoff: bool = True):
         super().__init__(vocab, model, name, mode=mode, overwrite=overwrite, scorer=scorer)
+        self.backoff = backoff
         self._folded = None
 
     @classmethod
@@ -131,6 +137,9 @@ class GreekPropnLemmatizer(Lemmatizer):
                 token.lemma_ = new[0]
             elif lemma and lemma[:1].islower():
                 token.lemma_ = lemma[:1].upper() + lemma[1:]
+            elif _GRAVE in _ud.normalize("NFD", token.lemma_ or token.text):
+                # an unknown name stays as it is, but a lemma takes no grave (Ἰσμαὴλ -> Ἰσμαήλ)
+                token.lemma_ = _acute(token.lemma_ or token.text)
         return doc
 
     def rule_lemmatize(self, token: Token) -> list:
@@ -157,11 +166,14 @@ class GreekPropnLemmatizer(Lemmatizer):
         feats = set(str(f) for f in token.morph)
         groups = [rules for need, rules in self._groups if need <= feats]
         cands = []
-        for j in range(len(a)):  # longest matching suffix first
+        # longest matching suffix first. With backoff (spaCy's own behaviour: matching rules are
+        # tried until one gives a known name), shorter suffixes are tried when the longer ones
+        # give no known name (Ξέρξου: -ξου -> Ξέρξος is unknown, -ου -> Ξέρξης is known).
+        for j in range(len(a)):
             for rules in groups:
                 for new in rules.get(a[j:], ()):
                     cands.append(a[:j] + new)
-            if cands:
+            if cands and (not self.backoff or any(c in self._folded for c in cands)):
                 break
         cands.append(a)
         gender = {"Masc": "m", "Fem": "f"}.get(",".join(token.morph.get("Gender")), "")
@@ -176,12 +188,13 @@ class GreekPropnLemmatizer(Lemmatizer):
     "grecy_propn_rule_lemmatizer",
     assigns=["token.lemma"],
     requires=["token.pos", "token.morph", "token.lemma"],
-    default_config={"model": None, "mode": "rule", "overwrite": False,
+    default_config={"model": None, "mode": "rule", "overwrite": False, "backoff": True,
                     "scorer": {"@scorers": "spacy.lemmatizer_scorer.v1"}},
 )
 def make_propn_rule_lemmatizer(nlp: Language, model, name: str, mode: str, overwrite: bool,
-                               scorer: Optional[Callable]):
-    return GreekPropnLemmatizer(nlp.vocab, model, name, mode=mode, overwrite=overwrite, scorer=scorer)
+                               backoff: bool, scorer: Optional[Callable]):
+    return GreekPropnLemmatizer(nlp.vocab, model, name, mode=mode, overwrite=overwrite, scorer=scorer,
+                                backoff=backoff)
 
 
 # ---------------------------------------------------------------------------------------------
