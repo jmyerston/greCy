@@ -20,16 +20,25 @@ def load_norm_table(path: str) -> Lookups:
 
 
 # ---------------------------------------------------------------------------------------------
-# Proper-noun lemmatizer: lookup first, learned suffix rules as fallback for PROPN tokens.
-# Data: data/lookup_normalization/grc_propn_lemmatizer.json (scripts/lemma_lookup/build_propn_tables.py)
+# Proper-noun lemmatizer: spaCy's rule-based lemmatizer (mode "rule"), with Greek adjustments.
+# Tables follow the layout of spaCy's Spanish rule lemmatizer, all keyed by "propn" only:
+#   lemma_index        {"propn": [names]}                    known names (LGPN etc.)
+#   lemma_exc          {"propn": {form: [lemma, ...]}}        irregular forms
+#   lemma_rules_groups {"propn": [[rule_set, [Feat=Val,...]], ...]}  most specific first
+#   lemma_rules        {rule_set: [[old_suffix, new_suffix], ...]}
+#   lemma_propn_gender {name: "m" | "f" | "fm"}               optional, breaks ties
+# Data: data/lookup_normalization/grc_propn_rule_tables.json
+#       (scripts/lemma_lookup/convert_propn_tables.py)
 # ---------------------------------------------------------------------------------------------
 import unicodedata as _ud
-from pathlib import Path as _Path
+from typing import Callable, Optional
 
 from spacy.language import Language
-from spacy.tokens import Doc
+from spacy.pipeline import Lemmatizer
+from spacy.tokens import Doc, Token
 
 _APOS = chr(0x2BC)
+_PROPN_TABLES = ["lemma_rules", "lemma_rules_groups", "lemma_index", "lemma_exc"]
 
 
 def _fold(s: str) -> str:
@@ -37,103 +46,142 @@ def _fold(s: str) -> str:
     return "".join(c for c in _ud.normalize("NFD", s) if not _ud.combining(c)).replace("ς", "σ").replace(_APOS, "")
 
 
-class PropnLemmatizer:
-    """Lemmatize proper nouns that the lookup lemmatizer gets wrong.
+@registry.misc("greCy.load_propn_rule_tables.v1")
+def load_propn_rule_tables(path: str) -> Lookups:
+    lookups = Lookups()
+    for table, data in srsly.read_json(path).items():
+        lookups.add_table(table, data)
+    return lookups
 
-    For each token tagged PROPN whose text is capitalised:
-      * a capitalised lemma from the lookup table that differs from the form is kept;
-      * a form that is itself a known name keeps it (in its canonical spelling);
-      * otherwise suffix rules (conditioned on Case/Number/Gender) generate candidates on the
-        diacritic-free form, and the first candidate that is a known name is used, preferring
-        names whose LGPN gender matches the token;
-      * failing that, a lowercase lookup lemma is capitalised (χριστός -> Χριστός for a PROPN).
-    Must run after the tagger/morphologizer and the lookup lemmatizer.
+
+class GreekPropnLemmatizer(Lemmatizer):
+    """spaCy's rule lemmatizer, restricted to proper nouns, adapted to Greek.
+
+    Differences from the stock rule lemmatizer (spacy.pipeline.Lemmatizer, mode "rule"):
+      * the form is not lowercased (a name keeps its capital);
+      * suffix rules are chosen by morphology, as in spaCy's Spanish lemmatizer: every group in
+        lemma_rules_groups["propn"] whose features are all on the token contributes its rules;
+        the longest matching suffix wins;
+      * rules work on the form without diacritics, and generated forms are matched against the
+        index without diacritics (Greek accents move with the ending), then mapped back to the
+        name as written in the index;
+      * when several candidates are names, one whose gender (lemma_propn_gender) agrees with the
+        token is preferred.
+    Only capitalised PROPN tokens are touched. A capitalised lemma already set upstream (the
+    lookup lemmatizer, i.e. the treebank's own lemma) is kept; a lowercase one is used,
+    capitalised, only when the rules find nothing.
     """
 
-    def __init__(self, nlp: Language, name: str = "propn_lemmatizer"):
-        self.name = name
-        self.rules: dict = {}
-        self.names: dict = {}
+    def __init__(self, vocab, model=None, name: str = "propn_lemmatizer", *, mode: str = "rule",
+                 overwrite: bool = False, scorer=None):
+        super().__init__(vocab, model, name, mode=mode, overwrite=overwrite, scorer=scorer)
+        self._folded = None
 
-    def initialize(self, get_examples=None, *, nlp=None, data_path: str | None = None):
-        if data_path:
-            data = srsly.read_json(data_path)
-            self.rules, self.names = data["rules"], data["names"]
+    @classmethod
+    def get_lookups_config(cls, mode: str):
+        if mode == "rule":
+            return (_PROPN_TABLES, ["lemma_propn_gender"])
+        return super().get_lookups_config(mode)
 
-    def _known(self, folded: str, gender: str):
-        hit = self.names.get(folded)
-        if not hit:
-            return None
-        name, genders = hit[0], hit[1]
-        return name, (not genders or not gender or gender in genders)
+    def _prepare(self):
+        index = self.lookups.get_table("lemma_index", {}).get("propn", [])
+        folded: dict = {}
+        for name in index:  # first spelling of a folded key is the canonical one
+            folded.setdefault(_fold(name), name)
+        groups = self.lookups.get_table("lemma_rules_groups", {}).get("propn", [])
+        rules = self.lookups.get_table("lemma_rules", {})
+        self._index = set(index)
+        self._folded = folded
+        self._groups = [(set(feats), {o: [n for o2, n in rules.get(rs, []) if o2 == o]
+                                      for o, _ in rules.get(rs, [])}) for rs, feats in groups]
+        self._exc = self.lookups.get_table("lemma_exc", {}).get("propn", {})
+        self._gender = (self.lookups.get_table("lemma_propn_gender", {})
+                        if self.lookups.has_table("lemma_propn_gender") else {})
 
-    def rule_lemma(self, text: str, morph) -> str | None:
-        a = _fold(text)
-        key = "|".join(",".join(morph.get(k)) for k in ("Case", "Number", "Gender"))
-        gender = {"Masc": "m", "Fem": "f"}.get(",".join(morph.get("Gender")), "")
+    def _tables(self):
+        if self._folded is None:
+            self._prepare()
+
+    def initialize(self, get_examples=None, *, nlp=None, lookups=None):
+        super().initialize(get_examples, nlp=nlp, lookups=lookups)
+        self._folded = None
+
+    def from_disk(self, path, *, exclude=tuple()):
+        super().from_disk(path, exclude=exclude)
+        self._folded = None
+        return self
+
+    def from_bytes(self, bytes_data, *, exclude=tuple()):
+        super().from_bytes(bytes_data, exclude=exclude)
+        self._folded = None
+        return self
+
+    def __call__(self, doc: Doc) -> Doc:
+        self._tables()
+        if not self._folded:
+            return doc
+        for token in doc:
+            if token.pos_ != "PROPN" or not token.text[:1].isupper():
+                continue
+            lemma = token.lemma_
+            if lemma and lemma[:1].isupper() and lemma != token.text:
+                continue  # the treebank (lookup) already has a name for this form
+            new = self.lemmatize(token)
+            if new:
+                token.lemma_ = new[0]
+            elif lemma and lemma[:1].islower():
+                token.lemma_ = lemma[:1].upper() + lemma[1:]
+        return doc
+
+    def rule_lemmatize(self, token: Token) -> list:
+        """Candidate lemmas, best first; empty if nothing is known about this name."""
+        cache_key = (token.orth, token.pos, str(token.morph), token.lemma)
+        if cache_key in self.cache:
+            return self.cache[cache_key]
+        self._tables()
+        string = token.text
+        unlemmatized = token.lemma_ in (string, "")
+        if string in self._exc:
+            lemmas = list(self._exc[string])
+        elif unlemmatized and string in self._index:  # an attested spelling stays (Αἰάκης)
+            lemmas = [string]
+        elif unlemmatized and _fold(string) in self._folded:  # a known name, other spelling
+            lemmas = [self._folded[_fold(string)]]
+        else:
+            lemmas = self._apply_rules(string, token)
+        self.cache[cache_key] = lemmas
+        return lemmas
+
+    def _apply_rules(self, string: str, token: Token) -> list:
+        a = _fold(string)
+        feats = set(str(f) for f in token.morph)
+        groups = [rules for need, rules in self._groups if need <= feats]
         cands = []
         for j in range(len(a)):  # longest matching suffix first
-            for k in (key, "||"):
-                for suffix in self.rules.get(f"{k}|{a[j:]}", ()):
-                    cands.append(a[:j] + suffix)
+            for rules in groups:
+                for new in rules.get(a[j:], ()):
+                    cands.append(a[:j] + new)
             if cands:
                 break
         cands.append(a)
-        fallback = None
-        for c in cands:
-            hit = self._known(c, gender)
-            if hit:
-                if hit[1]:
-                    return hit[0]
-                fallback = fallback or hit[0]
-        return fallback
-
-    def __call__(self, doc: Doc) -> Doc:
-        if not self.names:
-            return doc
-        for t in doc:
-            if t.pos_ != "PROPN" or not t.text[:1].isupper():
-                continue
-            lemma = t.lemma_
-            if lemma and lemma[:1].isupper() and lemma != t.text:
-                continue
-            if lemma == t.text or not lemma:
-                hit = self.names.get(_fold(t.text))
-                if hit:
-                    # a form that is itself an attested spelling stays (Αἰάκης is not Αἰακής)
-                    t.lemma_ = t.text if len(hit) > 2 and t.text in hit[2] else hit[0]
-                    continue
-            new = self.rule_lemma(t.text, t.morph)
-            if new:
-                t.lemma_ = new
-            elif lemma and lemma[:1].islower():
-                t.lemma_ = lemma[:1].upper() + lemma[1:]
-        return doc
-
-    # serialization: the tables travel inside the packaged model
-    def to_bytes(self, *, exclude=tuple()):
-        return srsly.msgpack_dumps({"rules": self.rules, "names": self.names})
-
-    def from_bytes(self, data, *, exclude=tuple()):
-        d = srsly.msgpack_loads(data)
-        self.rules, self.names = d["rules"], d["names"]
-        return self
-
-    def to_disk(self, path, *, exclude=tuple()):
-        path = _Path(path)
-        path.mkdir(parents=True, exist_ok=True)
-        srsly.write_msgpack(path / "tables.msgpack", {"rules": self.rules, "names": self.names})
-
-    def from_disk(self, path, *, exclude=tuple()):
-        d = srsly.read_msgpack(_Path(path) / "tables.msgpack")
-        self.rules, self.names = d["rules"], d["names"]
-        return self
+        gender = {"Masc": "m", "Fem": "f"}.get(",".join(token.morph.get("Gender")), "")
+        known = [self._folded[c] for c in dict.fromkeys(cands) if c in self._folded]
+        if gender:
+            agree = [n for n in known if not self._gender.get(n) or gender in self._gender[n]]
+            known = agree + [n for n in known if n not in agree]
+        return known
 
 
-@Language.factory("grecy_propn_lemmatizer", requires=["token.pos", "token.morph", "token.lemma"],
-                  assigns=["token.lemma"])
-def make_propn_lemmatizer(nlp: Language, name: str):
-    return PropnLemmatizer(nlp, name)
+@Language.factory(
+    "grecy_propn_rule_lemmatizer",
+    assigns=["token.lemma"],
+    requires=["token.pos", "token.morph", "token.lemma"],
+    default_config={"model": None, "mode": "rule", "overwrite": False,
+                    "scorer": {"@scorers": "spacy.lemmatizer_scorer.v1"}},
+)
+def make_propn_rule_lemmatizer(nlp: Language, model, name: str, mode: str, overwrite: bool,
+                               scorer: Optional[Callable]):
+    return GreekPropnLemmatizer(nlp.vocab, model, name, mode=mode, overwrite=overwrite, scorer=scorer)
 
 
 # ---------------------------------------------------------------------------------------------
