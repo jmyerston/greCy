@@ -33,6 +33,7 @@ def load_norm_table(path: str) -> Lookups:
 #       (scripts/lemma_lookup/convert_propn_tables.py)
 # ---------------------------------------------------------------------------------------------
 import unicodedata as _ud
+from pathlib import Path as _Path
 from typing import Callable, Optional
 
 from spacy.language import Language
