@@ -11,7 +11,8 @@ Same method as greCy-tools' build_propn_tables.py, written straight to spaCy tab
   lemma_index   known names: LSJ, Bailly, LGPN, training-treebank lemmata, Logeion, and the
         capitalised lemmata of the lookup table (optional), spelled by the highest authority
   lemma_propn_gender   genders from LGPN
-  lemma_exc     empty (to be filled by hand)
+  lemma_exc     training forms the rules and names get wrong, with a consistent gold lemma
+        (at least --exc-min tokens, --exc-share of them with that lemma), plus HAND_EXC
 Only names written as names are kept: capital first letter, no other capitals, letters only.
 For an evaluation, the lookup table and treebanks must not contain the test texts.
 """
@@ -24,6 +25,14 @@ import sys
 import unicodedata as ud
 from pathlib import Path
 
+# irregular names the rules cannot reach (suppletive or contracted stems)
+HAND_EXC = {
+    "Ζεύς": "Ζεύς Ζεῦ Διός Διί Δία Ζηνός Ζηνί Ζῆνα Διὶ Δίʼ",
+    "Ἄρης": "Ἄρεος Ἄρεως Ἄρει Ἄρη Ἄρην Ἄρεϊ Ἄρηος Ἄρηι Ἄρεα",
+    "Ἑρμῆς": "Ἑρμοῦ Ἑρμῇ Ἑρμῆν Ἑρμῆ Ἑρμέω Ἑρμέῃ Ἑρμέην Ἑρμείας Ἑρμείαο Ἑρμείᾳ Ἑρμείαν",
+    "Ποσειδῶν": "Ποσειδῶνος Ποσειδῶνι Ποσειδῶνα Ποσειδῶ Ποσειδάων Ποσειδάωνος Ποσειδάωνι Ποσειδάωνα "
+                "Ποσειδέων Ποσειδέωνος Ποσειδέωνι Ποσειδέωνα Ποσειδάον",
+}
 MAX_CONTEXT = 2
 TOP_N = 3
 FEATS = ("Case", "Number", "Gender")
@@ -42,6 +51,42 @@ def propn_tokens(paths):
                 yield ud.normalize("NFC", x[1]), ud.normalize("NFC", x[2]), feats
 
 
+def learn_exceptions(tables: dict, a, canon) -> dict:
+    """Run the component on the training PROPN tokens (gold morphology, no upstream lemma) and keep
+    the forms it gets wrong whose gold lemma is consistent."""
+    import spacy
+    from spacy.lookups import Lookups
+    from spacy.tokens import Doc
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+    from custom_functions import GreekPropnLemmatizer  # noqa
+    nlp = spacy.blank("grc")
+    lk = Lookups()
+    for t, d in tables.items():
+        lk.add_table(t, d)
+    comp = GreekPropnLemmatizer(nlp.vocab, None, "x")
+    comp.initialize(lookups=lk)
+    seen = collections.defaultdict(collections.Counter)
+    for form, lemma, feats in propn_tokens(a.train):
+        if well_formed(form):
+            seen[(form, "|".join(f"{k}={v}" for k, v in sorted(feats.items())))][canon.spelling(lemma)] += 1
+    by_form = collections.defaultdict(collections.Counter)
+    wrong = collections.Counter()
+    for (form, morph), lemmas in seen.items():
+        doc = comp(Doc(nlp.vocab, words=[form], pos=["PROPN"], morphs=[morph]))
+        got = doc[0].lemma_
+        for lem, n in lemmas.items():
+            by_form[form][lem] += n
+            if got != lem:
+                wrong[form] += n
+    out = {}
+    for form, lemmas in by_form.items():
+        lem, n = lemmas.most_common(1)[0]
+        total = sum(lemmas.values())
+        if wrong[form] and n >= a.exc_min and n / total >= a.exc_share and well_formed(lem):
+            out[form] = lem
+    return out
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--train", nargs="+", required=True)
@@ -49,6 +94,9 @@ def main() -> None:
     ap.add_argument("--canonical", required=True, help="folder holding greCy-tools canonical.py")
     ap.add_argument("--lookup", help="lemma table: {form: lemma} or POS table with a 'form' part")
     ap.add_argument("--out", required=True)
+    ap.add_argument("--exc-min", type=int, default=2)
+    ap.add_argument("--exc-share", type=float, default=0.9)
+    ap.add_argument("--no-learned-exc", action="store_true")
     a = ap.parse_args()
     sys.path.insert(0, a.canonical)
     from canonical import Canonicalizer, fold, nfc  # noqa
@@ -115,8 +163,14 @@ def main() -> None:
         name = "propn_" + ("_".join(v.lower() for v in k if v) or "any")
         lemma_rules[name] = by_key[k]
         groups.append([name, [f"{f}={v}" for f, v in zip(FEATS, k) if v]])
-    out = {"lemma_index": {"propn": index}, "lemma_exc": {"propn": {}}, "lemma_rules": lemma_rules,
+    exc = {f: [lem] for lem, fs in HAND_EXC.items() for f in fs.split()}
+    out = {"lemma_index": {"propn": index}, "lemma_exc": {"propn": exc}, "lemma_rules": lemma_rules,
            "lemma_rules_groups": {"propn": groups}, "lemma_propn_gender": gender}
+    if not a.no_learned_exc:
+        learned = learn_exceptions(out, a, canon)
+        for f, lem in learned.items():
+            exc.setdefault(f, [lem])
+        print(f"{len(learned):,} learned exceptions, {len(exc):,} in all")
     Path(a.out).write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     print(f"{n:,} train PROPN tokens, {sum(map(len, by_key.values())):,} rules in {len(groups)} groups, "
           f"{len(names):,} names ({len(index):,} spellings)")

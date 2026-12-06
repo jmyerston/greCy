@@ -47,6 +47,11 @@ def _fold(s: str) -> str:
     return "".join(c for c in _ud.normalize("NFD", s) if not _ud.combining(c)).replace("ς", "σ").replace(_APOS, "")
 
 
+def _breathing(s: str) -> str:
+    """The breathing marks of a word (smooth U+0313, rough U+0314), in order."""
+    return "".join(c for c in _ud.normalize("NFD", s) if c in "\u0313\u0314")
+
+
 def _acute(s: str) -> str:
     return _ud.normalize("NFC", _ud.normalize("NFD", s).replace(_GRAVE, _ACUTE))
 
@@ -71,16 +76,25 @@ class GreekPropnLemmatizer(Lemmatizer):
         index without diacritics (Greek accents move with the ending), then mapped back to the
         name as written in the index;
       * when several candidates are names, one whose gender (lemma_propn_gender) agrees with the
-        token is preferred.
+        token is preferred;
+      * breathings count (breathing="strict"): a name is matched without accents but with its
+        breathing, so a correct Ἑλιφάς is not turned into Ἐλίφας ("prefer" only ranks names with
+        the form's breathing first, "ignore" is the old behaviour);
+      * with protect_indeclinable, a token without Case (UD's mark of an indeclinable name, e.g.
+        Ἀβραάμ, Ἰσραήλ) gets no suffix rules; it keeps its form unless it is an exception or a
+        known name.
     Only capitalised PROPN tokens are touched. A capitalised lemma already set upstream (the
     lookup lemmatizer, i.e. the treebank's own lemma) is kept; a lowercase one is used,
     capitalised, only when the rules find nothing.
     """
 
     def __init__(self, vocab, model=None, name: str = "propn_lemmatizer", *, mode: str = "rule",
-                 overwrite: bool = False, scorer=None, backoff: bool = True):
+                 overwrite: bool = False, scorer=None, backoff: bool = True,
+                 breathing: str = "strict", protect_indeclinable: bool = True):
         super().__init__(vocab, model, name, mode=mode, overwrite=overwrite, scorer=scorer)
         self.backoff = backoff
+        self.breathing = breathing
+        self.protect_indeclinable = protect_indeclinable
         self._folded = None
 
     @classmethod
@@ -93,7 +107,7 @@ class GreekPropnLemmatizer(Lemmatizer):
         index = self.lookups.get_table("lemma_index", {}).get("propn", [])
         folded: dict = {}
         for name in index:  # first spelling of a folded key is the canonical one
-            folded.setdefault(_fold(name), name)
+            folded.setdefault(_fold(name), []).append(name)
         groups = self.lookups.get_table("lemma_rules_groups", {}).get("propn", [])
         rules = self.lookups.get_table("lemma_rules", {})
         self._index = set(index)
@@ -150,16 +164,34 @@ class GreekPropnLemmatizer(Lemmatizer):
         self._tables()
         string = token.text
         unlemmatized = token.lemma_ in (string, "")
-        if string in self._exc:
-            lemmas = list(self._exc[string])
+        exc = self._exc.get(string) or self._exc.get(_acute(string))
+        if exc:
+            lemmas = list(exc)
         elif unlemmatized and string in self._index:  # an attested spelling stays (Αἰάκης)
             lemmas = [string]
-        elif unlemmatized and _fold(string) in self._folded:  # a known name, other spelling
-            lemmas = [self._folded[_fold(string)]]
+        elif unlemmatized and self._name(_fold(string), string):  # a known name, other spelling
+            lemmas = [self._name(_fold(string), string)]
+        elif self.protect_indeclinable and not token.morph.get("Case"):
+            lemmas = []  # indeclinable: no Greek endings
         else:
             lemmas = self._apply_rules(string, token)
         self.cache[cache_key] = lemmas
         return lemmas
+
+    def _name(self, key: str, form: str):
+        """The known name for a diacritic-free key, chosen by the breathing of the form."""
+        names = self._folded.get(key)
+        if not names or self.breathing == "ignore":
+            return names[0] if names else None
+        b = _breathing(form)
+        same = [n for n in names if _breathing(n) == b]
+        if same:
+            return same[0]
+        if self.breathing == "strict" and b:
+            # a name written without breathing in the index may still be used
+            bare = [n for n in names if not _breathing(n)]
+            return bare[0] if bare else None
+        return names[0]
 
     def _apply_rules(self, string: str, token: Token) -> list:
         a = _fold(string)
@@ -173,11 +205,11 @@ class GreekPropnLemmatizer(Lemmatizer):
             for rules in groups:
                 for new in rules.get(a[j:], ()):
                     cands.append(a[:j] + new)
-            if cands and (not self.backoff or any(c in self._folded for c in cands)):
+            if cands and (not self.backoff or any(self._name(c, string) for c in cands)):
                 break
         cands.append(a)
         gender = {"Masc": "m", "Fem": "f"}.get(",".join(token.morph.get("Gender")), "")
-        known = [self._folded[c] for c in dict.fromkeys(cands) if c in self._folded]
+        known = [n for n in (self._name(c, string) for c in dict.fromkeys(cands)) if n]
         if gender:
             agree = [n for n in known if not self._gender.get(n) or gender in self._gender[n]]
             known = agree + [n for n in known if n not in agree]
@@ -189,12 +221,15 @@ class GreekPropnLemmatizer(Lemmatizer):
     assigns=["token.lemma"],
     requires=["token.pos", "token.morph", "token.lemma"],
     default_config={"model": None, "mode": "rule", "overwrite": False, "backoff": True,
+                    "breathing": "strict", "protect_indeclinable": True,
                     "scorer": {"@scorers": "spacy.lemmatizer_scorer.v1"}},
 )
 def make_propn_rule_lemmatizer(nlp: Language, model, name: str, mode: str, overwrite: bool,
-                               backoff: bool, scorer: Optional[Callable]):
+                               backoff: bool, breathing: str, protect_indeclinable: bool,
+                               scorer: Optional[Callable]):
     return GreekPropnLemmatizer(nlp.vocab, model, name, mode=mode, overwrite=overwrite, scorer=scorer,
-                                backoff=backoff)
+                                backoff=backoff, breathing=breathing,
+                                protect_indeclinable=protect_indeclinable)
 
 
 # ---------------------------------------------------------------------------------------------
