@@ -192,14 +192,24 @@ class MorpheusLemmatizer:
     Runs after the morphologizer/tagger and the lookup lemmatizer (whose lemma is kept when
     Morpheus has no analysis, and used to break ties). The learned tables travel inside the
     packaged model; Morpheus's own data ships in the ikelos wheel.
+
+    With ``morpheus_first=True`` the lookup lemma no longer competes with Morpheus: it gets no
+    bonus and cannot override Morpheus for forms seen in training. Morpheus's candidates are
+    ranked by the predicted UPOS/morphology (and the training-data prior), and the lookup lemma
+    is used only when Morpheus has no analysis for the form. It still supplies the spelling when
+    Morpheus proposes the same lemma (μιμνῄσκω, Ὅμηρος). With ``trust_seen_lookup`` a form seen in
+    training whose usual gold lemma is not among Morpheus's candidates keeps that training lemma
+    (a treebank convention); set it to false for Morpheus alone.
     """
 
     TABLES = ("compat", "marg", "conventions", "known", "form_prior", "lemma_freq")
 
     def __init__(self, nlp: Language, name: str = "morpheus_lemmatizer", *,
                  min_convention_forms: int = 3, use_lookup_tiebreak: bool = True,
-                 lookup_weight: float = 2.0, prior_weight: float = 1.0, trust_seen_lookup: bool = True):
+                 lookup_weight: float = 2.0, prior_weight: float = 1.0, trust_seen_lookup: bool = True,
+                 morpheus_first: bool = False):
         self.name = name
+        self.morpheus_first = morpheus_first
         self.trust_seen_lookup = trust_seen_lookup
         self.min_convention_forms = min_convention_forms
         self.use_lookup_tiebreak = use_lookup_tiebreak
@@ -287,7 +297,16 @@ class MorpheusLemmatizer:
             return None
         prior = (self.form_prior.get(f"{text}\t{uvals['pos']}") or self.form_prior.get(text)
                  or self.form_prior.get(text.lower()) or {})
-        if current and current not in best and self.trust_seen_lookup and prior:
+        if self.morpheus_first and self.trust_seen_lookup:
+            # a form seen in training whose usual gold lemma Morpheus does not propose is a
+            # treebank convention (εἶπεν -> λέγω, μάλιστα -> μάλα): use the training lemma, keyed
+            # by form only, never the lookup table's
+            seen = self.form_prior.get(text) or self.form_prior.get(text.lower())
+            if seen:
+                top = max(seen, key=seen.get)
+                if top not in best:
+                    return top
+        if current and current not in best and self.trust_seen_lookup and prior and not self.morpheus_first:
             # a form seen in training whose table lemma Morpheus does not know: a treebank
             # convention (μᾶλλον -> μάλα, εἰπεῖν -> λέγω), keep the table
             return None
@@ -295,7 +314,7 @@ class MorpheusLemmatizer:
 
         def total(lemma):
             s = best[lemma]
-            if self.use_lookup_tiebreak and current and lemma == current:
+            if self.use_lookup_tiebreak and not self.morpheus_first and current and lemma == current:
                 s += self.lookup_weight
             if n_prior:
                 s += self.prior_weight * _math.log((prior.get(lemma, 0) + 0.1) / (n_prior + 0.1))
@@ -422,10 +441,12 @@ class MorpheusLemmatizer:
 @Language.factory("grecy_morpheus_lemmatizer", requires=["token.pos", "token.morph"],
                   assigns=["token.lemma"],
                   default_config={"min_convention_forms": 3, "use_lookup_tiebreak": True,
-                                  "lookup_weight": 2.0, "prior_weight": 1.0, "trust_seen_lookup": True})
+                                  "lookup_weight": 2.0, "prior_weight": 1.0, "trust_seen_lookup": True,
+                                  "morpheus_first": False})
 def make_morpheus_lemmatizer(nlp: Language, name: str, min_convention_forms: int,
                              use_lookup_tiebreak: bool, lookup_weight: float, prior_weight: float,
-                             trust_seen_lookup: bool):
+                             trust_seen_lookup: bool, morpheus_first: bool):
     return MorpheusLemmatizer(nlp, name, min_convention_forms=min_convention_forms,
                               use_lookup_tiebreak=use_lookup_tiebreak, lookup_weight=lookup_weight,
-                              prior_weight=prior_weight, trust_seen_lookup=trust_seen_lookup)
+                              prior_weight=prior_weight, trust_seen_lookup=trust_seen_lookup,
+                              morpheus_first=morpheus_first)
