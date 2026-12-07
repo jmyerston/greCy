@@ -250,7 +250,7 @@
 17	αὐτίκα	αὐτίκα	ADV	Df	_	19	advmod	_	Ref=1.11.2
 18	οὕτω	οὕτως	ADV	Df	_	19	advmod	_	Ref=1.11.2
 19	ἀποθνήσκειν	ἀποθνῄσκω	VERB	V-	Tense=Pres|VerbForm=Inf|Voice=Act	20	ccomp	_	Ref=1.11.2
-20	δεῖ	δέω	VERB	V-	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	10	conj	_	Ref=1.11.2|SpaceAfter=No|ProielLemma=δεῖ
+20	δεῖ	δεῖ	VERB	V-	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	10	conj	_	Ref=1.11.2|SpaceAfter=No|ProielLemma=δεῖ
 21	,	,	PUNCT	Z	_	30	punct	_	Ref=1.11.2
 22	ὡς	ὡς	SCONJ	G-	_	30	mark	_	Ref=1.11.2
 23	ἂν	ἄν	ADV	Df	_	30	advmod	_	Ref=1.11.2
@@ -264,7 +264,7 @@
 31	τὰ	ὁ	PRON	Pr	Case=Acc|Gender=Neut|Number=Plur|PronType=Rel	33	orphan	_	Ref=1.11.2
 32	μὴ	μή	ADV	Df	Polarity=Neg	34	advmod	_	Ref=1.11.2
 33	σε	σύ	PRON	Pp	Case=Acc|Gender=Fem,Masc|Number=Sing|Person=2|PronType=Prs	34	ccomp	_	Ref=1.11.2
-34	δεῖ	δέω	VERB	V-	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	30	obj	_	Ref=1.11.2|SpaceAfter=No|ProielLemma=δεῖ
+34	δεῖ	δεῖ	VERB	V-	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	30	obj	_	Ref=1.11.2|SpaceAfter=No|ProielLemma=δεῖ
 35	.	.	PUNCT	Z	_	10	punct	_	Ref=1.11.2
 
 # sent_id = 64442
@@ -276,7 +276,7 @@
 5	τὸν	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	7	det	_	Ref=1.11.3
 6	ταῦτα	οὗτος	ADJ	Pd	Case=Acc|Gender=Neut|Number=Plur	7	obj	_	Ref=1.11.3
 7	βουλεύσαντα	βουλεύω	VERB	V-	Aspect=Perf|Case=Acc|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	3	appos	_	Ref=1.11.3
-8	δεῖ	δέω	VERB	V-	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	Ref=1.11.3|ProielLemma=δεῖ
+8	δεῖ	δεῖ	VERB	V-	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	Ref=1.11.3|ProielLemma=δεῖ
 9	ἀπόλλυσθαι	ἀπόλλυμι	VERB	V-	Tense=Pres|VerbForm=Inf|Voice=Mid	8	ccomp	_	Ref=1.11.3|SpaceAfter=No
 10	,	,	PUNCT	Z	_	11	punct	_	Ref=1.11.3
 11	ἢ	ἤ	CCONJ	C-	_	3	cc	_	Ref=1.11.3
@@ -430,7 +430,7 @@
 20	οὐδεμία	οὐδείς	DET	Px	Case=Nom|Gender=Fem|Number=Sing	19	det	_	Ref=1.12.1|SpaceAfter=No
 21	,	,	PUNCT	Z	_	22	punct	_	Ref=1.12.1
 22	ἀλλʼ	ἀλλά	CCONJ	C-	_	12	cc	_	Ref=1.12.1
-23	ἔδεε	δέω	VERB	V-	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	12	conj	_	Ref=1.12.1|ProielLemma=δεῖ
+23	ἔδεε	δεῖ	VERB	V-	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	12	conj	_	Ref=1.12.1|ProielLemma=δεῖ
 24	ἤ	ἤ	CCONJ	C-	_	25	cc	_	Ref=1.12.1
 25	αὐτὸν	αὐτός	PRON	Pp	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	26	nsubj	_	Ref=1.12.1
 26	ἀπολωλέναι	ἀπόλλυμι	VERB	V-	Aspect=Perf|Tense=Past|VerbForm=Inf|Voice=Act	23	ccomp	_	Ref=1.12.1
@@ -4249,7 +4249,7 @@
 
 # sent_id = 70055
 # text = ἔδεε γὰρ δὴ συμμαχίης τινός οἱ μεγάλης ἐξευρεθῆναι.
-1	ἔδεε	δέω	VERB	V-	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	Ref=5.38.2|ProielLemma=δεῖ
+1	ἔδεε	δεῖ	VERB	V-	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	Ref=5.38.2|ProielLemma=δεῖ
 2	γὰρ	γάρ	ADV	Df	_	1	discourse	_	Ref=5.38.2
 3	δὴ	δή	ADV	Df	_	1	discourse	_	Ref=5.38.2
 4	συμμαχίης	συμμαχία	NOUN	Nb	Case=Gen|Gender=Fem|Number=Sing	1	iobj	_	Ref=5.38.2
@@ -11326,7 +11326,7 @@
 2	δὲ	δέ	ADV	Df	_	5	discourse	_	Ref=LUKE_15.32
 3	καὶ	καί	CCONJ	C-	_	1	cc	_	Ref=LUKE_15.32
 4	χαρῆναι	χαίρω	VERB	V-	Aspect=Perf|Tense=Past|VerbForm=Inf|Voice=Pass	1	conj	_	Ref=LUKE_15.32
-5	ἔδει	δέω	VERB	V-	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	Ref=LUKE_15.32|SpaceAfter=No|ProielLemma=δεῖ
+5	ἔδει	δεῖ	VERB	V-	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	Ref=LUKE_15.32|SpaceAfter=No|ProielLemma=δεῖ
 6	,	,	PUNCT	Z	_	12	punct	_	Ref=LUKE_15.32
 7	ὅτι	ὅτι	SCONJ	G-	_	12	mark	_	Ref=LUKE_15.32
 8	ὁ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	9	det	_	Ref=LUKE_15.32
@@ -13143,7 +13143,7 @@
 7	εἶπαν	λέγω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	Ref=ACTS_5.29|SpaceAfter=No
 8	,	,	PUNCT	Z	_	10	punct	_	Ref=ACTS_5.29
 9	πειθαρχεῖν	πειθαρχέω	VERB	V-	Tense=Pres|VerbForm=Inf|Voice=Act	10	ccomp	_	Ref=ACTS_5.29
-10	δεῖ	δέω	VERB	V-	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	parataxis	_	Ref=ACTS_5.29|ProielLemma=δεῖ
+10	δεῖ	δεῖ	VERB	V-	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	parataxis	_	Ref=ACTS_5.29|ProielLemma=δεῖ
 11	θεῷ	θεός	NOUN	Nb	Case=Dat|Gender=Masc|Number=Sing	9	iobj	_	Ref=ACTS_5.29
 12	μᾶλλον	μάλα	ADV	Df	Degree=Cmp	9	advmod	_	Ref=ACTS_5.29
 13	ἢ	ἤ	ADV	Df	_	12	advmod	_	Ref=ACTS_5.29
@@ -13940,7 +13940,7 @@
 12	ὅ	ὅστις	PRON	Pr	Case=Acc|Gender=Neut|Number=Sing|PronType=Rel	16	obj	_	Ref=ACTS_9.6
 13	τι	τις	PRON	Pr	Case=Acc|Gender=Neut|Number=Sing|PronType=Rel	12	fixed	_	Ref=ACTS_9.6
 14	σε	σύ	PRON	Pp	Case=Acc|Gender=Masc|Number=Sing|Person=2|PronType=Prs	16	nsubj	_	Ref=ACTS_9.6
-15	δεῖ	δέω	VERB	V-	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	10	nsubj:pass	_	Ref=ACTS_9.6|ProielLemma=δεῖ
+15	δεῖ	δεῖ	VERB	V-	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	10	nsubj:pass	_	Ref=ACTS_9.6|ProielLemma=δεῖ
 16	ποιεῖν	ποιέω	VERB	V-	Tense=Pres|VerbForm=Inf|Voice=Act	15	ccomp	_	Ref=ACTS_9.6|SpaceAfter=No
 17	.	.	PUNCT	Z	_	2	punct	_	Ref=ACTS_9.6
 
@@ -14179,7 +14179,7 @@
 3	ὑποδείξω	ὑποδείκνυμι	VERB	V-	Mood=Ind|Number=Sing|Person=1|Tense=Fut|VerbForm=Fin|Voice=Act	0	root	_	Ref=ACTS_9.16
 4	αὐτῷ	αὐτός	PRON	Pp	Case=Dat|Gender=Masc|Number=Sing|Person=3|PronType=Prs	3	iobj	_	Ref=ACTS_9.16
 5	ὅσα	ὅσος	PRON	Pr	Case=Acc|Gender=Neut|Number=Plur|PronType=Rel	12	obj	_	Ref=ACTS_9.16
-6	δεῖ	δέω	VERB	V-	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	obj	_	Ref=ACTS_9.16|ProielLemma=δεῖ
+6	δεῖ	δεῖ	VERB	V-	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	obj	_	Ref=ACTS_9.16|ProielLemma=δεῖ
 7	αὐτὸν	αὐτός	PRON	Pp	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	12	nsubj	_	Ref=ACTS_9.16
 8	ὑπὲρ	ὑπέρ	ADP	R-	_	10	case	_	Ref=ACTS_9.16
 9	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc,Neut|Number=Sing|PronType=Dem	10	det	_	Ref=ACTS_9.16
@@ -16535,7 +16535,7 @@
 41	τὴν	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Fem|Number=Sing|PronType=Dem	42	det	_	Ref=ROM_1.27
 42	ἀντιμισθίαν	ἀντιμισθία	NOUN	Nb	Case=Acc|Gender=Fem|Number=Sing	50	obj	_	Ref=ROM_1.27
 43	ἣν	ὅς	PRON	Pr	Case=Acc|Gender=Fem|Number=Sing|PronType=Rel	44	obj	_	Ref=ROM_1.27
-44	ἔδει	δέω	VERB	V-	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	42	acl	_	Ref=ROM_1.27|ProielLemma=δεῖ
+44	ἔδει	δεῖ	VERB	V-	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	42	acl	_	Ref=ROM_1.27|ProielLemma=δεῖ
 45	τῆς	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Fem|Number=Sing|PronType=Dem	46	det	_	Ref=ROM_1.27
 46	πλάνης	πλάνη	NOUN	Nb	Case=Gen|Gender=Fem|Number=Sing	44	obl	_	Ref=ROM_1.27
 47	αὐτῶν	αὐτός	PRON	Pp	Case=Gen|Gender=Masc|Number=Plur|Person=3|PronType=Prs	46	det	_	Ref=ROM_1.27
@@ -16656,7 +16656,7 @@
 13	δούλοις	δοῦλος	NOUN	Nb	Case=Dat|Gender=Masc|Number=Plur	11	iobj	_	Ref=REV_1.1
 14	αὐτοῦ	αὐτός	PRON	Pp	Case=Gen|Gender=Masc|Number=Sing|Person=3|PronType=Prs	13	det	_	Ref=REV_1.1
 15	ἃ	ὅς	PRON	Pr	Case=Acc|Gender=Neut|Number=Plur|PronType=Rel	17	nsubj	_	Ref=REV_1.1
-16	δεῖ	δέω	VERB	V-	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	11	obj	_	Ref=REV_1.1|ProielLemma=δεῖ
+16	δεῖ	δεῖ	VERB	V-	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	11	obj	_	Ref=REV_1.1|ProielLemma=δεῖ
 17	γενέσθαι	γίγνομαι	VERB	V-	Aspect=Perf|Tense=Past|VerbForm=Inf|Voice=Mid	16	ccomp	_	Ref=REV_1.1
 18	ἐν	ἐν	ADP	R-	_	19	case	_	Ref=REV_1.1
 19	τάχει	τάχος	NOUN	Nb	Case=Dat|Gender=Neut|Number=Sing	17	obl	_	Ref=REV_1.1|SpaceAfter=No

@@ -17055,7 +17055,7 @@
 5	δείξω	δείκνυμι	VERB	V-	Mood=Ind|Number=Sing|Person=1|Tense=Fut|VerbForm=Fin|Voice=Act	1	conj	_	Ref=REV_4.1
 6	σοι	σύ	PRON	Pp	Case=Dat|Gender=Fem,Masc|Number=Sing|Person=2|PronType=Prs	5	iobj	_	Ref=REV_4.1
 7	ἃ	ὅς	PRON	Pr	Case=Acc|Gender=Neut|Number=Plur|PronType=Rel	9	nsubj	_	Ref=REV_4.1
-8	δεῖ	δέω	VERB	V-	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	obj	_	Ref=REV_4.1|ProielLemma=δεῖ
+8	δεῖ	δεῖ	VERB	V-	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	obj	_	Ref=REV_4.1|ProielLemma=δεῖ
 9	γενέσθαι	γίγνομαι	VERB	V-	Aspect=Perf|Tense=Past|VerbForm=Inf|Voice=Mid	8	ccomp	_	Ref=REV_4.1
 10	μετὰ	μετά	ADP	R-	_	11	case	_	Ref=REV_4.1
 11	ταῦτα	οὗτος	ADJ	Pd	Case=Acc|Gender=Neut|Number=Plur	9	obl	_	Ref=REV_4.1|SpaceAfter=No
