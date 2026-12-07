@@ -69,6 +69,19 @@ def _acute(s: str) -> str:
     return _ud.normalize("NFC", _ud.normalize("NFD", s).replace(_GRAVE, _ACUTE))
 
 
+# A native Greek word ends in a vowel, ν, ρ, ς, ξ or ψ (κ only in οὐκ/ἐκ, which are not names).
+_GREEK_FINALS = set("αεηιουωνρσξψ")
+
+
+def _foreign_ending(s: str) -> bool:
+    """True if the word ends in a letter no native Greek word ends in (Ἰσραήλ, Ἀβραάμ, Θώθ):
+    an indeclinable foreign name. An elided word (final apostrophe) is not counted."""
+    if not s or s[-1] in (_APOS, "\u2019", "'"):
+        return False
+    last = _fold(s)[-1:].lower()
+    return last.isalpha() and last not in _GREEK_FINALS
+
+
 # ---------------------------------------------------------------------------------------------
 # Name step: spaCy's rule lemmatization, as in the Spanish lemmatizer, for proper nouns.
 # Differences from spaCy's stock rule_lemmatize:
@@ -83,15 +96,21 @@ def _acute(s: str) -> str:
 #     ("prefer" only ranks names with the form's breathing first, "ignore" disregards them);
 #   * with protect_indeclinable, a token without Case (UD's mark of an indeclinable name, e.g.
 #     Ἀβραάμ, Ἰσραήλ) gets no suffix rules;
-#   * the lemma found is itself looked up once in lemma_exc, which gives the convention
-#     spelling of a name (Πυθαγόρης -> Πυθαγόρας).
+#   * with foreign_endings, a name ending in a letter no Greek word ends in (anything but a
+#     vowel, ν, ρ, ς, ξ, ψ: Θώθ, Ἰακώβ, Δαυίδ) is an indeclinable foreign name: it gets no suffix
+#     rules, and keeps its own form unless lemma_exc or the lookup table give another foreign
+#     name (Ἱερουσαλήμ -> Ἱεροσόλυμα by lemma_exc; a lookup ᾄσομαι for Ἀσόμ is refused);
+#   * a form listed in lemma_exc gets its listed lemma before anything else (indeclinable months
+#     such as Φαῶφι map to themselves); the lemma found is itself looked up once in lemma_exc,
+#     which gives the convention spelling of a name (Πυθαγόρης -> Πυθαγόρας).
 # A capitalised lemma that differs from the form (the lookup table's own name) is kept; a
 # lowercase one is used, capitalised, only when the rules find nothing.
 # ---------------------------------------------------------------------------------------------
 class NameRules:
     def __init__(self, lookups, *, backoff: bool = True, breathing: str = "strict",
-                 protect_indeclinable: bool = True):
+                 protect_indeclinable: bool = True, foreign_endings: bool = True):
         self.backoff = backoff
+        self.foreign_endings = foreign_endings
         self.breathing = breathing
         self.protect_indeclinable = protect_indeclinable
         index = lookups.get_table("lemma_index", {}).get("propn", [])
@@ -116,6 +135,14 @@ class NameRules:
         if not self._folded:
             return lemma
         string = token.text
+        exc = self._exc.get(string) or self._exc.get(_acute(string))
+        if exc:  # a listed form wins over the lookup table (indeclinable months, conventions)
+            return exc[0]
+        if self.foreign_endings and _foreign_ending(string):
+            if lemma and lemma != string and lemma[:1].isupper() and _foreign_ending(lemma):
+                return self.settle(lemma)  # the lookup table's own foreign name (Μολόχ -> Μόλοχ)
+            known = self.candidates(token, string)  # the index spelling of a known name, no rules
+            return self.settle(known[0] if known else _acute(string))
         if lemma and lemma[:1].isupper() and lemma != string:
             return self.settle(lemma)
         new = self.candidates(token, lemma)
@@ -141,6 +168,8 @@ class NameRules:
             return [self._name(_fold(string), string)]
         if self.protect_indeclinable and not token.morph.get("Case"):
             return []  # indeclinable: no Greek endings
+        if self.foreign_endings and _foreign_ending(string):
+            return []  # foreign name: no Greek endings
         return self._apply_rules(string, token)
 
     def _name(self, key: str, form: str):
@@ -454,7 +483,7 @@ class AncientGreekLemmatizer(Lemmatizer):
                  use_lookup_tiebreak: bool = True, lookup_weight: float = 2.0,
                  prior_weight: float = 1.0, trust_seen_lookup: bool = True,
                  backoff: bool = True, breathing: str = "strict",
-                 protect_indeclinable: bool = True):
+                 protect_indeclinable: bool = True, foreign_endings: bool = True):
         super().__init__(vocab, model, name, mode=mode, overwrite=overwrite, scorer=scorer)
         self.morpheus = morpheus
         self._morpheus = MorpheusModel(min_convention_forms=min_convention_forms,
@@ -462,7 +491,8 @@ class AncientGreekLemmatizer(Lemmatizer):
                                        lookup_weight=lookup_weight, prior_weight=prior_weight,
                                        trust_seen_lookup=trust_seen_lookup)
         self._name_cfg = {"backoff": backoff, "breathing": breathing,
-                          "protect_indeclinable": protect_indeclinable}
+                          "protect_indeclinable": protect_indeclinable,
+                          "foreign_endings": foreign_endings}
         self._names = None
 
     @classmethod
@@ -547,16 +577,18 @@ class AncientGreekLemmatizer(Lemmatizer):
         "morpheus": True, "min_convention_forms": 3, "use_lookup_tiebreak": True,
         "lookup_weight": 2.0, "prior_weight": 1.0, "trust_seen_lookup": True,
         "backoff": True, "breathing": "strict", "protect_indeclinable": True,
+        "foreign_endings": True,
     },
     default_score_weights={"lemma_acc": 1.0},
 )
 def make_lemmatizer(nlp, model, name: str, mode: str, overwrite: bool, scorer: Optional[Callable],
                     morpheus: bool, min_convention_forms: int, use_lookup_tiebreak: bool,
                     lookup_weight: float, prior_weight: float, trust_seen_lookup: bool,
-                    backoff: bool, breathing: str, protect_indeclinable: bool):
+                    backoff: bool, breathing: str, protect_indeclinable: bool,
+                    foreign_endings: bool):
     return AncientGreekLemmatizer(
         nlp.vocab, model, name, mode=mode, overwrite=overwrite, scorer=scorer, morpheus=morpheus,
         min_convention_forms=min_convention_forms, use_lookup_tiebreak=use_lookup_tiebreak,
         lookup_weight=lookup_weight, prior_weight=prior_weight,
         trust_seen_lookup=trust_seen_lookup, backoff=backoff, breathing=breathing,
-        protect_indeclinable=protect_indeclinable)
+        protect_indeclinable=protect_indeclinable, foreign_endings=foreign_endings)

@@ -14,7 +14,8 @@ grc_lemma_index.json, grc_lemma_exc.json):
   lemma_index   known names: LSJ, Bailly, LGPN, training-treebank lemmata, Logeion, and the
         capitalised lemmata of the lookup table (optional), spelled by the highest authority
   lemma_exc     training forms the rules and names get wrong, with a consistent gold lemma
-        (at least --exc-min tokens, --exc-share of them with that lemma), plus HAND_EXC, plus
+        (at least --exc-min tokens, --exc-share of them with that lemma), plus HAND_EXC and
+        INDECLINABLE (self-mapping), plus
         the convention spelling of names (--redirect: Ionic Πυθαγόρης -> Attic Πυθαγόρας)
 Only names written as names are kept: capital first letter, no other capitals, letters only.
 For an evaluation, the lookup table and treebanks must not contain the test texts.
@@ -36,6 +37,9 @@ HAND_EXC = {
     "Ποσειδῶν": "Ποσειδῶνος Ποσειδῶνι Ποσειδῶνα Ποσειδῶ Ποσειδάων Ποσειδάωνος Ποσειδάωνι Ποσειδάωνα "
                 "Ποσειδέων Ποσειδέωνος Ποσειδέωνι Ποσειδέωνα Ποσειδάον",
 }
+# indeclinable foreign names that end like Greek words (vowel, ν, ρ), so the final-letter test of
+# the lemmatizer (foreign_endings) does not protect them: they map to themselves
+INDECLINABLE = "Τῦβι Παῦνι Φαῶφι Παχών Ἁθύρ Μεχείρ Μεσορή"
 MAX_CONTEXT = 2
 TOP_N = 3
 FEATS = ("Case", "Number", "Gender")
@@ -167,6 +171,8 @@ def main() -> None:
         lemma_rules[name] = by_key[k]
         groups.append([name, [f"{f}={v}" for f, v in zip(FEATS, k) if v]])
     exc = {f: [lem] for lem, fs in HAND_EXC.items() for f in fs.split()}
+    for name in INDECLINABLE.split():
+        exc.setdefault(name, [name])
     redirect = {}
     if a.redirect:
         for line in open(a.redirect, encoding="utf-8").read().splitlines()[1:]:
