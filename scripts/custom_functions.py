@@ -249,7 +249,6 @@ _GROUPS = {
     "degree": ("Degree",),
 }
 _SKIP_POS = {"PUNCT", "NUM", "SYM", "X"}
-_PLURAL_PRONOUNS = {"ἐγώ": "ἡμεῖς", "σύ": "ὑμεῖς"}
 # used only before initialize() has learned the compatibility tables
 _DEFAULT_POS = {u: {"noun", "indeclinable"} for u in ("NOUN", "ADJ", "PROPN", "PRON", "DET")}
 _DEFAULT_POS.update({u: {"verb", "participle"} for u in ("VERB", "AUX")})
@@ -329,14 +328,6 @@ class MorpheusModel:
             return fallback
         return None
 
-    def lemma_of(self, a, fallback: str = "") -> str | None:
-        """The lemma of a Morpheus analysis in the table's conventions. Morpheus files the plural
-        personal pronouns under ἐγώ / σύ; their lemmata are ἡμεῖς / ὑμεῖς (Logeion; the dual stays)."""
-        lemma = self.normalize(a.lemma, fallback)
-        if lemma in _PLURAL_PRONOUNS and a.features.get("number") == "pl":
-            return _PLURAL_PRONOUNS[lemma]
-        return lemma
-
     def normalize(self, raw: str, fallback: str = "") -> str | None:
         lemma = _DIGITS.sub("", _ud.normalize("NFC", raw))
         if lemma.endswith("-πλ"):
@@ -370,7 +361,7 @@ class MorpheusModel:
         cur_key = _key(current) if current else None
         best: dict[str, float] = {}
         for a in anals:
-            lemma = self.lemma_of(a, current)
+            lemma = self.normalize(a.lemma, current)
             if lemma is None:
                 continue
             if cur_key and _key(lemma) == cur_key:
@@ -450,7 +441,7 @@ class MorpheusModel:
         for w, g in types:
             if w not in cache:
                 cache[w] = self.analyses(w)
-            lemmata = {x for x in (self.lemma_of(a, g) for a in cache[w]) if x}
+            lemmata = {x for x in (self.normalize(a.lemma, g) for a in cache[w]) if x}
             if not lemmata or _key(g) in {_key(x) for x in lemmata}:
                 for x in lemmata:
                     self_forms[x] += _key(x) == _key(g)
@@ -468,7 +459,7 @@ class MorpheusModel:
         compat = {g: _dd(_Counter) for g in _GROUPS}
         marg = {g: _Counter() for g in _GROUPS}
         for w, g, uvals in tokens:
-            good = [a for a in cache[w] if (lambda x: x and _key(x) == _key(g))(self.lemma_of(a, g))]
+            good = [a for a in cache[w] if (lambda x: x and _key(x) == _key(g))(self.normalize(a.lemma, g))]
             for grp in _GROUPS:
                 marg[grp][uvals[grp]] += 1
             if not good:
