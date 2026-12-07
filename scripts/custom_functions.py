@@ -9,13 +9,16 @@ initialize() find them:
 
   lemma_lookup        {form: lemma}                                   form-only lookup
   lemma_index         {"propn": [names]}                              known names
-  lemma_exc           {"propn": {form: [lemma]}}                      irregular names, and the
-                      convention spelling of a name (Ionic Πυθαγόρης -> Attic Πυθαγόρας)
+  lemma_exc           {pos: {form: [lemma]}}, pos as lowercase UPOS     "propn": irregular names and
+                      the convention spelling of a name (Πυθαγόρης -> Πυθαγόρας); other parts of
+                      speech: forms whose lemma depends on the part of speech (ἱερόν: "noun" ->
+                      ἱερόν, "adj" -> ἱερός), checked before every other step
   lemma_rules         {rule_set: [[old_suffix, new_suffix], ...]}     as spaCy's Spanish tables
   lemma_rules_groups  {"propn": [[rule_set, [Feat=Val, ...]], ...]}   as spaCy's Spanish tables
   lexeme_norm         {form: norm}                                    for [initialize.lookups]
 
-For each token, rule_lemmatize() takes, in order:
+For each token, rule_lemmatize() takes lemma_exc[pos][form] if there is one (not PROPN; names
+use it in step 3); otherwise, in order:
   1. the lookup lemma (lemma_lookup; the form itself if the form is not in the table);
   2. the Morpheus analysis (ikelos) that best fits the predicted UPOS and morphology, with the
      lookup lemma as tiebreaker and fallback (setting morpheus = false skips this step);
@@ -483,6 +486,14 @@ class AncientGreekLemmatizer(Lemmatizer):
         if cache_key in self.cache:
             return self.cache[cache_key]
         text = token.text
+        pos = token.pos_.lower()
+        if pos != "propn":
+            # lemma_exc is keyed by part of speech, as in spaCy's rule lemmatizers: a form whose
+            # lemma depends on its part of speech (ἱερόν: NOUN -> ἱερόν, ADJ -> ἱερός) is settled here
+            exc = self.lookups.get_table("lemma_exc", {}).get(pos, {}).get(text)
+            if exc:
+                self.cache[cache_key] = [exc[0]]
+                return [exc[0]]
         lemma = self.lookup_lemmatize(token)[0]
         if self.morpheus and token.pos_ not in _SKIP_POS and any(c.isalpha() for c in text):
             new = self._morpheus.choose(text, token.pos_, token.morph, lemma)

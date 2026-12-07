@@ -183,6 +183,11 @@ def main() -> None:
         for f, lem in learned.items():
             exc.setdefault(f, [lem])
         print(f"{len(learned):,} learned exceptions, {len(exc):,} in all")
+    exc_path = Path(a.out_dir) / "grc_lemma_exc.json"
+    if exc_path.exists():  # keep the other parts of speech of lemma_exc (e.g. "noun", "adj")
+        for pos, entries in json.loads(exc_path.read_text(encoding="utf-8")).items():
+            if pos != "propn":
+                out["lemma_exc"][pos] = entries
     for table, data in out.items():
         path = Path(a.out_dir) / f"grc_{table}.json"
         path.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
