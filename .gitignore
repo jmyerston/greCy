@@ -17,3 +17,6 @@ corpus/parser/*/train/ner_train.spacy
 corpus/parser/*/dev/ner_dev.spacy
 eval_lemmatizers/
 TODO.md
+corpus/heldout/
+assets/UD_Ancient_Greek-PTNK/
+assets/papygreek/

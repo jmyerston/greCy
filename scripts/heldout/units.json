@@ -1,0 +1,19 @@
+{
+  "_doc": "Held-out units for scripts/heldout. ud_refs: prefixes of the Ref= value in the MISC column of the UD-PROIEL CoNLL-U (Herodotus has bare numbers, written here as \"#\"). glaux_docs: GLAUx document id prefixes (TLG author-work) of the same texts, removed whole from GLAUx. A unit with \"treebank\" takes its gold sentences from that other UD treebank (all splits); it is not in greCy's training data, so the tagger has not seen it either; normalize_gold brings its lemmata to greCy's spelling. A unit with \"rebuild\": false shares no text with the tables (PapyGreek: documentary papyri, absent from GLAUx and the UD treebanks), so the shipped tables are used as they are. Default unit: papygreek. ptnk, nt and herodotus (UD-PROIEL's own texts, seen by the tagger) and the NT books are optional (a held-out gospel also loses its synoptic parallels through the 5-gram filter).",
+  "papygreek": {"label": "PapyGreek documentary papyri (regularised layer)", "format": "papygreek",
+                "source": "assets/papygreek", "rebuild": false, "normalize_gold": true},
+  "nt": {"label": "New Testament", "glaux_docs": ["0031-"],
+         "ud_refs": ["MATT", "MARK", "LUKE", "JOHN", "ACTS", "ROM", "GAL", "EPH", "PHIL", "COL", "TIT", "PHILEM", "HEB", "JAS", "JUDE", "REV"]},
+  "herodotus": {"label": "Herodotus", "ud_refs": ["#"], "glaux_docs": ["0016-001"]},
+  "ptnk": {"label": "Septuagint: Genesis, Ruth (UD-PTNK)", "treebank": "assets/UD_Ancient_Greek-PTNK",
+           "prefix": "grc_ptnk-ud", "normalize_gold": true, "glaux_docs": ["0527-001", "0527-008"]},
+  "matthew": {"label": "Gospel of Matthew", "ud_refs": ["MATT"], "glaux_docs": ["0031-001"]},
+  "mark": {"label": "Gospel of Mark", "ud_refs": ["MARK"], "glaux_docs": ["0031-002"]},
+  "luke": {"label": "Gospel of Luke", "ud_refs": ["LUKE"], "glaux_docs": ["0031-003"]},
+  "john": {"label": "Gospel of John", "ud_refs": ["JOHN"], "glaux_docs": ["0031-004"]},
+  "acts": {"label": "Acts", "ud_refs": ["ACTS"], "glaux_docs": ["0031-005"]},
+  "revelation": {"label": "Revelation", "ud_refs": ["REV"], "glaux_docs": ["0031-027"]},
+  "paul": {"label": "Pauline letters and Hebrews", "ud_refs": ["ROM", "GAL", "EPH", "PHIL", "COL", "TIT", "PHILEM", "HEB"],
+           "glaux_docs": ["0031-006", "0031-007", "0031-008", "0031-009", "0031-010", "0031-011", "0031-012",
+                          "0031-013", "0031-014", "0031-015", "0031-016", "0031-017", "0031-018", "0031-019"]}
+}
