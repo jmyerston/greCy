@@ -1901,7 +1901,7 @@
 13	κομισθῆναι	κομίζω	VERB	V-	Aspect=Perf|Tense=Past|VerbForm=Inf|Voice=Pass	7	ccomp	_	Ref=1.31.2
 14	ἐς	εἰς	ADP	R-	_	16	case	_	Ref=1.31.2
 15	τὸ	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	16	det	_	Ref=1.31.2
-16	ἱρόν	ἱερός	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	13	obl	_	Ref=1.31.2|SpaceAfter=No|ProielLemma=ἱερόν
+16	ἱρόν	ἱερόν	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	13	obl	_	Ref=1.31.2|SpaceAfter=No|ProielLemma=ἱερόν
 17	,	,	PUNCT	Z	_	26	punct	_	Ref=1.31.2
 18	οἱ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Masc|Number=Plur|PronType=Dem	21	det	_	Ref=1.31.2
 19	δέ	δέ	ADV	Df	_	26	discourse	_	Ref=1.31.2
@@ -1954,7 +1954,7 @@
 7	ἀπίκοντο	ἀφικνέομαι	VERB	V-	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Mid	0	root	_	Ref=1.31.2
 8	ἐς	εἰς	ADP	R-	_	10	case	_	Ref=1.31.2
 9	τὸ	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	10	det	_	Ref=1.31.2
-10	ἱρόν	ἱερός	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	7	obl	_	Ref=1.31.2|SpaceAfter=No|ProielLemma=ἱερόν
+10	ἱρόν	ἱερόν	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	7	obl	_	Ref=1.31.2|SpaceAfter=No|ProielLemma=ἱερόν
 11	.	.	PUNCT	Z	_	7	punct	_	Ref=1.31.2
 
 # sent_id = 64562+64563+83399
@@ -2055,7 +2055,7 @@
 13	ἐν	ἐν	ADP	R-	_	16	case	_	Ref=1.31.5
 14	αὐτῷ	αὐτός	DET	Pd	Case=Dat|Gender=Masc,Neut|Number=Sing	16	det	_	Ref=1.31.5
 15	τῷ	ὁ	DET	S-	Case=Dat|Definite=Def|Gender=Masc,Neut|Number=Sing|PronType=Dem	16	det	_	Ref=1.31.5
-16	ἱρῷ	ἱερός	NOUN	Nb	Case=Dat|Gender=Neut|Number=Sing	12	obl	_	Ref=1.31.5|ProielLemma=ἱερόν
+16	ἱρῷ	ἱερόν	NOUN	Nb	Case=Dat|Gender=Neut|Number=Sing	12	obl	_	Ref=1.31.5|ProielLemma=ἱερόν
 17	οἱ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Masc|Number=Plur|PronType=Dem	18	det	_	Ref=1.31.5
 18	νεηνίαι	νεανίας	NOUN	Nb	Case=Nom|Gender=Masc|Number=Plur	20	nsubj	_	Ref=1.31.5
 19	οὐκέτι	οὐκέτι	ADV	Df	Polarity=Neg	20	advmod	_	Ref=1.31.5
@@ -5051,7 +5051,7 @@
 9	δῶρα	δῶρον	NOUN	Nb	Case=Acc|Gender=Neut|Number=Plur	3	obj	_	Ref=1.53.1
 10	ἐς	εἰς	ADP	R-	_	12	case	_	Ref=1.53.1
 11	τὰ	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Neut|Number=Plur|PronType=Dem	12	det	_	Ref=1.53.1
-12	ἱρὰ	ἱερός	NOUN	Nb	Case=Acc|Gender=Neut|Number=Plur	3	obl	_	Ref=1.53.1|ProielLemma=ἱερόν
+12	ἱρὰ	ἱερόν	NOUN	Nb	Case=Acc|Gender=Neut|Number=Plur	3	obl	_	Ref=1.53.1|ProielLemma=ἱερόν
 13	ἐνετέλλετο	ἐντέλλω	VERB	V-	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Mid	0	root	_	Ref=1.53.1
 14	ὁ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	15	det	_	Ref=1.53.1
 15	Κροῖσος	Κροῖσος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	13	nsubj	_	Ref=1.53.1
@@ -6733,7 +6733,7 @@
 2	ὅσον	ὅσος	PRON	Pr	Case=Acc|Gender=Neut|Number=Sing|PronType=Rel	6	obl	_	Ref=1.64.2
 3	ἔποψις	ἔποψις	NOUN	Nb	Case=Nom|Gender=Fem|Number=Sing	6	nsubj	_	Ref=1.64.2
 4	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	5	det	_	Ref=1.64.2
-5	ἱροῦ	ἱερός	NOUN	Nb	Case=Gen|Gender=Masc,Neut|Number=Sing	3	nmod	_	Ref=1.64.2|ProielLemma=ἱερόν
+5	ἱροῦ	ἱερόν	NOUN	Nb	Case=Gen|Gender=Masc,Neut|Number=Sing	3	nmod	_	Ref=1.64.2|ProielLemma=ἱερόν
 6	εἶχε	ἔχω	VERB	V-	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	11	acl	_	Ref=1.64.2|SpaceAfter=No
 7	,	,	PUNCT	Z	_	6	punct	_	Ref=1.64.2
 8	ἐκ	ἐκ	ADP	R-	_	11	case	_	Ref=1.64.2
@@ -7038,7 +7038,7 @@
 7	δὲ	δέ	ADV	Df	_	12	discourse	_	Ref=1.66.1
 8	Λυκούργῳ	Λυκοῦργος	PROPN	Ne	Case=Dat|Gender=Masc|Number=Sing	11	iobj	_	Ref=1.66.1
 9	τελευτήσαντι	τελευτάω	VERB	V-	Aspect=Perf|Case=Dat|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	11	advcl	_	Ref=1.66.1
-10	ἱρὸν	ἱερός	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	11	obj	_	Ref=1.66.1|ProielLemma=ἱερόν
+10	ἱρὸν	ἱερόν	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	11	obj	_	Ref=1.66.1|ProielLemma=ἱερόν
 11	εἱσάμενοι	ἵζω	VERB	V-	Aspect=Perf|Case=Nom|Gender=Masc|Number=Plur|Tense=Past|VerbForm=Part|Voice=Mid	12	advcl	_	Ref=1.66.1
 12	σέβονται	σέβω	VERB	V-	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Mid	4	parataxis	_	Ref=1.66.1
 13	μεγάλως	μέγας	ADV	Df	Degree=Pos	12	advmod	_	Ref=1.66.1|SpaceAfter=No
@@ -14604,7 +14604,7 @@
 25	οὐρανίης	οὐράνιος	ADJ	A-	Case=Gen|Degree=Pos|Gender=Fem|Number=Sing	26	amod	_	Ref=1.105.2
 26	Ἀφροδίτης	Ἀφροδίτη	PROPN	Ne	Case=Gen|Gender=Fem|Number=Sing	28	nmod	_	Ref=1.105.2
 27	τὸ	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	28	det	_	Ref=1.105.2
-28	ἱρόν	ἱερός	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	23	obj	_	Ref=1.105.2|SpaceAfter=No|ProielLemma=ἱερόν
+28	ἱρόν	ἱερόν	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	23	obj	_	Ref=1.105.2|SpaceAfter=No|ProielLemma=ἱερόν
 29	.	.	PUNCT	Z	_	23	punct	_	Ref=1.105.2
 
 # sent_id = 65128
@@ -14613,7 +14613,7 @@
 2	δὲ	δέ	ADV	Df	_	13	discourse	_	Ref=1.105.3
 3	τοῦτο	οὗτος	DET	Pd	Case=Nom|Gender=Neut|Number=Sing	5	det	_	Ref=1.105.3
 4	τὸ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	5	det	_	Ref=1.105.3
-5	ἱρόν	ἱερός	NOUN	Nb	Case=Nom|Gender=Neut|Number=Sing	13	nsubj	_	Ref=1.105.3|SpaceAfter=No|ProielLemma=ἱερόν
+5	ἱρόν	ἱερόν	NOUN	Nb	Case=Nom|Gender=Neut|Number=Sing	13	nsubj	_	Ref=1.105.3|SpaceAfter=No|ProielLemma=ἱερόν
 6	,	,	PUNCT	Z	_	5	punct	_	Ref=1.105.3
 7	ὡς	ὡς	ADV	Dq	PronType=Rel	10	advmod	_	Ref=1.105.3
 8	ἐγὼ	ἐγώ	PRON	Pp	Case=Nom|Gender=Masc|Number=Sing|Person=1|PronType=Prs	10	nsubj	_	Ref=1.105.3
@@ -14622,7 +14622,7 @@
 11	,	,	PUNCT	Z	_	10	punct	_	Ref=1.105.3
 12	πάντων	πᾶς	DET	Px	Case=Gen|Gender=Masc,Neut|Number=Plur	14	det	_	Ref=1.105.3
 13	ἀρχαιότατον	ἀρχαῖος	ADJ	A-	Case=Nom|Degree=Sup|Gender=Neut|Number=Sing	0	root	_	Ref=1.105.3
-14	ἱρῶν	ἱερός	NOUN	Nb	Case=Gen|Gender=Neut|Number=Plur	13	nmod	_	Ref=1.105.3|ProielLemma=ἱερόν
+14	ἱρῶν	ἱερόν	NOUN	Nb	Case=Gen|Gender=Neut|Number=Plur	13	nmod	_	Ref=1.105.3|ProielLemma=ἱερόν
 15	ὅσα	ὅσος	PRON	Pr	Case=Nom|Gender=Neut|Number=Plur|PronType=Rel	18	nsubj	_	Ref=1.105.3
 16	ταύτης	οὗτος	DET	Pd	Case=Gen|Gender=Fem|Number=Sing	18	det	_	Ref=1.105.3
 17	τῆς	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Fem|Number=Sing|PronType=Dem	18	det	_	Ref=1.105.3
@@ -14636,7 +14636,7 @@
 3	τὸ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	6	det	_	Ref=1.105.3
 4	ἐν	ἐν	ADP	R-	_	5	case	_	Ref=1.105.3
 5	Κύπρῳ	Κύπρος	PROPN	Ne	Case=Dat|Gender=Fem|Number=Sing	6	nmod	_	Ref=1.105.3
-6	ἱρὸν	ἱερός	NOUN	Nb	Case=Nom|Gender=Neut|Number=Sing	8	nsubj	_	Ref=1.105.3|ProielLemma=ἱερόν
+6	ἱρὸν	ἱερόν	NOUN	Nb	Case=Nom|Gender=Neut|Number=Sing	8	nsubj	_	Ref=1.105.3|ProielLemma=ἱερόν
 7	ἐνθεῦτεν	ἐντεῦθεν	ADV	Df	_	8	obl:agent	_	Ref=1.105.3
 8	ἐγένετο	γίγνομαι	VERB	V-	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Mid	0	root	_	Ref=1.105.3|SpaceAfter=No
 9	,	,	PUNCT	Z	_	13	punct	_	Ref=1.105.3
@@ -14668,7 +14668,7 @@
 4	Σκυθέων	Σκύθης	NOUN	Nb	Case=Gen|Gender=Masc|Number=Plur	5	nmod	_	Ref=1.105.4
 5	συλήσασι	συλάω	VERB	V-	Aspect=Perf|Case=Dat|Gender=Masc,Neut|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	16	iobj	_	Ref=1.105.4
 6	τὸ	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	7	det	_	Ref=1.105.4
-7	ἱρὸν	ἱερός	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	5	obj	_	Ref=1.105.4|ProielLemma=ἱερόν
+7	ἱρὸν	ἱερόν	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	5	obj	_	Ref=1.105.4|ProielLemma=ἱερόν
 8	τὸ	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	10	det	_	Ref=1.105.4
 9	ἐν	ἐν	ADP	R-	_	10	case	_	Ref=1.105.4
 10	Ἀσκάλωνι	Ἀσκάλων	PROPN	Ne	Case=Dat|Gender=Fem|Number=Sing	7	nmod	_	Ref=1.105.4
@@ -16212,7 +16212,7 @@
 8	οὐνόματι	ὄνομα	NOUN	Nb	Case=Dat|Gender=Neut|Number=Sing	9	obl	_	Ref=1.143.3
 9	ἠγάλλοντο	ἀγάλλω	VERB	V-	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Pass	0	root	_	Ref=1.143.3
 10	καὶ	καί	CCONJ	C-	_	9	cc	_	Ref=1.143.3
-11	ἱρὸν	ἱερός	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	12	obj	_	Ref=1.143.3|ProielLemma=ἱερόν
+11	ἱρὸν	ἱερόν	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	12	obj	_	Ref=1.143.3|ProielLemma=ἱερόν
 12	ἱδρύσαντο	ἱδρύω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Mid	9	conj	_	Ref=1.143.3
 13	ἐπὶ	ἐπί	ADP	R-	_	14	case	_	Ref=1.143.3
 14	σφέων	σφεῖς	PRON	Pp	Case=Gen|Gender=Fem|Number=Plur|Person=3|PronType=Prs	12	obl	_	Ref=1.143.3
@@ -16251,7 +16251,7 @@
 47	ἐς	εἰς	ADP	R-	_	50	case	_	Ref=1.144.1
 48	τὸ	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	50	det	_	Ref=1.144.1
 49	Τριοπικὸν	Τριοπικός	ADJ	A-	Case=Acc|Degree=Pos|Gender=Neut|Number=Sing	50	amod	_	Ref=1.144.1
-50	ἱρόν	ἱερός	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	43	obl	_	Ref=1.144.1|SpaceAfter=No|ProielLemma=ἱερόν
+50	ἱρόν	ἱερόν	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	43	obl	_	Ref=1.144.1|SpaceAfter=No|ProielLemma=ἱερόν
 51	,	,	PUNCT	Z	_	52	punct	_	Ref=1.144.1
 52	ἀλλὰ	ἀλλά	CCONJ	C-	_	40	cc	_	Ref=1.144.1
 53	καὶ	καί	ADV	Df	_	61	advmod	_	LId=1|Ref=1.144.1
@@ -16260,7 +16260,7 @@
 56	τοὺς	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Masc|Number=Plur|PronType=Dem	60	det	_	Ref=1.144.1
 57	περὶ	περί	ADP	R-	_	59	case	_	Ref=1.144.1
 58	τὸ	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	59	det	_	Ref=1.144.1
-59	ἱρόν	ἱερός	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	60	obl	_	Ref=1.144.1|ProielLemma=ἱερόν
+59	ἱρόν	ἱερόν	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	60	obl	_	Ref=1.144.1|ProielLemma=ἱερόν
 60	ἀνομήσαντας	ἀνομέω	VERB	V-	Aspect=Perf|Case=Acc|Gender=Masc|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	61	obj	_	Ref=1.144.1
 61	ἐξεκλήισαν	ἐκκλείω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	40	conj	_	Ref=1.144.1
 62	τῆς	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Fem|Number=Sing|PronType=Dem	63	det	_	Ref=1.144.1
@@ -16288,7 +16288,7 @@
 84	λαμβάνοντας	λαμβάνω	VERB	V-	Case=Acc|Gender=Masc|Number=Plur|Tense=Pres|VerbForm=Part|Voice=Act	89	nsubj	_	Ref=1.144.2
 85	ἐκ	ἐκ	ADP	R-	_	87	case	_	Ref=1.144.2
 86	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	87	det	_	Ref=1.144.2
-87	ἱροῦ	ἱερός	NOUN	Nb	Case=Gen|Gender=Neut|Number=Sing	89	obl	_	Ref=1.144.2|ProielLemma=ἱερόν
+87	ἱροῦ	ἱερόν	NOUN	Nb	Case=Gen|Gender=Neut|Number=Sing	89	obl	_	Ref=1.144.2|ProielLemma=ἱερόν
 88	μὴ	μή	ADV	Df	Polarity=Neg	89	advmod	_	Ref=1.144.2
 89	ἐκφέρειν	ἐκφέρω	VERB	V-	Tense=Pres|VerbForm=Inf|Voice=Act	82	ccomp	_	Ref=1.144.2
 90	ἀλλʼ	ἀλλά	CCONJ	C-	_	89	cc	_	Ref=1.144.2
@@ -18184,7 +18184,7 @@
 1	ἐνθεῦτεν	ἐντεῦθεν	ADV	Df	_	10	advmod	_	Ref=1.160.3
 2	δὲ	δέ	ADV	Df	_	10	discourse	_	Ref=1.160.3
 3	ἐξ	ἐκ	ADP	R-	_	4	case	_	Ref=1.160.3
-4	ἱροῦ	ἱερός	NOUN	Nb	Case=Gen|Gender=Neut|Number=Sing	7	obl	_	Ref=1.160.3|ProielLemma=ἱερόν
+4	ἱροῦ	ἱερόν	NOUN	Nb	Case=Gen|Gender=Neut|Number=Sing	7	obl	_	Ref=1.160.3|ProielLemma=ἱερόν
 5	Ἀθηναίης	Ἀθήνη	PROPN	Ne	Case=Gen|Gender=Fem|Number=Sing	4	nmod	_	Ref=1.160.3
 6	πολιούχου	πολιοῦχος	ADJ	A-	Case=Gen|Degree=Pos|Number=Sing	5	amod	_	Ref=1.160.3
 7	ἀποσπασθεὶς	ἀποσπάω	VERB	V-	Aspect=Perf|Case=Nom|Gender=Masc|Number=Plur|Tense=Past|VerbForm=Part|Voice=Pass	10	advcl	_	Ref=1.160.3
@@ -18692,7 +18692,7 @@
 35	τὰ	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Neut|Number=Plur|PronType=Dem	36	det	_	Ref=1.164.3
 36	ἐν	ἐν	ADP	R-	_	34	nmod	_	Ref=1.164.3
 37	τῶν	ὁ	DET	S-	Case=Gen|Definite=Def|Number=Plur|PronType=Dem	38	det	_	Ref=1.164.3
-38	ἱρῶν	ἱερός	NOUN	Nb	Case=Gen|Gender=Neut|Number=Plur	36	nmod	_	Ref=1.164.3|ProielLemma=ἱερόν
+38	ἱρῶν	ἱερόν	NOUN	Nb	Case=Gen|Gender=Neut|Number=Plur	36	nmod	_	Ref=1.164.3|ProielLemma=ἱερόν
 39	καὶ	καί	CCONJ	C-	_	34	cc	_	Ref=1.164.3
 40	τὰ	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Neut|Number=Plur|PronType=Dem	42	det	_	Ref=1.164.3
 41	ἄλλα	ἄλλος	DET	Px	Case=Acc|Gender=Neut|Number=Plur	42	det	_	Ref=1.164.3
@@ -18922,7 +18922,7 @@
 16	πέντε	πέντε	NUM	Ma	_	15	nummod	_	Ref=1.166.1|SpaceAfter=No
 17	,	,	PUNCT	Z	_	18	punct	_	Ref=1.166.1
 18	καὶ	καί	CCONJ	C-	_	8	cc	_	Ref=1.166.1
-19	ἱρὰ	ἱερός	NOUN	Nb	Case=Acc|Gender=Neut|Number=Plur	20	obj	_	Ref=1.166.1|ProielLemma=ἱερόν
+19	ἱρὰ	ἱερόν	NOUN	Nb	Case=Acc|Gender=Neut|Number=Plur	20	obj	_	Ref=1.166.1|ProielLemma=ἱερόν
 20	ἐνιδρύσαντο	ἐνιδρύω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Mid	8	conj	_	Ref=1.166.1|SpaceAfter=No
 21	.	.	PUNCT	Z	_	8	punct	_	Ref=1.166.1
 
@@ -19730,7 +19730,7 @@
 4	Μυλάσοισι	Μυλάσα	PROPN	Ne	Case=Dat|Gender=Neut|Number=Plur	7	nmod	_	Ref=1.171.6|ProielLemma=Μύλασα
 5	Διὸς	Ζεύς	PROPN	Ne	Case=Gen|Gender=Masc|Number=Sing	7	nmod	_	Ref=1.171.6
 6	Καρίου	Κάριος	ADJ	A-	Case=Gen|Degree=Pos|Gender=Masc|Number=Sing	5	amod	_	Ref=1.171.6
-7	ἱρὸν	ἱερός	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	1	obj	_	Ref=1.171.6|ProielLemma=ἱερόν
+7	ἱρὸν	ἱερόν	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	1	obj	_	Ref=1.171.6|ProielLemma=ἱερόν
 8	ἀρχαῖον	ἀρχαῖος	ADJ	A-	Case=Acc|Degree=Pos|Gender=Neut|Number=Sing	7	amod	_	Ref=1.171.6|SpaceAfter=No
 9	,	,	PUNCT	Z	_	15	punct	_	Ref=1.171.6
 10	τοῦ	ὁ	PRON	Pr	Case=Gen|Gender=Neut|Number=Sing|PronType=Rel	15	iobj	_	Ref=1.171.6
@@ -21008,7 +21008,7 @@
 24	ἑτέρῳ	ἕτερος	ADJ	A-	Case=Dat|Degree=Pos|Gender=Neut|Number=Sing	27	orphan	_	Ref=1.181.2
 25	Διὸς	Ζεύς	PROPN	Ne	Case=Gen|Gender=Masc|Number=Sing	27	nmod	_	Ref=1.181.2
 26	Βήλου	Βῆλος	PROPN	Ne	Case=Gen|Gender=Masc|Number=Sing	25	nmod	_	Ref=1.181.2
-27	ἱρὸν	ἱερός	NOUN	Nb	Case=Nom|Gender=Neut|Number=Sing	7	conj	_	Ref=1.181.2|ProielLemma=ἱερόν
+27	ἱρὸν	ἱερόν	NOUN	Nb	Case=Nom|Gender=Neut|Number=Sing	7	conj	_	Ref=1.181.2|ProielLemma=ἱερόν
 28	χαλκόπυλον	χαλκόπυλος	ADJ	A-	Case=Nom|Degree=Pos|Gender=Neut|Number=Sing	27	amod	_	Ref=1.181.2|SpaceAfter=No
 29	,	,	PUNCT	Z	_	32	punct	_	Ref=1.181.2
 30	καὶ	καί	ADV	Df	_	32	advmod	_	LId=1|Ref=1.181.2
@@ -21032,7 +21032,7 @@
 2	μέσῳ	μέσος	ADJ	A-	Case=Dat|Degree=Pos|Gender=Neut|Number=Sing	8	advmod	_	Ref=1.181.3
 3	δὲ	δέ	ADV	Df	_	8	discourse	_	Ref=1.181.3
 4	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc,Neut|Number=Sing|PronType=Dem	5	det	_	Ref=1.181.3
-5	ἱροῦ	ἱερός	NOUN	Nb	Case=Gen|Gender=Neut|Number=Sing	2	nmod	_	Ref=1.181.3|ProielLemma=ἱερόν
+5	ἱροῦ	ἱερόν	NOUN	Nb	Case=Gen|Gender=Neut|Number=Sing	2	nmod	_	Ref=1.181.3|ProielLemma=ἱερόν
 6	πύργος	πύργος	NOUN	Nb	Case=Nom|Gender=Masc|Number=Sing	8	nsubj:pass	_	Ref=1.181.3
 7	στερεὸς	στερεός	ADJ	A-	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	6	amod	_	Ref=1.181.3
 8	οἰκοδόμηται	οἰκοδομέω	VERB	V-	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Pass	0	root	_	Ref=1.181.3|SpaceAfter=No
@@ -21406,7 +21406,7 @@
 1	τὸ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	4	det	_	Ref=1.183.3
 2	μὲν	μέν	ADV	Df	_	7	discourse	_	Ref=1.183.3
 3	δὴ	δή	ADV	Df	_	7	discourse	_	Ref=1.183.3
-4	ἱρὸν	ἱερός	NOUN	Nb	Case=Nom|Gender=Neut|Number=Sing	7	nsubj:pass	_	Ref=1.183.3|ProielLemma=ἱερόν
+4	ἱρὸν	ἱερόν	NOUN	Nb	Case=Nom|Gender=Neut|Number=Sing	7	nsubj:pass	_	Ref=1.183.3|ProielLemma=ἱερόν
 5	τοῦτο	οὗτος	DET	Pd	Case=Nom|Gender=Neut|Number=Sing	4	det	_	Ref=1.183.3
 6	οὕτω	οὕτως	ADV	Df	_	7	advmod	_	Ref=1.183.3
 7	κεκόσμηται	κοσμέω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Pass	0	root	_	Ref=1.183.3|SpaceAfter=No
@@ -21448,7 +21448,7 @@
 25	ἐπεκόσμησαν	ἐπικοσμέω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	11	acl	_	Ref=1.184.1
 26	καὶ	καί	CCONJ	C-	_	23	cc	_	Ref=1.184.1
 27	τὰ	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Neut|Number=Plur|PronType=Dem	28	det	_	Ref=1.184.1
-28	ἱρά	ἱερός	NOUN	Nb	Case=Acc|Gender=Neut|Number=Plur	23	conj	_	Ref=1.184.1|SpaceAfter=No|ProielLemma=ἱερόν
+28	ἱρά	ἱερόν	NOUN	Nb	Case=Acc|Gender=Neut|Number=Plur	23	conj	_	Ref=1.184.1|SpaceAfter=No|ProielLemma=ἱερόν
 29	,	,	PUNCT	Z	_	34	punct	_	Ref=1.184.1
 30	ἐν	ἐν	ADV	Df	_	34	orphan	_	Ref=1.184.1
 31	δὲ	δέ	ADV	Df	_	34	discourse	_	Ref=1.184.1
@@ -23864,7 +23864,7 @@
 4	ἐπιχωρίην	ἐπιχώριος	ADJ	A-	Case=Acc|Degree=Pos|Gender=Fem|Number=Sing	3	amod	_	Ref=1.199.1
 5	ἱζομένην	ἵζω	VERB	V-	Case=Acc|Gender=Fem|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Mid	13	advcl	_	Ref=1.199.1
 6	ἐς	εἰς	ADP	R-	_	7	case	_	Ref=1.199.1
-7	ἱρὸν	ἱερός	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	5	obl	_	Ref=1.199.1|ProielLemma=ἱερόν
+7	ἱρὸν	ἱερόν	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	5	obl	_	Ref=1.199.1|ProielLemma=ἱερόν
 8	Ἀφροδίτης	Ἀφροδίτη	PROPN	Ne	Case=Gen|Gender=Fem|Number=Sing	7	nmod	_	Ref=1.199.1
 9	ἅπαξ	ἅπαξ	ADV	Df	_	13	advmod	_	Ref=1.199.1
 10	ἐν	ἐν	ADP	R-	_	12	case	_	Ref=1.199.1
@@ -23897,7 +23897,7 @@
 18	ἐλάσασαι	ἐλαύνω	VERB	V-	Aspect=Perf|Case=Nom|Gender=Fem|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	22	advcl	_	Ref=1.199.1
 19	πρὸς	πρός	ADP	R-	_	21	case	_	Ref=1.199.1
 20	τὸ	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	21	det	_	Ref=1.199.1
-21	ἱρὸν	ἱερός	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	22	obl	_	Ref=1.199.1|ProielLemma=ἱερόν
+21	ἱρὸν	ἱερόν	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	22	obl	_	Ref=1.199.1|ProielLemma=ἱερόν
 22	ἑστᾶσι	ἵστημι	VERB	V-	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	Ref=1.199.1|SpaceAfter=No
 23	·	·	PUNCT	Z	_	22	punct	_	Ref=1.199.1
 
@@ -23994,7 +23994,7 @@
 21	μιχθῇ	μείγνυμι	VERB	V-	Aspect=Perf|Mood=Sub|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Pass	12	advcl	_	Ref=1.199.3
 22	ἔξω	ἔξω	ADV	Df	_	21	advmod	_	Ref=1.199.3
 23	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc,Neut|Number=Sing|PronType=Dem	24	det	_	Ref=1.199.3
-24	ἱροῦ	ἱερός	NOUN	Nb	Case=Gen|Gender=Neut|Number=Sing	22	iobj	_	Ref=1.199.3|SpaceAfter=No|ProielLemma=ἱερόν
+24	ἱροῦ	ἱερόν	NOUN	Nb	Case=Gen|Gender=Neut|Number=Sing	22	iobj	_	Ref=1.199.3|SpaceAfter=No|ProielLemma=ἱερόν
 25	·	·	PUNCT	Z	_	8	punct	_	Ref=1.199.3
 
 # sent_id = 65808
@@ -29888,7 +29888,7 @@
 59	,	,	PUNCT	Z	_	60	punct	_	Ref=4.181.2
 60	ἔχοντες	ἔχω	VERB	V-	Case=Nom|Gender=Masc|Number=Plur|Tense=Pres|VerbForm=Part|Voice=Act	58	acl	_	Ref=4.181.2
 61	τὸ	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	62	det	_	Ref=4.181.2
-62	ἱρὸν	ἱερός	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	60	obj	_	Ref=4.181.2|ProielLemma=ἱερόν
+62	ἱρὸν	ἱερόν	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	60	obj	_	Ref=4.181.2|ProielLemma=ἱερόν
 63	ἀπὸ	ἀπό	ADP	R-	_	66	case	_	Ref=4.181.2
 64	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	66	det	_	Ref=4.181.2
 65	Θηβαιέος	Θηβαιεύς	ADJ	A-	Case=Gen|Degree=Pos|Gender=Masc|Number=Sing	66	amod	_	Ref=4.181.2
@@ -30940,7 +30940,7 @@
 4	καὶ	καί	ADV	Df	_	10	advmod	_	LId=1|Ref=4.189.3
 5	ὀλολυγὴ	ὀλολυγή	NOUN	Nb	Case=Nom|Gender=Fem|Number=Sing	1	nsubj	_	Ref=4.189.3
 6	ἐν	ἐν	ADP	R-	_	7	case	_	Ref=4.189.3
-7	ἱροῖσι	ἱερός	NOUN	Nb	Case=Dat|Gender=Masc|Number=Plur	5	nmod	_	Ref=4.189.3
+7	ἱροῖσι	ἱερόν	NOUN	Nb	Case=Dat|Gender=Masc|Number=Plur	5	nmod	_	Ref=4.189.3
 8	ἐνθαῦτα	ἐνταῦθα	ADV	Df	_	10	advmod	_	Ref=4.189.3
 9	πρῶτον	πρότερος	ADJ	Mo	Case=Acc|Gender=Neut|Number=Sing	10	advmod	_	Ref=4.189.3|ProielLemma=πρῶτος
 10	γενέσθαι	γίγνομαι	VERB	V-	Aspect=Perf|Tense=Past|VerbForm=Inf|Voice=Mid	1	xcomp	_	Ref=4.189.3|SpaceAfter=No
@@ -39158,7 +39158,7 @@
 6	γράμματα	γράμμα	NOUN	Nb	Case=Acc|Gender=Neut|Number=Plur	1	obj	_	Ref=5.59.1
 7	ἐν	ἐν	ADP	R-	_	9	case	_	Ref=5.59.1
 8	τῷ	ὁ	DET	S-	Case=Dat|Definite=Def|Gender=Masc,Neut|Number=Sing|PronType=Dem	9	det	_	Ref=5.59.1
-9	ἱρῷ	ἱερός	NOUN	Nb	Case=Dat|Gender=Neut|Number=Sing	1	obl	_	Ref=5.59.1|ProielLemma=ἱερόν
+9	ἱρῷ	ἱερόν	NOUN	Nb	Case=Dat|Gender=Neut|Number=Sing	1	obl	_	Ref=5.59.1|ProielLemma=ἱερόν
 10	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	11	det	_	Ref=5.59.1
 11	Ἀπόλλωνος	Ἀπόλλων	PROPN	Ne	Case=Gen|Gender=Masc|Number=Sing	9	nmod	_	Ref=5.59.1
 12	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	13	det	_	Ref=5.59.1
@@ -39354,7 +39354,7 @@
 24	καὶ	καί	ADV	Df	_	27	advmod	_	LId=1|Ref=5.61.2
 25	Ἀχαιίης	Ἀχαία	PROPN	Ne	Case=Gen|Gender=Fem|Number=Sing	26	nmod	_	Ref=5.61.2
 26	Δήμητρος	Δημήτηρ	PROPN	Ne	Case=Gen|Gender=Fem|Number=Sing	27	nmod	_	Ref=5.61.2
-27	ἱρόν	ἱερός	NOUN	Nb	Case=Nom|Gender=Neut|Number=Sing	18	conj	_	Ref=5.61.2|ProielLemma=ἱερόν
+27	ἱρόν	ἱερόν	NOUN	Nb	Case=Nom|Gender=Neut|Number=Sing	18	conj	_	Ref=5.61.2|ProielLemma=ἱερόν
 28	τε	τε	CCONJ	C-	_	27	cc	_	Ref=5.61.2
 29	καὶ	καί	CCONJ	C-	_	27	cc	_	Ref=5.61.2
 30	ὄργια	ὄργια	NOUN	Nb	Case=Nom|Gender=Neut|Number=Plur	27	conj	_	Ref=5.61.2|SpaceAfter=No
@@ -41181,7 +41181,7 @@
 25	ἔσιθι	εἰσέρχομαι	VERB	V-	Mood=Imp|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	23	conj	_	LId=2|Ref=5.72.3|ProielLemma=εἴσειμι
 26	ἐς	εἰς	ADP	R-	_	28	case	_	Ref=5.72.3
 27	τὸ	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	28	det	_	Ref=5.72.3
-28	ἱρόν	ἱερός	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	25	obl	_	Ref=5.72.3|SpaceAfter=No|ProielLemma=ἱερόν
+28	ἱρόν	ἱερόν	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	25	obl	_	Ref=5.72.3|SpaceAfter=No|ProielLemma=ἱερόν
 29	·	·	PUNCT	Z	_	23	punct	_	Ref=5.72.3
 
 # sent_id = 70278
@@ -43534,7 +43534,7 @@
 21	ἔλιπον	λείπω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	1	parataxis	_	Ref=5.90.2
 22	ἐν	ἐν	ADP	R-	_	24	case	_	Ref=5.90.2
 23	τῷ	ὁ	DET	S-	Case=Dat|Definite=Def|Gender=Masc,Neut|Number=Sing|PronType=Dem	24	det	_	Ref=5.90.2
-24	ἱρῷ	ἱερός	NOUN	Nb	Case=Dat|Gender=Neut|Number=Sing	21	obl	_	Ref=5.90.2|SpaceAfter=No|ProielLemma=ἱερόν
+24	ἱρῷ	ἱερόν	NOUN	Nb	Case=Dat|Gender=Neut|Number=Sing	21	obl	_	Ref=5.90.2|SpaceAfter=No|ProielLemma=ἱερόν
 25	,	,	PUNCT	Z	_	21	punct	_	Ref=5.90.2
 26	καταλειφθέντας	καταλείπω	VERB	V-	Aspect=Perf|Case=Acc|Gender=Masc|Number=Plur|Tense=Past|VerbForm=Part|Voice=Pass	30	obj	_	Ref=5.90.2
 27	δὲ	δέ	ADV	Df	_	30	discourse	_	Ref=5.90.2
@@ -45230,7 +45230,7 @@
 7	δὲ	δέ	ADV	Df	_	10	discourse	_	Ref=5.102.1
 8	αὐτῇσι	αὐτός	PRON	Pp	Case=Dat|Gender=Fem|Number=Plur|Person=3|PronType=Prs	10	orphan	_	Ref=5.102.1
 9	καὶ	καί	ADV	Df	_	10	advmod	_	LId=1|Ref=5.102.1
-10	ἱρὸν	ἱερός	NOUN	Nb	Case=Nom|Gender=Neut|Number=Sing	4	conj	_	Ref=5.102.1|ProielLemma=ἱερόν
+10	ἱρὸν	ἱερόν	NOUN	Nb	Case=Nom|Gender=Neut|Number=Sing	4	conj	_	Ref=5.102.1|ProielLemma=ἱερόν
 11	ἐπιχωρίης	ἐπιχώριος	ADJ	A-	Case=Gen|Degree=Pos|Gender=Fem|Number=Sing	12	amod	_	Ref=5.102.1
 12	θεοῦ	θεός	NOUN	Nb	Case=Gen|Gender=Fem|Number=Sing	10	nmod	_	Ref=5.102.1
 13	Κυβήβης	Κυβήβη	PROPN	Ne	Case=Gen|Gender=Fem|Number=Sing	12	appos	_	Ref=5.102.1|SpaceAfter=No|ProielLemma=Κυβέλη
@@ -45247,7 +45247,7 @@
 7	τὰ	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Neut|Number=Plur|PronType=Dem	10	det	_	Ref=5.102.1
 8	ἐν	ἐν	ADP	R-	_	9	case	_	Ref=5.102.1
 9	Ἕλλησι	Ἕλλην	NOUN	Nb	Case=Dat|Gender=Masc|Number=Plur	10	nmod	_	Ref=5.102.1
-10	ἱρά	ἱερός	NOUN	Nb	Case=Acc|Gender=Neut|Number=Plur	6	obj	_	Ref=5.102.1|SpaceAfter=No|ProielLemma=ἱερόν
+10	ἱρά	ἱερόν	NOUN	Nb	Case=Acc|Gender=Neut|Number=Plur	6	obj	_	Ref=5.102.1|SpaceAfter=No|ProielLemma=ἱερόν
 11	.	.	PUNCT	Z	_	6	punct	_	Ref=5.102.1
 
 # sent_id = 70515
@@ -46985,7 +46985,7 @@
 18	πόλις	πόλις	NOUN	Nb	Case=Nom|Gender=Fem|Number=Sing	22	nsubj:pass	_	Ref=6.25.2
 19	οὔτε	οὔτε	CCONJ	C-	_	18	cc	_	Ref=6.25.2
 20	τὰ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Neut|Number=Plur|PronType=Dem	21	det	_	Ref=6.25.2
-21	ἱρὰ	ἱερός	NOUN	Nb	Case=Nom|Gender=Neut|Number=Plur	18	conj	_	Ref=6.25.2|ProielLemma=ἱερόν
+21	ἱρὰ	ἱερόν	NOUN	Nb	Case=Nom|Gender=Neut|Number=Plur	18	conj	_	Ref=6.25.2|ProielLemma=ἱερόν
 22	ἐνεπρήσθη	ἐμπίμπρημι	VERB	V-	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Pass	0	root	_	Ref=6.25.2|SpaceAfter=No
 23	.	.	PUNCT	Z	_	22	punct	_	Ref=6.25.2
 
@@ -47784,7 +47784,7 @@
 8	ἐνεπίμπρασαν	ἐμπίμπρημι	VERB	V-	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	4	conj	_	Ref=6.32.1
 9	αὐτοῖσι	αὐτός	DET	Pd	Case=Dat|Gender=Neut|Number=Plur	11	det	_	Ref=6.32.1
 10	τοῖσι	ὁ	DET	S-	Case=Dat|Definite=Def|Gender=Neut|Number=Plur|PronType=Dem	11	det	_	Ref=6.32.1
-11	ἱροῖσι	ἱερός	NOUN	Nb	Case=Dat|Gender=Neut|Number=Plur	8	obl	_	Ref=6.32.1|SpaceAfter=No|ProielLemma=ἱερόν
+11	ἱροῖσι	ἱερόν	NOUN	Nb	Case=Dat|Gender=Neut|Number=Plur	8	obl	_	Ref=6.32.1|SpaceAfter=No|ProielLemma=ἱερόν
 12	.	.	PUNCT	Z	_	4	punct	_	Ref=6.32.1
 
 # sent_id = 70791
@@ -48079,7 +48079,7 @@
 15	ἀπιόντας	ἄπειμι	VERB	V-	Case=Acc|Gender=Masc|Number=Plur|Tense=Pres|VerbForm=Part|Voice=Act	22	advcl	_	LId=2|Ref=6.34.2
 16	ἐκ	ἐκ	ADP	R-	_	18	case	_	Ref=6.34.2
 17	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	18	det	_	Ref=6.34.2
-18	ἱροῦ	ἱερός	NOUN	Nb	Case=Gen|Gender=Neut|Number=Sing	15	obl	_	Ref=6.34.2|ProielLemma=ἱερόν
+18	ἱροῦ	ἱερόν	NOUN	Nb	Case=Gen|Gender=Neut|Number=Sing	15	obl	_	Ref=6.34.2|ProielLemma=ἱερόν
 19	πρῶτος	πρότερος	ADJ	Mo	Case=Nom|Gender=Masc|Number=Sing	22	xcomp	_	Ref=6.34.2|ProielLemma=πρῶτος
 20	ἐπὶ	ἐπί	ADP	R-	_	21	case	_	Ref=6.34.2
 21	ξείνια	ξένιος	ADJ	A-	Case=Acc|Degree=Pos|Gender=Neut|Number=Plur	22	obl	_	Ref=6.34.2
@@ -51830,7 +51830,7 @@
 7	τὸ	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	10	det	_	Ref=6.61.3
 8	τῆς	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Fem|Number=Sing|PronType=Dem	9	det	_	Ref=6.61.3
 9	Ἑλένης	Ἑλένη	PROPN	Ne	Case=Gen|Gender=Fem|Number=Sing	10	nmod	_	Ref=6.61.3
-10	ἱρόν	ἱερός	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	1	obl	_	Ref=6.61.3|SpaceAfter=No|ProielLemma=ἱερόν
+10	ἱρόν	ἱερόν	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	1	obl	_	Ref=6.61.3|SpaceAfter=No|ProielLemma=ἱερόν
 11	.	.	PUNCT	Z	_	1	punct	_	Ref=6.61.3
 
 # sent_id = 70966
@@ -51845,7 +51845,7 @@
 8	ὕπερθε	ὕπερθεν	ADP	R-	_	11	case	_	Ref=6.61.3
 9	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	11	det	_	Ref=6.61.3
 10	Φοιβηίου	Φοίβειος	ADJ	A-	Case=Gen|Degree=Pos|Gender=Neut|Number=Sing	11	amod	_	Ref=6.61.3
-11	ἱροῦ	ἱερός	NOUN	Nb	Case=Gen|Gender=Neut|Number=Sing	7	appos	_	Ref=6.61.3|SpaceAfter=No|ProielLemma=ἱερόν
+11	ἱροῦ	ἱερόν	NOUN	Nb	Case=Gen|Gender=Neut|Number=Sing	7	appos	_	Ref=6.61.3|SpaceAfter=No|ProielLemma=ἱερόν
 12	.	.	PUNCT	Z	_	7	punct	_	Ref=6.61.3
 
 # sent_id = 70967
@@ -51880,7 +51880,7 @@
 4	ἀπιούσῃ	ἄπειμι	VERB	V-	Case=Dat|Gender=Fem|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Act	12	advcl	_	LId=2|Ref=6.61.4
 5	ἐκ	ἐκ	ADP	R-	_	7	case	_	Ref=6.61.4
 6	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	7	det	_	Ref=6.61.4
-7	ἱροῦ	ἱερός	NOUN	Nb	Case=Gen|Gender=Neut|Number=Sing	4	obl	_	Ref=6.61.4|ProielLemma=ἱερόν
+7	ἱροῦ	ἱερόν	NOUN	Nb	Case=Gen|Gender=Neut|Number=Sing	4	obl	_	Ref=6.61.4|ProielLemma=ἱερόν
 8	τῇ	ὁ	DET	S-	Case=Dat|Definite=Def|Gender=Fem|Number=Sing|PronType=Dem	9	det	_	Ref=6.61.4
 9	τροφῷ	τροφός	NOUN	Nb	Case=Dat|Gender=Fem|Number=Sing	12	iobj	_	Ref=6.61.4
 10	γυναῖκα	γυνή	NOUN	Nb	Case=Acc|Gender=Fem|Number=Sing	12	nsubj:pass	_	Ref=6.61.4
@@ -54156,7 +54156,7 @@
 77	,	,	PUNCT	Z	_	76	punct	_	Ref=6.75.3
 78	ὅτι	ὅτι	SCONJ	G-	_	91	mark	_	Ref=6.75.3
 79	ἐξ	ἐκ	ADP	R-	_	80	case	_	Ref=6.75.3
-80	ἱροῦ	ἱερός	NOUN	Nb	Case=Gen|Gender=Neut|Number=Sing	90	obl	_	Ref=6.75.3|ProielLemma=ἱερόν
+80	ἱροῦ	ἱερόν	NOUN	Nb	Case=Gen|Gender=Neut|Number=Sing	90	obl	_	Ref=6.75.3|ProielLemma=ἱερόν
 81	αὐτῶν	αὐτός	PRON	Pp	Case=Gen|Gender=Masc|Number=Plur|Person=3|PronType=Prs	80	det	_	Ref=6.75.3
 82	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc,Neut|Number=Sing|PronType=Dem	83	det	_	Ref=6.75.3
 83	Ἄργου	Ἄργος	PROPN	Ne	Case=Gen|Gender=Masc|Number=Sing	80	nmod	_	Ref=6.75.3
@@ -54574,7 +54574,7 @@
 15	τοὺς	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Masc|Number=Plur|PronType=Dem	19	det	_	Ref=6.79.1
 16	ἐν	ἐν	ADP	R-	_	18	case	_	Ref=6.79.1
 17	τῷ	ὁ	DET	S-	Case=Dat|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	18	det	_	Ref=6.79.1
-18	ἱρῷ	ἱερός	NOUN	Nb	Case=Dat|Gender=Neut|Number=Sing	19	obl	_	Ref=6.79.1|ProielLemma=ἱερόν
+18	ἱρῷ	ἱερόν	NOUN	Nb	Case=Dat|Gender=Neut|Number=Sing	19	obl	_	Ref=6.79.1|ProielLemma=ἱερόν
 19	ἀπεργμένους	ἀπείργω	VERB	V-	Aspect=Perf|Case=Acc|Gender=Masc|Number=Plur|Tense=Past|VerbForm=Part|Voice=Pass	8	obj	_	Ref=6.79.1|SpaceAfter=No
 20	,	,	PUNCT	Z	_	21	punct	_	Ref=6.79.1
 21	ἐξεκάλεε	ἐκκαλέω	VERB	V-	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	8	conj	_	Ref=6.79.1
@@ -57173,7 +57173,7 @@
 7	τοῦτο	οὗτος	ADJ	Pd	Case=Acc|Gender=Neut|Number=Sing	12	obl	_	Ref=6.101.3
 8	μὲν	μέν	ADV	Df	_	12	discourse	_	Ref=6.101.3
 9	τὰ	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Neut|Number=Plur|PronType=Dem	10	det	_	Ref=6.101.3
-10	ἱρὰ	ἱερός	NOUN	Nb	Case=Acc|Gender=Neut|Number=Plur	11	obj	_	Ref=6.101.3|ProielLemma=ἱερόν
+10	ἱρὰ	ἱερόν	NOUN	Nb	Case=Acc|Gender=Neut|Number=Plur	11	obj	_	Ref=6.101.3|ProielLemma=ἱερόν
 11	συλήσαντες	συλάω	VERB	V-	Aspect=Perf|Case=Nom|Gender=Masc|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	12	advcl	_	Ref=6.101.3
 12	ἐνέπρησαν	ἐμπίμπρημι	VERB	V-	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	Ref=6.101.3|SpaceAfter=No
 13	,	,	PUNCT	Z	_	14	punct	_	Ref=6.101.3
@@ -57182,7 +57182,7 @@
 16	ἐν	ἐν	ADP	R-	_	17	case	_	Ref=6.101.3
 17	Σάρδισι	Σάρδεις	PROPN	Ne	Case=Dat|Gender=Fem|Number=Plur	18	obl	_	Ref=6.101.3
 18	κατακαυθέντων	κατακαίω	VERB	V-	Aspect=Perf|Case=Gen|Gender=Neut|Number=Plur|Tense=Past|VerbForm=Part|Voice=Pass	19	acl	_	Ref=6.101.3
-19	ἱρῶν	ἱερός	NOUN	Nb	Case=Gen|Gender=Neut|Number=Plur	14	iobj	_	Ref=6.101.3|SpaceAfter=No|ProielLemma=ἱερόν
+19	ἱρῶν	ἱερόν	NOUN	Nb	Case=Gen|Gender=Neut|Number=Plur	14	iobj	_	Ref=6.101.3|SpaceAfter=No|ProielLemma=ἱερόν
 20	,	,	PUNCT	Z	_	25	punct	_	Ref=6.101.3
 21	τοῦτο	οὗτος	ADJ	Pd	Case=Acc|Gender=Neut|Number=Sing	25	obl	_	Ref=6.101.3
 22	δὲ	δέ	ADV	Df	_	21	discourse	_	Ref=6.101.3
@@ -57660,7 +57660,7 @@
 18	τῇ	ὁ	DET	S-	Case=Dat|Definite=Def|Gender=Fem|Number=Sing|PronType=Dem	19	det	_	Ref=6.105.3
 19	ἀκροπόλι	ἀκρόπολις	NOUN	Nb	Case=Dat|Gender=Fem|Number=Sing	16	obl	_	Ref=6.105.3
 20	Πανὸς	Πάν	PROPN	Ne	Case=Gen|Gender=Masc|Number=Sing	21	nmod	_	Ref=6.105.3
-21	ἱρόν	ἱερός	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	16	obj	_	Ref=6.105.3|SpaceAfter=No|ProielLemma=ἱερόν
+21	ἱρόν	ἱερόν	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	16	obj	_	Ref=6.105.3|SpaceAfter=No|ProielLemma=ἱερόν
 22	,	,	PUNCT	Z	_	23	punct	_	Ref=6.105.3
 23	καὶ	καί	CCONJ	C-	_	16	cc	_	Ref=6.105.3
 24	αὐτὸν	αὐτός	PRON	Pp	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	33	obj	_	Ref=6.105.3
@@ -59289,7 +59289,7 @@
 29	ἐξ	ἐκ	ADP	R-	_	32	case	_	Ref=6.118.1
 30	οὗ	ὅς	PRON	Pr	Case=Gen|Gender=Masc,Neut|Number=Sing|PronType=Rel	32	det	_	Ref=6.118.1
 31	ἦν	εἰμί	AUX	V-	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	32	cop	_	LId=1|Ref=6.118.1
-32	ἱροῦ	ἱερός	NOUN	Nb	Case=Gen|Gender=Neut|Number=Sing	27	ccomp	_	Ref=6.118.1|SpaceAfter=No|ProielLemma=ἱερόν
+32	ἱροῦ	ἱερόν	NOUN	Nb	Case=Gen|Gender=Neut|Number=Sing	27	ccomp	_	Ref=6.118.1|SpaceAfter=No|ProielLemma=ἱερόν
 33	,	,	PUNCT	Z	_	32	punct	_	Ref=6.118.1
 34	ἔπλεε	πλέω	VERB	V-	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	10	parataxis	_	Ref=6.118.1
 35	τῇ	ὁ	DET	S-	Case=Dat|Definite=Def|Gender=Fem|Number=Sing|PronType=Dem	37	det	_	Ref=6.118.1
@@ -59316,7 +59316,7 @@
 13	τε	τε	CCONJ	C-	_	2	cc	_	Ref=6.118.2
 14	ἐς	εἰς	ADP	R-	_	16	case	_	Ref=6.118.2
 15	τὸ	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	16	det	_	Ref=6.118.2
-16	ἱρὸν	ἱερός	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	12	obl	_	Ref=6.118.2|ProielLemma=ἱερόν
+16	ἱρὸν	ἱερόν	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	12	obl	_	Ref=6.118.2|ProielLemma=ἱερόν
 17	τὸ	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	18	det	_	Ref=6.118.2
 18	ἄγαλμα	ἄγαλμα	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	12	obj	_	Ref=6.118.2
 19	καὶ	καί	CCONJ	C-	_	2	cc	_	Ref=6.118.2
@@ -63118,7 +63118,7 @@
 19	ἄλσεα	ἄλσος	NOUN	Nb	Case=Acc|Gender=Neut|Number=Plur	16	obj	_	Ref=7.8B.3
 20	καὶ	καί	CCONJ	C-	_	19	cc	_	Ref=7.8B.3
 21	τὰ	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Neut|Number=Plur|PronType=Dem	22	det	_	Ref=7.8B.3
-22	ἱρά	ἱερός	NOUN	Nb	Case=Acc|Gender=Neut|Number=Plur	19	conj	_	Ref=7.8B.3|SpaceAfter=No|ProielLemma=ἱερόν
+22	ἱρά	ἱερόν	NOUN	Nb	Case=Acc|Gender=Neut|Number=Plur	19	conj	_	Ref=7.8B.3|SpaceAfter=No|ProielLemma=ἱερόν
 23	·	·	PUNCT	Z	_	16	punct	_	Ref=7.8B.3
 
 # sent_id = 71536
@@ -67480,7 +67480,7 @@
 30	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	31	det	_	Ref=7.33.1
 31	Πρωτεσίλεω	Πρωτεσίλαος	PROPN	Ne	Case=Gen|Gender=Masc|Number=Sing	33	nmod	_	Ref=7.33.1
 32	τὸ	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	33	det	_	Ref=7.33.1
-33	ἱρὸν	ἱερός	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	36	obl	_	Ref=7.33.1|ProielLemma=ἱερόν
+33	ἱρὸν	ἱερόν	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	36	obl	_	Ref=7.33.1|ProielLemma=ἱερόν
 34	ἐς	εἰς	ADP	R-	_	35	case	_	Ref=7.33.1
 35	Ἐλαιοῦντα	Ἐλαιοῦς	PROPN	Ne	Case=Acc|Gender=Masc|Number=Sing	33	nmod	_	Ref=7.33.1
 36	ἀγινεόμενος	ἀγινέω	VERB	V-	Case=Nom|Gender=Masc|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Mid	39	advcl	_	Ref=7.33.1
@@ -74546,7 +74546,7 @@
 18	οἱ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Masc|Number=Plur|PronType=Dem	19	det	_	Ref=7.111.2
 19	προφητεύοντες	προφητεύω	VERB	V-	Case=Nom|Gender=Masc|Number=Plur|Tense=Pres|VerbForm=Part|Voice=Act	9	conj	_	Ref=7.111.2
 20	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	21	det	_	Ref=7.111.2
-21	ἱροῦ	ἱερός	NOUN	Nb	Case=Gen|Gender=Neut|Number=Sing	19	nmod	_	Ref=7.111.2|SpaceAfter=No|ProielLemma=ἱερόν
+21	ἱροῦ	ἱερόν	NOUN	Nb	Case=Gen|Gender=Neut|Number=Sing	19	nmod	_	Ref=7.111.2|SpaceAfter=No|ProielLemma=ἱερόν
 22	,	,	PUNCT	Z	_	27	punct	_	Ref=7.111.2
 23	πρόμαντις	πρόμαντις	NOUN	Nb	Case=Nom|Gender=Fem|Number=Sing	27	nsubj	_	Ref=7.111.2
 24	δὲ	δέ	ADV	Df	_	27	discourse	_	Ref=7.111.2
@@ -77772,7 +77772,7 @@
 3	ποιήσασι	ποιέω	VERB	V-	Aspect=Perf|Case=Dat|Gender=Masc|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	17	advcl	_	Ref=7.140.1
 4	περὶ	περί	ADP	R-	_	6	case	_	Ref=7.140.1
 5	τὸ	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	6	det	_	Ref=7.140.1
-6	ἱρὸν	ἱερός	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	3	obl	_	Ref=7.140.1|ProielLemma=ἱερόν
+6	ἱρὸν	ἱερόν	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	3	obl	_	Ref=7.140.1|ProielLemma=ἱερόν
 7	τὰ	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Neut|Number=Plur|PronType=Dem	8	det	_	Ref=7.140.1
 8	νομιζόμενα	νομίζω	VERB	V-	Case=Acc|Gender=Neut|Number=Plur|Tense=Pres|VerbForm=Part|Voice=Pass	3	obj	_	Ref=7.140.1|SpaceAfter=No
 9	,	,	PUNCT	Z	_	3	punct	_	Ref=7.140.1
@@ -83247,7 +83247,7 @@
 13	ἐν	ἐν	ADV	Df	_	10	parataxis	_	Ref=7.176.1
 14	δὲ	δέ	ADV	Df	_	13	discourse	_	Ref=7.176.1
 15	Ἀρτέμιδος	Ἄρτεμις	PROPN	Ne	Case=Gen|Gender=Fem|Number=Sing	16	nmod	_	Ref=7.176.1
-16	ἱρόν	ἱερός	NOUN	Nb	Case=Nom|Gender=Neut|Number=Sing	13	nsubj	_	Ref=7.176.1|SpaceAfter=No|ProielLemma=ἱερόν
+16	ἱρόν	ἱερόν	NOUN	Nb	Case=Nom|Gender=Neut|Number=Sing	13	nsubj	_	Ref=7.176.1|SpaceAfter=No|ProielLemma=ἱερόν
 17	.	.	PUNCT	Z	_	13	punct	_	Ref=7.176.1
 
 # sent_id = 72561
@@ -85141,7 +85141,7 @@
 14	κατεργάσασθαι	κατεργάζομαι	VERB	V-	Aspect=Perf|Tense=Past|VerbForm=Inf|Voice=Mid	6	ccomp	_	Ref=7.189.3|SpaceAfter=No
 15	,	,	PUNCT	Z	_	16	punct	_	Ref=7.189.3
 16	καὶ	καί	CCONJ	C-	_	6	cc	_	Ref=7.189.3
-17	ἱρὸν	ἱερός	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	20	obj	_	Ref=7.189.3|ProielLemma=ἱερόν
+17	ἱρὸν	ἱερόν	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	20	obj	_	Ref=7.189.3|ProielLemma=ἱερόν
 18	ἀπελθόντες	ἀπέρχομαι	VERB	V-	Aspect=Perf|Case=Nom|Gender=Masc|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	20	advcl	_	Ref=7.189.3
 19	Βορέω	Βορέας	PROPN	Ne	Case=Gen|Gender=Masc|Number=Sing	17	nmod	_	Ref=7.189.3
 20	ἱδρύσαντο	ἱδρύω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Mid	6	conj	_	Ref=7.189.3
@@ -86243,7 +86243,7 @@
 34	τῷ	ὁ	PRON	Pr	Case=Dat|Gender=Masc|Number=Sing|PronType=Rel	39	obl	_	Ref=7.200.2
 35	Δήμητρός	Δημήτηρ	PROPN	Ne	Case=Gen|Gender=Fem|Number=Sing	37	nmod	_	Ref=7.200.2
 36	τε	τε	CCONJ	C-	_	39	cc	_	Ref=7.200.2
-37	ἱρὸν	ἱερός	NOUN	Nb	Case=Nom|Gender=Neut|Number=Sing	39	nsubj:pass	_	Ref=7.200.2|ProielLemma=ἱερόν
+37	ἱρὸν	ἱερόν	NOUN	Nb	Case=Nom|Gender=Neut|Number=Sing	39	nsubj:pass	_	Ref=7.200.2|ProielLemma=ἱερόν
 38	Ἀμφικτυονίδος	Ἀμφικτυονίς	ADJ	A-	Case=Gen|Degree=Pos|Gender=Fem|Number=Sing	35	amod	_	Ref=7.200.2
 39	ἵδρυται	ἱδρύω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Pass	28	acl	_	Ref=7.200.2
 40	καὶ	καί	CCONJ	C-	_	39	cc	_	Ref=7.200.2
@@ -86254,7 +86254,7 @@
 45	αὐτοῦ	αὐτός	DET	Pd	Case=Gen|Gender=Masc,Neut|Number=Sing	47	det	_	Ref=7.200.2
 46	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	47	det	_	Ref=7.200.2
 47	Ἀμφικτύονος	Ἀμφικτύων	PROPN	Ne	Case=Gen|Gender=Masc|Number=Sing	48	nmod	_	Ref=7.200.2
-48	ἱρόν	ἱερός	NOUN	Nb	Case=Nom|Gender=Neut|Number=Sing	39	conj	_	Ref=7.200.2|SpaceAfter=No|ProielLemma=ἱερόν
+48	ἱρόν	ἱερόν	NOUN	Nb	Case=Nom|Gender=Neut|Number=Sing	39	conj	_	Ref=7.200.2|SpaceAfter=No|ProielLemma=ἱερόν
 49	.	.	PUNCT	Z	_	15	punct	_	Ref=7.200.2
 
 # sent_id = 72698
@@ -93393,7 +93393,7 @@
 15	τὸ	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	16	det	_	Ref=MATT_4.5
 16	πτερύγιον	πτερύγιον	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	12	obl	_	Ref=MATT_4.5
 17	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	18	det	_	Ref=MATT_4.5
-18	ἱεροῦ	ἱερός	NOUN	Nb	Case=Gen|Gender=Neut|Number=Sing	16	nmod	_	Ref=MATT_4.5|SpaceAfter=No|ProielLemma=ἱερόν
+18	ἱεροῦ	ἱερόν	NOUN	Nb	Case=Gen|Gender=Neut|Number=Sing	16	nmod	_	Ref=MATT_4.5|SpaceAfter=No|ProielLemma=ἱερόν
 19	,	,	PUNCT	Z	_	20	punct	_	Ref=MATT_4.5
 20	καὶ	καί	CCONJ	C-	_	2	cc	_	Ref=MATT_4.6
 21	λέγει	λέγω	VERB	V-	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	conj	_	Ref=MATT_4.6
@@ -98103,7 +98103,7 @@
 11	ἱερεῖς	ἱερεύς	NOUN	Nb	Case=Nom|Gender=Masc|Number=Plur	17	nsubj	_	Ref=MATT_12.5
 12	ἐν	ἐν	ADP	R-	_	14	case	_	Ref=MATT_12.5
 13	τῷ	ὁ	DET	S-	Case=Dat|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	14	det	_	Ref=MATT_12.5
-14	ἱερῷ	ἱερός	NOUN	Nb	Case=Dat|Gender=Neut|Number=Sing	11	nmod	_	Ref=MATT_12.5|ProielLemma=ἱερόν
+14	ἱερῷ	ἱερόν	NOUN	Nb	Case=Dat|Gender=Neut|Number=Sing	11	nmod	_	Ref=MATT_12.5|ProielLemma=ἱερόν
 15	τὸ	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	16	det	_	Ref=MATT_12.5
 16	σάββατον	σάββατον	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	17	obj	_	Ref=MATT_12.5
 17	βεβηλοῦσιν	βεβηλόω	VERB	V-	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	ccomp	_	Ref=MATT_12.5
@@ -98119,7 +98119,7 @@
 3	ὑμῖν	σύ	PRON	Pp	Case=Dat|Gender=Fem,Masc|Number=Plur|Person=2|PronType=Prs	1	iobj	_	Ref=MATT_12.6
 4	ὅτι	ὅτι	SCONJ	G-	_	8	mark	_	Ref=MATT_12.6
 5	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	6	det	_	Ref=MATT_12.6
-6	ἱεροῦ	ἱερός	NOUN	Nb	Case=Gen|Gender=Neut|Number=Sing	7	iobj	_	Ref=MATT_12.6|ProielLemma=ἱερόν
+6	ἱεροῦ	ἱερόν	NOUN	Nb	Case=Gen|Gender=Neut|Number=Sing	7	iobj	_	Ref=MATT_12.6|ProielLemma=ἱερόν
 7	μεῖζόν	μέγας	ADJ	A-	Case=Nom|Degree=Cmp|Gender=Neut|Number=Sing	8	nsubj	_	Ref=MATT_12.6
 8	ἐστιν	εἰμί	AUX	V-	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	ccomp	_	LId=1|Ref=MATT_12.6
 9	ὧδε	ὧδε	ADV	Df	_	8	advmod	_	Ref=MATT_12.6|SpaceAfter=No
@@ -106626,7 +106626,7 @@
 3	Ἰησοῦς	Ἰησοῦς	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	2	nsubj	_	Ref=MATT_21.12
 4	εἰς	εἰς	ADP	R-	_	6	case	_	Ref=MATT_21.12
 5	τὸ	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	6	det	_	Ref=MATT_21.12
-6	ἱερόν	ἱερός	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	2	obl	_	Ref=MATT_21.12|ProielLemma=ἱερόν
+6	ἱερόν	ἱερόν	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	2	obl	_	Ref=MATT_21.12|ProielLemma=ἱερόν
 7	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	8	det	_	Ref=MATT_21.12
 8	θεοῦ	θεός	NOUN	Nb	Case=Gen|Gender=Masc|Number=Sing	6	nmod	_	Ref=MATT_21.12|SpaceAfter=No
 9	,	,	PUNCT	Z	_	10	punct	_	Ref=MATT_21.12
@@ -106639,7 +106639,7 @@
 16	ἀγοράζοντας	ἀγοράζω	VERB	V-	Case=Acc|Gender=Masc|Number=Plur|Tense=Pres|VerbForm=Part|Voice=Act	14	conj	_	Ref=MATT_21.12
 17	ἐν	ἐν	ADP	R-	_	19	case	_	Ref=MATT_21.12
 18	τῷ	ὁ	DET	S-	Case=Dat|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	19	det	_	Ref=MATT_21.12
-19	ἱερῷ	ἱερός	NOUN	Nb	Case=Dat|Gender=Neut|Number=Sing	14	obl	_	Ref=MATT_21.12|SpaceAfter=No|ProielLemma=ἱερόν
+19	ἱερῷ	ἱερόν	NOUN	Nb	Case=Dat|Gender=Neut|Number=Sing	14	obl	_	Ref=MATT_21.12|SpaceAfter=No|ProielLemma=ἱερόν
 20	,	,	PUNCT	Z	_	21	punct	_	Ref=MATT_21.12
 21	καὶ	καί	CCONJ	C-	_	2	cc	_	Ref=MATT_21.12
 22	τὰς	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Fem|Number=Plur|PronType=Dem	23	det	_	Ref=MATT_21.12
@@ -106692,7 +106692,7 @@
 6	χωλοὶ	χωλός	ADJ	A-	Case=Nom|Degree=Pos|Gender=Masc|Number=Plur	4	conj	_	Ref=MATT_21.14
 7	ἐν	ἐν	ADP	R-	_	9	case	_	Ref=MATT_21.14
 8	τῷ	ὁ	DET	S-	Case=Dat|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	9	det	_	Ref=MATT_21.14
-9	ἱερῷ	ἱερός	NOUN	Nb	Case=Dat|Gender=Neut|Number=Sing	2	obl	_	Ref=MATT_21.14|SpaceAfter=No|ProielLemma=ἱερόν
+9	ἱερῷ	ἱερόν	NOUN	Nb	Case=Dat|Gender=Neut|Number=Sing	2	obl	_	Ref=MATT_21.14|SpaceAfter=No|ProielLemma=ἱερόν
 10	,	,	PUNCT	Z	_	11	punct	_	Ref=MATT_21.14
 11	καὶ	καί	CCONJ	C-	_	2	cc	_	Ref=MATT_21.14
 12	ἐθεράπευσεν	θεραπεύω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	2	conj	_	Ref=MATT_21.14
@@ -106719,7 +106719,7 @@
 16	κράζοντας	κράζω	VERB	V-	Case=Acc|Gender=Masc|Number=Plur|Tense=Pres|VerbForm=Part|Voice=Act	14	nmod	_	Ref=MATT_21.15
 17	ἐν	ἐν	ADP	R-	_	19	case	_	Ref=MATT_21.15
 18	τῷ	ὁ	DET	S-	Case=Dat|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	19	det	_	Ref=MATT_21.15
-19	ἱερῷ	ἱερός	NOUN	Nb	Case=Dat|Gender=Neut|Number=Sing	16	obl	_	Ref=MATT_21.15|ProielLemma=ἱερόν
+19	ἱερῷ	ἱερόν	NOUN	Nb	Case=Dat|Gender=Neut|Number=Sing	16	obl	_	Ref=MATT_21.15|ProielLemma=ἱερόν
 20	καὶ	καί	CCONJ	C-	_	16	cc	_	Ref=MATT_21.15
 21	λέγοντας	λέγω	VERB	V-	Case=Acc|Gender=Masc|Number=Plur|Tense=Pres|VerbForm=Part|Voice=Act	16	conj	_	Ref=MATT_21.15|SpaceAfter=No
 22	,	,	PUNCT	Z	_	9	punct	_	Ref=MATT_21.15
@@ -106936,7 +106936,7 @@
 3	αὐτοῦ	αὐτός	PRON	Pp	Case=Gen|Gender=Masc|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	Ref=MATT_21.23
 4	εἰς	εἰς	ADP	R-	_	6	case	_	Ref=MATT_21.23
 5	τὸ	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	6	det	_	Ref=MATT_21.23
-6	ἱερὸν	ἱερός	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	2	obl	_	Ref=MATT_21.23|ProielLemma=ἱερόν
+6	ἱερὸν	ἱερόν	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	2	obl	_	Ref=MATT_21.23|ProielLemma=ἱερόν
 7	προσῆλθον	προσέρχομαι	VERB	V-	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	Ref=MATT_21.23
 8	αὐτῷ	αὐτός	PRON	Pp	Case=Dat|Gender=Masc|Number=Sing|Person=3|PronType=Prs	7	iobj	_	Ref=MATT_21.23
 9	διδάσκοντι	διδάσκω	VERB	V-	Case=Dat|Gender=Masc|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Act	7	advcl	_	Ref=MATT_21.23
@@ -109490,7 +109490,7 @@
 4	Ἰησοῦς	Ἰησοῦς	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	8	nsubj	_	Ref=MATT_24.1
 5	ἀπὸ	ἀπό	ADP	R-	_	7	case	_	Ref=MATT_24.1
 6	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	7	det	_	Ref=MATT_24.1
-7	ἱεροῦ	ἱερός	NOUN	Nb	Case=Gen|Gender=Neut|Number=Sing	8	obl	_	Ref=MATT_24.1|ProielLemma=ἱερόν
+7	ἱεροῦ	ἱερόν	NOUN	Nb	Case=Gen|Gender=Neut|Number=Sing	8	obl	_	Ref=MATT_24.1|ProielLemma=ἱερόν
 8	ἐπορεύετο	πορεύω	VERB	V-	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Mid	0	root	_	Ref=MATT_24.1|SpaceAfter=No
 9	,	,	PUNCT	Z	_	10	punct	_	Ref=MATT_24.1
 10	καὶ	καί	CCONJ	C-	_	8	cc	_	Ref=MATT_24.1
@@ -109503,7 +109503,7 @@
 17	τὰς	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Fem|Number=Plur|PronType=Dem	18	det	_	Ref=MATT_24.1
 18	οἰκοδομὰς	οἰκοδομή	NOUN	Nb	Case=Acc|Gender=Fem|Number=Plur	15	obj	_	Ref=MATT_24.1
 19	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	20	det	_	Ref=MATT_24.1
-20	ἱεροῦ	ἱερός	NOUN	Nb	Case=Gen|Gender=Neut|Number=Sing	18	nmod	_	Ref=MATT_24.1|SpaceAfter=No|ProielLemma=ἱερόν
+20	ἱεροῦ	ἱερόν	NOUN	Nb	Case=Gen|Gender=Neut|Number=Sing	18	nmod	_	Ref=MATT_24.1|SpaceAfter=No|ProielLemma=ἱερόν
 21	·	·	PUNCT	Z	_	8	punct	_	Ref=MATT_24.1
 
 # sent_id = 15873
@@ -112986,7 +112986,7 @@
 2	ἡμέραν	ἡμέρα	NOUN	Nb	Case=Acc|Gender=Fem|Number=Sing	6	obl	_	Ref=MATT_26.55
 3	ἐν	ἐν	ADP	R-	_	5	case	_	Ref=MATT_26.55
 4	τῷ	ὁ	DET	S-	Case=Dat|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	5	det	_	Ref=MATT_26.55
-5	ἱερῷ	ἱερός	NOUN	Nb	Case=Dat|Gender=Neut|Number=Sing	6	obl	_	Ref=MATT_26.55|ProielLemma=ἱερόν
+5	ἱερῷ	ἱερόν	NOUN	Nb	Case=Dat|Gender=Neut|Number=Sing	6	obl	_	Ref=MATT_26.55|ProielLemma=ἱερόν
 6	ἐκαθεζόμην	καθέζομαι	VERB	V-	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin|Voice=Mid	0	root	_	Ref=MATT_26.55
 7	διδάσκων	διδάσκω	VERB	V-	Case=Nom|Gender=Masc|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Act	6	advcl	_	Ref=MATT_26.55
 8	καὶ	καί	CCONJ	C-	_	6	cc	_	Ref=MATT_26.55
@@ -123398,7 +123398,7 @@
 4	Ἱεροσόλυμα	Ἱεροσόλυμα	PROPN	Ne	Case=Acc|Gender=Neut|Number=Plur	2	obl	_	Ref=MARK_11.11
 5	εἰς	εἰς	ADP	R-	_	7	case	_	Ref=MARK_11.11
 6	τὸ	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	7	det	_	Ref=MARK_11.11
-7	ἱερόν	ἱερός	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	4	appos	_	Ref=MARK_11.11|SpaceAfter=No|ProielLemma=ἱερόν
+7	ἱερόν	ἱερόν	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	4	appos	_	Ref=MARK_11.11|SpaceAfter=No|ProielLemma=ἱερόν
 8	·	·	PUNCT	Z	_	2	punct	_	Ref=MARK_11.11
 
 # sent_id = 7150
@@ -123516,7 +123516,7 @@
 2	εἰσελθὼν	εἰσέρχομαι	VERB	V-	Aspect=Perf|Case=Nom|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	6	advcl	_	Ref=MARK_11.15
 3	εἰς	εἰς	ADP	R-	_	5	case	_	Ref=MARK_11.15
 4	τὸ	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	5	det	_	Ref=MARK_11.15
-5	ἱερὸν	ἱερός	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	2	obl	_	Ref=MARK_11.15|ProielLemma=ἱερόν
+5	ἱερὸν	ἱερόν	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	2	obl	_	Ref=MARK_11.15|ProielLemma=ἱερόν
 6	ἤρξατο	ἄρχω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Mid	0	root	_	Ref=MARK_11.15
 7	ἐκβάλλειν	ἐκβάλλω	VERB	V-	Tense=Pres|VerbForm=Inf|Voice=Act	6	xcomp	_	Ref=MARK_11.15
 8	τοὺς	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Masc|Number=Plur|PronType=Dem	9	det	_	Ref=MARK_11.15
@@ -123526,7 +123526,7 @@
 12	ἀγοράζοντας	ἀγοράζω	VERB	V-	Case=Acc|Gender=Masc|Number=Plur|Tense=Pres|VerbForm=Part|Voice=Act	9	conj	_	Ref=MARK_11.15
 13	ἐν	ἐν	ADP	R-	_	15	case	_	Ref=MARK_11.15
 14	τῷ	ὁ	DET	S-	Case=Dat|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	15	det	_	Ref=MARK_11.15
-15	ἱερῷ	ἱερός	NOUN	Nb	Case=Dat|Gender=Neut|Number=Sing	6	obl	_	Ref=MARK_11.15|SpaceAfter=No|ProielLemma=ἱερόν
+15	ἱερῷ	ἱερόν	NOUN	Nb	Case=Dat|Gender=Neut|Number=Sing	6	obl	_	Ref=MARK_11.15|SpaceAfter=No|ProielLemma=ἱερόν
 16	,	,	PUNCT	Z	_	17	punct	_	Ref=MARK_11.15
 17	καὶ	καί	CCONJ	C-	_	6	cc	_	Ref=MARK_11.15
 18	τὰς	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Fem|Number=Plur|PronType=Dem	19	det	_	Ref=MARK_11.15
@@ -123551,7 +123551,7 @@
 37	σκεῦος	σκεῦος	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	36	obj	_	Ref=MARK_11.16
 38	διὰ	διά	ADP	R-	_	40	case	_	Ref=MARK_11.16
 39	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	40	det	_	Ref=MARK_11.16
-40	ἱεροῦ	ἱερός	NOUN	Nb	Case=Gen|Gender=Neut|Number=Sing	36	obl	_	Ref=MARK_11.16|SpaceAfter=No|ProielLemma=ἱερόν
+40	ἱεροῦ	ἱερόν	NOUN	Nb	Case=Gen|Gender=Neut|Number=Sing	36	obl	_	Ref=MARK_11.16|SpaceAfter=No|ProielLemma=ἱερόν
 41	,	,	PUNCT	Z	_	42	punct	_	Ref=MARK_11.16
 42	καὶ	καί	CCONJ	C-	_	6	cc	_	Ref=MARK_11.17
 43	ἐδίδασκεν	διδάσκω	VERB	V-	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	6	conj	_	Ref=MARK_11.17
@@ -123781,7 +123781,7 @@
 1	καὶ	καί	CCONJ	C-	_	7	cc	_	Ref=MARK_11.27
 2	ἐν	ἐν	ADP	R-	_	4	case	_	Ref=MARK_11.27
 3	τῷ	ὁ	DET	S-	Case=Dat|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	4	det	_	Ref=MARK_11.27
-4	ἱερῷ	ἱερός	NOUN	Nb	Case=Dat|Gender=Neut|Number=Sing	5	obl	_	Ref=MARK_11.27|ProielLemma=ἱερόν
+4	ἱερῷ	ἱερόν	NOUN	Nb	Case=Dat|Gender=Neut|Number=Sing	5	obl	_	Ref=MARK_11.27|ProielLemma=ἱερόν
 5	περιπατοῦντος	περιπατέω	VERB	V-	Case=Gen|Gender=Masc|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Act	7	advcl	_	Ref=MARK_11.27
 6	αὐτοῦ	αὐτός	PRON	Pp	Case=Gen|Gender=Masc|Number=Sing|Person=3|PronType=Prs	5	nsubj	_	Ref=MARK_11.27
 7	ἔρχονται	ἔρχομαι	VERB	V-	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Mid	0	root	_	Ref=MARK_11.27
@@ -124902,7 +124902,7 @@
 6	διδάσκων	διδάσκω	VERB	V-	Case=Nom|Gender=Masc|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Act	5	advcl	_	Ref=MARK_12.35
 7	ἐν	ἐν	ADP	R-	_	9	case	_	Ref=MARK_12.35
 8	τῷ	ὁ	DET	S-	Case=Dat|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	9	det	_	Ref=MARK_12.35
-9	ἱερῷ	ἱερός	NOUN	Nb	Case=Dat|Gender=Neut|Number=Sing	6	obl	_	Ref=MARK_12.35|SpaceAfter=No|ProielLemma=ἱερόν
+9	ἱερῷ	ἱερόν	NOUN	Nb	Case=Dat|Gender=Neut|Number=Sing	6	obl	_	Ref=MARK_12.35|SpaceAfter=No|ProielLemma=ἱερόν
 10	·	·	PUNCT	Z	_	5	punct	_	Ref=MARK_12.35
 
 # sent_id = 7259
@@ -125148,7 +125148,7 @@
 3	αὐτοῦ	αὐτός	PRON	Pp	Case=Gen|Gender=Masc|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	Ref=MARK_13.1
 4	ἐκ	ἐκ	ADP	R-	_	6	case	_	Ref=MARK_13.1
 5	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	6	det	_	Ref=MARK_13.1
-6	ἱεροῦ	ἱερός	NOUN	Nb	Case=Gen|Gender=Neut|Number=Sing	2	obl	_	Ref=MARK_13.1|SpaceAfter=No|ProielLemma=ἱερόν
+6	ἱεροῦ	ἱερόν	NOUN	Nb	Case=Gen|Gender=Neut|Number=Sing	2	obl	_	Ref=MARK_13.1|SpaceAfter=No|ProielLemma=ἱερόν
 7	,	,	PUNCT	Z	_	2	punct	_	Ref=MARK_13.1
 8	λέγει	λέγω	VERB	V-	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	Ref=MARK_13.1
 9	αὐτῷ	αὐτός	PRON	Pp	Case=Dat|Gender=Masc|Number=Sing|Person=3|PronType=Prs	8	iobj	_	Ref=MARK_13.1
@@ -125215,7 +125215,7 @@
 8	ἐλαιῶν	ἐλαία	NOUN	Nb	Case=Gen|Gender=Fem|Number=Plur	6	nmod	_	Ref=MARK_13.3
 9	κατέναντι	κατέναντι	ADP	R-	_	11	case	_	Ref=MARK_13.3
 10	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	11	det	_	Ref=MARK_13.3
-11	ἱεροῦ	ἱερός	NOUN	Nb	Case=Gen|Gender=Neut|Number=Sing	6	appos	_	Ref=MARK_13.3|SpaceAfter=No|ProielLemma=ἱερόν
+11	ἱεροῦ	ἱερόν	NOUN	Nb	Case=Gen|Gender=Neut|Number=Sing	6	appos	_	Ref=MARK_13.3|SpaceAfter=No|ProielLemma=ἱερόν
 12	,	,	PUNCT	Z	_	2	punct	_	Ref=MARK_13.3
 13	ἐπηρώτα	ἐπερωτάω	VERB	V-	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	Ref=MARK_13.3
 14	αὐτὸν	αὐτός	PRON	Pp	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	13	obj	_	Ref=MARK_13.3
@@ -127185,7 +127185,7 @@
 5	ὑμᾶς	σύ	PRON	Pp	Case=Acc|Gender=Fem,Masc|Number=Plur|Person=2|PronType=Prs	0	root	_	Ref=MARK_14.49
 6	ἐν	ἐν	ADP	R-	_	8	case	_	Ref=MARK_14.49
 7	τῷ	ὁ	DET	S-	Case=Dat|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	8	det	_	Ref=MARK_14.49
-8	ἱερῷ	ἱερός	NOUN	Nb	Case=Dat|Gender=Neut|Number=Sing	5	obl	_	Ref=MARK_14.49|ProielLemma=ἱερόν
+8	ἱερῷ	ἱερόν	NOUN	Nb	Case=Dat|Gender=Neut|Number=Sing	5	obl	_	Ref=MARK_14.49|ProielLemma=ἱερόν
 9	διδάσκων	διδάσκω	VERB	V-	Case=Nom|Gender=Masc|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Act	5	advcl	_	Ref=MARK_14.49|SpaceAfter=No
 10	,	,	PUNCT	Z	_	11	punct	_	Ref=MARK_14.49
 11	καὶ	καί	CCONJ	C-	_	5	cc	_	Ref=MARK_14.49
@@ -131259,7 +131259,7 @@
 5	πνεύματι	πνεῦμα	NOUN	Nb	Case=Dat|Gender=Neut|Number=Sing	2	obl	_	Ref=LUKE_2.27
 6	εἰς	εἰς	ADP	R-	_	8	case	_	Ref=LUKE_2.27
 7	τὸ	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	8	det	_	Ref=LUKE_2.27
-8	ἱερόν	ἱερός	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	2	obl	_	Ref=LUKE_2.27|SpaceAfter=No|ProielLemma=ἱερόν
+8	ἱερόν	ἱερόν	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	2	obl	_	Ref=LUKE_2.27|SpaceAfter=No|ProielLemma=ἱερόν
 9	·	·	PUNCT	Z	_	2	punct	_	Ref=LUKE_2.27
 
 # sent_id = 20254
@@ -131462,7 +131462,7 @@
 26	οὐκ	οὐ	ADV	Df	Polarity=Neg	27	advmod	_	Ref=LUKE_2.37
 27	ἀφίστατο	ἀφίστημι	VERB	V-	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Mid	19	acl	_	Ref=LUKE_2.37
 28	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	29	det	_	Ref=LUKE_2.37
-29	ἱεροῦ	ἱερός	NOUN	Nb	Case=Gen|Gender=Neut|Number=Sing	27	iobj	_	Ref=LUKE_2.37|ProielLemma=ἱερόν
+29	ἱεροῦ	ἱερόν	NOUN	Nb	Case=Gen|Gender=Neut|Number=Sing	27	iobj	_	Ref=LUKE_2.37|ProielLemma=ἱερόν
 30	νηστείαις	νηστεία	NOUN	Nb	Case=Dat|Gender=Fem|Number=Plur	33	obl	_	Ref=LUKE_2.37
 31	καὶ	καί	CCONJ	C-	_	30	cc	_	Ref=LUKE_2.37
 32	δεήσεσι	δέησις	NOUN	Nb	Case=Dat|Gender=Fem|Number=Plur	30	conj	_	Ref=LUKE_2.37
@@ -131633,7 +131633,7 @@
 7	αὐτὸν	αὐτός	PRON	Pp	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	6	obj	_	Ref=LUKE_2.46
 8	ἐν	ἐν	ADP	R-	_	10	case	_	Ref=LUKE_2.46
 9	τῷ	ὁ	DET	S-	Case=Dat|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	10	det	_	Ref=LUKE_2.46
-10	ἱερῷ	ἱερός	NOUN	Nb	Case=Dat|Gender=Neut|Number=Sing	6	obl	_	Ref=LUKE_2.46|ProielLemma=ἱερόν
+10	ἱερῷ	ἱερόν	NOUN	Nb	Case=Dat|Gender=Neut|Number=Sing	6	obl	_	Ref=LUKE_2.46|ProielLemma=ἱερόν
 11	καθεζόμενον	καθέζομαι	VERB	V-	Case=Acc|Gender=Masc|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Mid	6	xcomp	_	Ref=LUKE_2.46
 12	ἐν	ἐν	ADP	R-	_	13	case	_	Ref=LUKE_2.46
 13	μέσῳ	μέσος	ADJ	A-	Case=Dat|Degree=Pos|Gender=Neut|Number=Sing	11	obl	_	Ref=LUKE_2.46
@@ -132750,7 +132750,7 @@
 9	τὸ	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	10	det	_	Ref=LUKE_4.9
 10	πτερύγιον	πτερύγιον	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	7	obl	_	Ref=LUKE_4.9
 11	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	12	det	_	Ref=LUKE_4.9
-12	ἱεροῦ	ἱερός	NOUN	Nb	Case=Gen|Gender=Neut|Number=Sing	10	nmod	_	Ref=LUKE_4.9|SpaceAfter=No|ProielLemma=ἱερόν
+12	ἱεροῦ	ἱερόν	NOUN	Nb	Case=Gen|Gender=Neut|Number=Sing	10	nmod	_	Ref=LUKE_4.9|SpaceAfter=No|ProielLemma=ἱερόν
 13	,	,	PUNCT	Z	_	14	punct	_	Ref=LUKE_4.9
 14	καὶ	καί	CCONJ	C-	_	1	cc	_	Ref=LUKE_4.9
 15	εἶπεν	λέγω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	1	conj	_	Ref=LUKE_4.9
@@ -144960,7 +144960,7 @@
 3	ἀνέβησαν	ἀναβαίνω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	Ref=LUKE_18.10
 4	εἰς	εἰς	ADP	R-	_	6	case	_	Ref=LUKE_18.10
 5	τὸ	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	6	det	_	Ref=LUKE_18.10
-6	ἱερὸν	ἱερός	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	3	obl	_	Ref=LUKE_18.10|ProielLemma=ἱερόν
+6	ἱερὸν	ἱερόν	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	3	obl	_	Ref=LUKE_18.10|ProielLemma=ἱερόν
 7	προσεύξασθαι	προσεύχομαι	VERB	V-	Aspect=Perf|Tense=Past|VerbForm=Inf|Voice=Mid	3	advcl	_	Ref=LUKE_18.10|SpaceAfter=No
 8	,	,	PUNCT	Z	_	11	punct	_	Ref=LUKE_18.10
 9	ὁ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	10	det	_	Ref=LUKE_18.10
@@ -146761,7 +146761,7 @@
 2	εἰσελθὼν	εἰσέρχομαι	VERB	V-	Aspect=Perf|Case=Nom|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	6	advcl	_	Ref=LUKE_19.45
 3	εἰς	εἰς	ADP	R-	_	5	case	_	Ref=LUKE_19.45
 4	τὸ	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	5	det	_	Ref=LUKE_19.45
-5	ἱερὸν	ἱερός	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	2	obl	_	Ref=LUKE_19.45|ProielLemma=ἱερόν
+5	ἱερὸν	ἱερόν	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	2	obl	_	Ref=LUKE_19.45|ProielLemma=ἱερόν
 6	ἤρξατο	ἄρχω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Mid	0	root	_	Ref=LUKE_19.45
 7	ἐκβάλλειν	ἐκβάλλω	VERB	V-	Tense=Pres|VerbForm=Inf|Voice=Act	6	xcomp	_	Ref=LUKE_19.45
 8	τοὺς	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Masc|Number=Plur|PronType=Dem	9	det	_	Ref=LUKE_19.45
@@ -146807,7 +146807,7 @@
 6	ἡμέραν	ἡμέρα	NOUN	Nb	Case=Acc|Gender=Fem|Number=Sing	3	obl	_	Ref=LUKE_19.47
 7	ἐν	ἐν	ADP	R-	_	9	case	_	Ref=LUKE_19.47
 8	τῷ	ὁ	DET	S-	Case=Dat|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	9	det	_	Ref=LUKE_19.47
-9	ἱερῷ	ἱερός	NOUN	Nb	Case=Dat|Gender=Neut|Number=Sing	3	obl	_	Ref=LUKE_19.47|SpaceAfter=No|ProielLemma=ἱερόν
+9	ἱερῷ	ἱερόν	NOUN	Nb	Case=Dat|Gender=Neut|Number=Sing	3	obl	_	Ref=LUKE_19.47|SpaceAfter=No|ProielLemma=ἱερόν
 10	·	·	PUNCT	Z	_	3	punct	_	Ref=LUKE_19.47
 
 # sent_id = 21479
@@ -146860,7 +146860,7 @@
 10	λαὸν	λαός	NOUN	Nb	Case=Acc|Gender=Masc|Number=Sing	7	obj	_	Ref=LUKE_20.1
 11	ἐν	ἐν	ADP	R-	_	13	case	_	Ref=LUKE_20.1
 12	τῷ	ὁ	DET	S-	Case=Dat|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	13	det	_	Ref=LUKE_20.1
-13	ἱερῷ	ἱερός	NOUN	Nb	Case=Dat|Gender=Neut|Number=Sing	7	obl	_	Ref=LUKE_20.1|ProielLemma=ἱερόν
+13	ἱερῷ	ἱερόν	NOUN	Nb	Case=Dat|Gender=Neut|Number=Sing	7	obl	_	Ref=LUKE_20.1|ProielLemma=ἱερόν
 14	καὶ	καί	CCONJ	C-	_	7	cc	_	Ref=LUKE_20.1
 15	εὐαγγελιζομένου	εὐαγγελίζομαι	VERB	V-	Case=Gen|Gender=Masc|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Mid	7	conj	_	Ref=LUKE_20.1
 16	ἐπέστησαν	ἐφίστημι	VERB	V-	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	2	ccomp	_	Ref=LUKE_20.1
@@ -147971,7 +147971,7 @@
 3	λεγόντων	λέγω	VERB	V-	Case=Gen|Gender=Masc|Number=Plur|Tense=Pres|VerbForm=Part|Voice=Act	15	advcl	_	Ref=LUKE_21.5
 4	περὶ	περί	ADP	R-	_	6	case	_	Ref=LUKE_21.5
 5	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	6	det	_	Ref=LUKE_21.5
-6	ἱεροῦ	ἱερός	NOUN	Nb	Case=Gen|Gender=Neut|Number=Sing	3	obl	_	Ref=LUKE_21.5|SpaceAfter=No|ProielLemma=ἱερόν
+6	ἱεροῦ	ἱερόν	NOUN	Nb	Case=Gen|Gender=Neut|Number=Sing	3	obl	_	Ref=LUKE_21.5|SpaceAfter=No|ProielLemma=ἱερόν
 7	,	,	PUNCT	Z	_	13	punct	_	Ref=LUKE_21.5
 8	ὅτι	ὅτι	SCONJ	G-	_	13	mark	_	Ref=LUKE_21.5
 9	λίθοις	λίθος	NOUN	Nb	Case=Dat|Gender=Masc|Number=Plur	13	obl	_	Ref=LUKE_21.5
@@ -148650,7 +148650,7 @@
 4	ἡμέρας	ἡμέρα	NOUN	Nb	Case=Acc|Gender=Fem|Number=Plur	8	obl	_	Ref=LUKE_21.37
 5	ἐν	ἐν	ADP	R-	_	7	case	_	Ref=LUKE_21.37
 6	τῷ	ὁ	DET	S-	Case=Dat|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	7	det	_	Ref=LUKE_21.37
-7	ἱερῷ	ἱερός	NOUN	Nb	Case=Dat|Gender=Neut|Number=Sing	8	obl	_	Ref=LUKE_21.37|ProielLemma=ἱερόν
+7	ἱερῷ	ἱερόν	NOUN	Nb	Case=Dat|Gender=Neut|Number=Sing	8	obl	_	Ref=LUKE_21.37|ProielLemma=ἱερόν
 8	διδάσκων	διδάσκω	VERB	V-	Case=Nom|Gender=Masc|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Act	0	root	_	Ref=LUKE_21.37|SpaceAfter=No
 9	,	,	PUNCT	Z	_	14	punct	_	Ref=LUKE_21.37
 10	τὰς	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Fem|Number=Plur|PronType=Dem	12	det	_	Ref=LUKE_21.37
@@ -148677,7 +148677,7 @@
 7	αὐτὸν	αὐτός	PRON	Pp	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	5	obl	_	Ref=LUKE_21.38
 8	ἐν	ἐν	ADP	R-	_	10	case	_	Ref=LUKE_21.38
 9	τῷ	ὁ	DET	S-	Case=Dat|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	10	det	_	Ref=LUKE_21.38
-10	ἱερῷ	ἱερός	NOUN	Nb	Case=Dat|Gender=Neut|Number=Sing	5	obl	_	Ref=LUKE_21.38|ProielLemma=ἱερόν
+10	ἱερῷ	ἱερόν	NOUN	Nb	Case=Dat|Gender=Neut|Number=Sing	5	obl	_	Ref=LUKE_21.38|ProielLemma=ἱερόν
 11	ἀκούειν	ἀκούω	VERB	V-	Tense=Pres|VerbForm=Inf|Voice=Act	5	advcl	_	Ref=LUKE_21.38
 12	αὐτοῦ	αὐτός	PRON	Pp	Case=Gen|Gender=Masc|Number=Sing|Person=3|PronType=Prs	11	iobj	_	Ref=LUKE_21.38|SpaceAfter=No
 13	.	.	PUNCT	Z	_	5	punct	_	Ref=LUKE_21.38
@@ -149848,7 +149848,7 @@
 10	καὶ	καί	CCONJ	C-	_	9	cc	_	Ref=LUKE_22.52
 11	στρατηγοὺς	στρατηγός	NOUN	Nb	Case=Acc|Gender=Masc|Number=Plur	9	conj	_	Ref=LUKE_22.52
 12	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	13	det	_	Ref=LUKE_22.52
-13	ἱεροῦ	ἱερός	NOUN	Nb	Case=Gen|Gender=Neut|Number=Sing	11	nmod	_	Ref=LUKE_22.52|ProielLemma=ἱερόν
+13	ἱεροῦ	ἱερόν	NOUN	Nb	Case=Gen|Gender=Neut|Number=Sing	11	nmod	_	Ref=LUKE_22.52|ProielLemma=ἱερόν
 14	καὶ	καί	CCONJ	C-	_	9	cc	_	Ref=LUKE_22.52
 15	πρεσβυτέρους	πρέσβυς	ADJ	A-	Case=Acc|Degree=Cmp|Gender=Masc|Number=Plur	9	conj	_	Ref=LUKE_22.52|SpaceAfter=No
 16	·	·	PUNCT	Z	_	1	punct	_	Ref=LUKE_22.52
@@ -149875,7 +149875,7 @@
 6	ὑμῶν	σύ	PRON	Pp	Case=Gen|Gender=Fem,Masc|Number=Plur|Person=2|PronType=Prs	11	advcl	_	Ref=LUKE_22.53
 7	ἐν	ἐν	ADP	R-	_	9	case	_	Ref=LUKE_22.53
 8	τῷ	ὁ	DET	S-	Case=Dat|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	9	det	_	Ref=LUKE_22.53
-9	ἱερῷ	ἱερός	NOUN	Nb	Case=Dat|Gender=Neut|Number=Sing	6	obl	_	Ref=LUKE_22.53|ProielLemma=ἱερόν
+9	ἱερῷ	ἱερόν	NOUN	Nb	Case=Dat|Gender=Neut|Number=Sing	6	obl	_	Ref=LUKE_22.53|ProielLemma=ἱερόν
 10	οὐκ	οὐ	ADV	Df	Polarity=Neg	11	advmod	_	Ref=LUKE_22.53
 11	ἐξετείνατε	ἐκτείνω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Plur|Person=2|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	Ref=LUKE_22.53
 12	τὰς	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Fem|Number=Plur|PronType=Dem	13	det	_	Ref=LUKE_22.53
@@ -152581,7 +152581,7 @@
 22	διαπαντὸς	διαπαντός	ADV	Df	_	25	advmod	_	Ref=LUKE_24.53
 23	ἐν	ἐν	ADP	R-	_	25	case	_	Ref=LUKE_24.53
 24	τῷ	ὁ	DET	S-	Case=Dat|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	25	det	_	Ref=LUKE_24.53
-25	ἱερῷ	ἱερός	NOUN	Nb	Case=Dat|Gender=Neut|Number=Sing	2	conj	_	Ref=LUKE_24.53|ProielLemma=ἱερόν
+25	ἱερῷ	ἱερόν	NOUN	Nb	Case=Dat|Gender=Neut|Number=Sing	2	conj	_	Ref=LUKE_24.53|ProielLemma=ἱερόν
 26	αἰνοῦντες	αἰνέω	VERB	V-	Case=Nom|Gender=Masc|Number=Plur|Tense=Pres|VerbForm=Part|Voice=Act	25	advcl	_	Ref=LUKE_24.53
 27	τὸν	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	28	det	_	Ref=LUKE_24.53
 28	θεόν	θεός	NOUN	Nb	Case=Acc|Gender=Masc|Number=Sing	26	obj	_	Ref=LUKE_24.53|SpaceAfter=No
@@ -154178,7 +154178,7 @@
 2	εὗρεν	εὑρίσκω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	Ref=JOHN_2.14
 3	ἐν	ἐν	ADP	R-	_	5	case	_	Ref=JOHN_2.14
 4	τῷ	ὁ	DET	S-	Case=Dat|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	5	det	_	Ref=JOHN_2.14
-5	ἱερῷ	ἱερός	NOUN	Nb	Case=Dat|Gender=Neut|Number=Sing	2	obl	_	Ref=JOHN_2.14|ProielLemma=ἱερόν
+5	ἱερῷ	ἱερόν	NOUN	Nb	Case=Dat|Gender=Neut|Number=Sing	2	obl	_	Ref=JOHN_2.14|ProielLemma=ἱερόν
 6	τοὺς	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Masc|Number=Plur|PronType=Dem	7	det	_	Ref=JOHN_2.14
 7	πωλοῦντας	πωλέω	VERB	V-	Case=Acc|Gender=Masc|Number=Plur|Tense=Pres|VerbForm=Part|Voice=Act	2	obj	_	Ref=JOHN_2.14
 8	βόας	βοῦς	NOUN	Nb	Case=Acc|Gender=Masc|Number=Plur	7	obj	_	Ref=JOHN_2.14
@@ -154200,7 +154200,7 @@
 24	ἐξέβαλεν	ἐκβάλλω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	2	conj	_	Ref=JOHN_2.15
 25	ἐκ	ἐκ	ADP	R-	_	27	case	_	Ref=JOHN_2.15
 26	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	27	det	_	Ref=JOHN_2.15
-27	ἱεροῦ	ἱερός	NOUN	Nb	Case=Gen|Gender=Neut|Number=Sing	24	obl	_	Ref=JOHN_2.15|SpaceAfter=No|ProielLemma=ἱερόν
+27	ἱεροῦ	ἱερόν	NOUN	Nb	Case=Gen|Gender=Neut|Number=Sing	24	obl	_	Ref=JOHN_2.15|SpaceAfter=No|ProielLemma=ἱερόν
 28	,	,	PUNCT	Z	_	31	punct	_	Ref=JOHN_2.15
 29	τά	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Neut|Number=Plur|PronType=Dem	31	det	_	Ref=JOHN_2.15
 30	τε	τε	CCONJ	C-	_	31	cc	_	Ref=JOHN_2.15
@@ -157026,7 +157026,7 @@
 7	Ἰησοῦς	Ἰησοῦς	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	6	nsubj	_	Ref=JOHN_7.14
 8	εἰς	εἰς	ADP	R-	_	10	case	_	Ref=JOHN_7.14
 9	τὸ	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	10	det	_	Ref=JOHN_7.14
-10	ἱερὸν	ἱερός	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	6	obl	_	Ref=JOHN_7.14|ProielLemma=ἱερόν
+10	ἱερὸν	ἱερόν	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	6	obl	_	Ref=JOHN_7.14|ProielLemma=ἱερόν
 11	καὶ	καί	CCONJ	C-	_	6	cc	_	Ref=JOHN_7.14
 12	ἐδίδασκεν	διδάσκω	VERB	V-	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	6	conj	_	Ref=JOHN_7.14|SpaceAfter=No
 13	.	.	PUNCT	Z	_	6	punct	_	Ref=JOHN_7.14
@@ -157349,7 +157349,7 @@
 2	οὖν	οὖν	ADV	Df	_	1	discourse	_	Ref=JOHN_7.28
 3	ἐν	ἐν	ADP	R-	_	5	case	_	Ref=JOHN_7.28
 4	τῷ	ὁ	DET	S-	Case=Dat|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	5	det	_	Ref=JOHN_7.28
-5	ἱερῷ	ἱερός	NOUN	Nb	Case=Dat|Gender=Neut|Number=Sing	6	obl	_	Ref=JOHN_7.28|ProielLemma=ἱερόν
+5	ἱερῷ	ἱερόν	NOUN	Nb	Case=Dat|Gender=Neut|Number=Sing	6	obl	_	Ref=JOHN_7.28|ProielLemma=ἱερόν
 6	διδάσκων	διδάσκω	VERB	V-	Case=Nom|Gender=Masc|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Act	1	advcl	_	Ref=JOHN_7.28
 7	ὁ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	8	det	_	Ref=JOHN_7.28
 8	Ἰησοῦς	Ἰησοῦς	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	1	nsubj	_	Ref=JOHN_7.28
@@ -157975,7 +157975,7 @@
 4	παρεγένετο	παραγίγνομαι	VERB	V-	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Mid	0	root	_	Ref=JOHN_8.2
 5	εἰς	εἰς	ADP	R-	_	7	case	_	Ref=JOHN_8.2
 6	τὸ	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	7	det	_	Ref=JOHN_8.2
-7	ἱερόν	ἱερός	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	4	obl	_	Ref=JOHN_8.2|SpaceAfter=No|ProielLemma=ἱερόν
+7	ἱερόν	ἱερόν	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	4	obl	_	Ref=JOHN_8.2|SpaceAfter=No|ProielLemma=ἱερόν
 8	,	,	PUNCT	Z	_	9	punct	_	Ref=JOHN_8.2
 9	καὶ	καί	CCONJ	C-	_	4	cc	_	Ref=JOHN_8.2
 10	πᾶς	πᾶς	DET	Px	Case=Nom|Gender=Masc|Number=Sing	12	det	_	Ref=JOHN_8.2
@@ -158480,7 +158480,7 @@
 8	διδάσκων	διδάσκω	VERB	V-	Case=Nom|Gender=Masc|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Act	4	advcl	_	Ref=JOHN_8.20
 9	ἐν	ἐν	ADP	R-	_	11	case	_	Ref=JOHN_8.20
 10	τῷ	ὁ	DET	S-	Case=Dat|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	11	det	_	Ref=JOHN_8.20
-11	ἱερῷ	ἱερός	NOUN	Nb	Case=Dat|Gender=Neut|Number=Sing	8	obl	_	Ref=JOHN_8.20|SpaceAfter=No|ProielLemma=ἱερόν
+11	ἱερῷ	ἱερόν	NOUN	Nb	Case=Dat|Gender=Neut|Number=Sing	8	obl	_	Ref=JOHN_8.20|SpaceAfter=No|ProielLemma=ἱερόν
 12	·	·	PUNCT	Z	_	4	punct	_	Ref=JOHN_8.20
 
 # sent_id = 22472
@@ -159609,7 +159609,7 @@
 5	ἐξῆλθεν	ἐξέρχομαι	VERB	V-	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	3	conj	_	Ref=JOHN_8.59
 6	ἐκ	ἐκ	ADP	R-	_	8	case	_	Ref=JOHN_8.59
 7	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	8	det	_	Ref=JOHN_8.59
-8	ἱεροῦ	ἱερός	NOUN	Nb	Case=Gen|Gender=Neut|Number=Sing	5	obl	_	Ref=JOHN_8.59|SpaceAfter=No|ProielLemma=ἱερόν
+8	ἱεροῦ	ἱερόν	NOUN	Nb	Case=Gen|Gender=Neut|Number=Sing	5	obl	_	Ref=JOHN_8.59|SpaceAfter=No|ProielLemma=ἱερόν
 9	.	.	PUNCT	Z	_	3	punct	_	Ref=JOHN_8.59
 
 # sent_id = 22559
@@ -161251,7 +161251,7 @@
 4	Ἰησοῦς	Ἰησοῦς	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	2	nsubj	_	Ref=JOHN_10.23
 5	ἐν	ἐν	ADP	R-	_	7	case	_	Ref=JOHN_10.23
 6	τῷ	ὁ	DET	S-	Case=Dat|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	7	det	_	Ref=JOHN_10.23
-7	ἱερῷ	ἱερός	NOUN	Nb	Case=Dat|Gender=Neut|Number=Sing	2	obl	_	Ref=JOHN_10.23|ProielLemma=ἱερόν
+7	ἱερῷ	ἱερόν	NOUN	Nb	Case=Dat|Gender=Neut|Number=Sing	2	obl	_	Ref=JOHN_10.23|ProielLemma=ἱερόν
 8	ἐν	ἐν	ADP	R-	_	10	case	_	Ref=JOHN_10.23
 9	τῇ	ὁ	DET	S-	Case=Dat|Definite=Def|Gender=Fem|Number=Sing|PronType=Dem	10	det	_	Ref=JOHN_10.23
 10	στοᾷ	στοά	NOUN	Nb	Case=Dat|Gender=Fem|Number=Sing	7	appos	_	Ref=JOHN_10.23
@@ -163033,7 +163033,7 @@
 8	ἀλλήλων	ἀλλήλων	PRON	Pc	Case=Gen|Gender=Masc|Number=Plur|PronType=Rcp	6	obl	_	Ref=JOHN_11.56
 9	ἐν	ἐν	ADP	R-	_	11	case	_	Ref=JOHN_11.56
 10	τῷ	ὁ	DET	S-	Case=Dat|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	11	det	_	Ref=JOHN_11.56
-11	ἱερῷ	ἱερός	NOUN	Nb	Case=Dat|Gender=Neut|Number=Sing	12	obl	_	Ref=JOHN_11.56|ProielLemma=ἱερόν
+11	ἱερῷ	ἱερόν	NOUN	Nb	Case=Dat|Gender=Neut|Number=Sing	12	obl	_	Ref=JOHN_11.56|ProielLemma=ἱερόν
 12	ἑστηκότες	ἵστημι	VERB	V-	Aspect=Perf|Case=Nom|Gender=Masc|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	6	advcl	_	Ref=JOHN_11.56|SpaceAfter=No
 13	·	·	PUNCT	Z	_	1	punct	_	Ref=JOHN_11.56
 
@@ -168880,7 +168880,7 @@
 6	καὶ	καί	CCONJ	C-	_	5	cc	_	Ref=JOHN_18.20
 7	ἐν	ἐν	ADP	R-	_	9	case	_	Ref=JOHN_18.20
 8	τῷ	ὁ	DET	S-	Case=Dat|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	9	det	_	Ref=JOHN_18.20
-9	ἱερῷ	ἱερός	NOUN	Nb	Case=Dat|Gender=Neut|Number=Sing	5	conj	_	Ref=JOHN_18.20|SpaceAfter=No|ProielLemma=ἱερόν
+9	ἱερῷ	ἱερόν	NOUN	Nb	Case=Dat|Gender=Neut|Number=Sing	5	conj	_	Ref=JOHN_18.20|SpaceAfter=No|ProielLemma=ἱερόν
 10	,	,	PUNCT	Z	_	15	punct	_	Ref=JOHN_18.20
 11	ὅπου	ὅπου	ADV	Dq	PronType=Rel	15	advmod	_	Ref=JOHN_18.20
 12	πάντες	πᾶς	DET	Px	Case=Nom|Gender=Masc|Number=Plur	14	det	_	Ref=JOHN_18.20
@@ -174095,7 +174095,7 @@
 5	ὁμοθυμαδὸν	ὁμοθυμαδόν	ADV	Df	_	4	advmod	_	Ref=ACTS_2.46
 6	ἐν	ἐν	ADP	R-	_	8	case	_	Ref=ACTS_2.46
 7	τῷ	ὁ	DET	S-	Case=Dat|Definite=Def|Gender=Masc,Neut|Number=Sing|PronType=Dem	8	det	_	Ref=ACTS_2.46
-8	ἱερῷ	ἱερός	NOUN	Nb	Case=Dat|Gender=Neut|Number=Sing	4	obl	_	Ref=ACTS_2.46|SpaceAfter=No|ProielLemma=ἱερόν
+8	ἱερῷ	ἱερόν	NOUN	Nb	Case=Dat|Gender=Neut|Number=Sing	4	obl	_	Ref=ACTS_2.46|SpaceAfter=No|ProielLemma=ἱερόν
 9	,	,	PUNCT	Z	_	10	punct	_	Ref=ACTS_2.46
 10	κλῶντές	κλάω	VERB	V-	Case=Nom|Gender=Masc|Number=Plur|Tense=Pres|VerbForm=Part|Voice=Act	4	conj	_	Ref=ACTS_2.46
 11	τε	τε	CCONJ	C-	_	4	cc	_	Ref=ACTS_2.46
@@ -174147,7 +174147,7 @@
 5	ἀνέβαινον	ἀναβαίνω	VERB	V-	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	Ref=ACTS_3.1
 6	εἰς	εἰς	ADP	R-	_	8	case	_	Ref=ACTS_3.1
 7	τὸ	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	8	det	_	Ref=ACTS_3.1
-8	ἱερὸν	ἱερός	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	5	obl	_	Ref=ACTS_3.1|ProielLemma=ἱερόν
+8	ἱερὸν	ἱερόν	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	5	obl	_	Ref=ACTS_3.1|ProielLemma=ἱερόν
 9	ἐπὶ	ἐπί	ADP	R-	_	11	case	_	Ref=ACTS_3.1
 10	τὴν	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Fem|Number=Sing|PronType=Dem	11	det	_	Ref=ACTS_3.1
 11	ὥραν	ὥρα	NOUN	Nb	Case=Acc|Gender=Fem|Number=Sing	5	obl	_	Ref=ACTS_3.1
@@ -174178,7 +174178,7 @@
 17	τὴν	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Fem|Number=Sing|PronType=Dem	18	det	_	Ref=ACTS_3.2
 18	θύραν	θύρα	NOUN	Nb	Case=Acc|Gender=Fem|Number=Sing	13	obl	_	Ref=ACTS_3.2
 19	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc,Neut|Number=Sing|PronType=Dem	20	det	_	Ref=ACTS_3.2
-20	ἱεροῦ	ἱερός	NOUN	Nb	Case=Gen|Gender=Neut|Number=Sing	18	nmod	_	Ref=ACTS_3.2|ProielLemma=ἱερόν
+20	ἱεροῦ	ἱερόν	NOUN	Nb	Case=Gen|Gender=Neut|Number=Sing	18	nmod	_	Ref=ACTS_3.2|ProielLemma=ἱερόν
 21	τὴν	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Fem|Number=Sing|PronType=Dem	22	det	_	Ref=ACTS_3.2
 22	λεγομένην	λέγω	VERB	V-	Case=Acc|Gender=Fem|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Pass	18	nmod	_	Ref=ACTS_3.2
 23	ὡραίαν	ὡραῖος	ADJ	A-	Case=Acc|Degree=Pos|Gender=Fem|Number=Sing	22	xcomp	_	Ref=ACTS_3.2
@@ -174190,7 +174190,7 @@
 29	εἰσπορευομένων	εἰσπορεύω	VERB	V-	Case=Gen|Gender=Masc|Number=Plur|Tense=Pres|VerbForm=Part|Voice=Mid	25	obl	_	Ref=ACTS_3.2
 30	εἰς	εἰς	ADP	R-	_	32	case	_	Ref=ACTS_3.2
 31	τὸ	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	32	det	_	Ref=ACTS_3.2
-32	ἱερόν	ἱερός	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	29	obl	_	Ref=ACTS_3.2|SpaceAfter=No|ProielLemma=ἱερόν
+32	ἱερόν	ἱερόν	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	29	obl	_	Ref=ACTS_3.2|SpaceAfter=No|ProielLemma=ἱερόν
 33	·	·	PUNCT	Z	_	10	punct	_	Ref=ACTS_3.2
 
 # sent_id = 25043
@@ -174204,7 +174204,7 @@
 7	εἰσιέναι	εἰσέρχομαι	VERB	V-	Tense=Pres|VerbForm=Inf|Voice=Act	6	xcomp	_	LId=2|Ref=ACTS_3.3|ProielLemma=εἴσειμι
 8	εἰς	εἰς	ADP	R-	_	10	case	_	Ref=ACTS_3.3
 9	τὸ	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	10	det	_	Ref=ACTS_3.3
-10	ἱερὸν	ἱερός	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	7	obl	_	Ref=ACTS_3.3|ProielLemma=ἱερόν
+10	ἱερὸν	ἱερόν	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	7	obl	_	Ref=ACTS_3.3|ProielLemma=ἱερόν
 11	ἠρώτα	ἐρωτάω	VERB	V-	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	Ref=ACTS_3.3
 12	ἐλεημοσύνην	ἐλεημοσύνη	NOUN	Nb	Case=Acc|Gender=Fem|Number=Sing	13	obj	_	Ref=ACTS_3.3
 13	λαβεῖν	λαμβάνω	VERB	V-	Aspect=Perf|Tense=Past|VerbForm=Inf|Voice=Act	11	xcomp	_	Ref=ACTS_3.3|SpaceAfter=No
@@ -174318,7 +174318,7 @@
 20	αὐτοῖς	αὐτός	PRON	Pp	Case=Dat|Gender=Masc|Number=Plur|Person=3|PronType=Prs	18	obl	_	Ref=ACTS_3.8
 21	εἰς	εἰς	ADP	R-	_	23	case	_	Ref=ACTS_3.8
 22	τὸ	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	23	det	_	Ref=ACTS_3.8
-23	ἱερὸν	ἱερός	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	18	obl	_	Ref=ACTS_3.8|ProielLemma=ἱερόν
+23	ἱερὸν	ἱερόν	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	18	obl	_	Ref=ACTS_3.8|ProielLemma=ἱερόν
 24	περιπατῶν	περιπατέω	VERB	V-	Case=Nom|Gender=Masc|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Act	18	advcl	_	Ref=ACTS_3.8
 25	καὶ	καί	CCONJ	C-	_	24	cc	_	Ref=ACTS_3.8
 26	ἁλλόμενος	ἅλλομαι	VERB	V-	Case=Nom|Gender=Masc|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Mid	24	conj	_	Ref=ACTS_3.8
@@ -174358,7 +174358,7 @@
 26	ὡραίᾳ	ὡραῖος	ADJ	A-	Case=Dat|Degree=Pos|Gender=Fem|Number=Sing	27	amod	_	Ref=ACTS_3.10
 27	πύλῃ	πύλη	NOUN	Nb	Case=Dat|Gender=Fem|Number=Sing	23	obl	_	Ref=ACTS_3.10
 28	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc,Neut|Number=Sing|PronType=Dem	29	det	_	Ref=ACTS_3.10
-29	ἱεροῦ	ἱερός	NOUN	Nb	Case=Gen|Gender=Neut|Number=Sing	27	nmod	_	Ref=ACTS_3.10|SpaceAfter=No|ProielLemma=ἱερόν
+29	ἱεροῦ	ἱερόν	NOUN	Nb	Case=Gen|Gender=Neut|Number=Sing	27	nmod	_	Ref=ACTS_3.10|SpaceAfter=No|ProielLemma=ἱερόν
 30	,	,	PUNCT	Z	_	31	punct	_	Ref=ACTS_3.10
 31	καὶ	καί	CCONJ	C-	_	2	cc	_	Ref=ACTS_3.10
 32	ἐπλήσθησαν	πίμπλημι	VERB	V-	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Pass	2	conj	_	Ref=ACTS_3.10
@@ -174788,7 +174788,7 @@
 12	ὁ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	13	det	_	Ref=ACTS_4.1
 13	στρατηγὸς	στρατηγός	NOUN	Nb	Case=Nom|Gender=Masc|Number=Sing	10	conj	_	Ref=ACTS_4.1
 14	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc,Neut|Number=Sing|PronType=Dem	15	det	_	Ref=ACTS_4.1
-15	ἱεροῦ	ἱερός	NOUN	Nb	Case=Gen|Gender=Neut|Number=Sing	13	nmod	_	Ref=ACTS_4.1|ProielLemma=ἱερόν
+15	ἱεροῦ	ἱερόν	NOUN	Nb	Case=Gen|Gender=Neut|Number=Sing	13	nmod	_	Ref=ACTS_4.1|ProielLemma=ἱερόν
 16	καὶ	καί	CCONJ	C-	_	10	cc	_	Ref=ACTS_4.1
 17	οἱ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Masc|Number=Plur|PronType=Dem	18	det	_	Ref=ACTS_4.1
 18	Σαδδουκαῖοι	Σαδδουκαῖοι	NOUN	Nb	Case=Nom|Gender=Masc|Number=Plur	10	conj	_	Ref=ACTS_4.1|SpaceAfter=No
@@ -182717,7 +182717,7 @@
 16	τῆς	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Fem|Number=Sing|PronType=Dem	18	det	_	Ref=ACTS_19.27
 17	μεγάλης	μέγας	ADJ	A-	Case=Gen|Degree=Pos|Gender=Fem|Number=Sing	18	amod	_	Ref=ACTS_19.27
 18	θεᾶς	θεά	NOUN	Nb	Case=Gen|Gender=Fem|Number=Sing	19	nmod	_	Ref=ACTS_19.27
-19	ἱερὸν	ἱερός	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	23	obj	_	Ref=ACTS_19.27|ProielLemma=ἱερόν
+19	ἱερὸν	ἱερόν	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	23	obj	_	Ref=ACTS_19.27|ProielLemma=ἱερόν
 20	Ἀρτέμιδος	Ἄρτεμις	PROPN	Ne	Case=Gen|Gender=Fem|Number=Sing	18	appos	_	Ref=ACTS_19.27
 21	εἰς	εἰς	ADP	R-	_	22	case	_	Ref=ACTS_19.27
 22	οὐθὲν	οὐδείς	ADJ	Px	Case=Acc|Gender=Neut|Number=Sing	23	obl	_	Ref=ACTS_19.27
@@ -184534,7 +184534,7 @@
 14	εἰσῄει	εἰσέρχομαι	VERB	V-	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	LId=2|Ref=ACTS_21.26|ProielLemma=εἴσειμι
 15	εἰς	εἰς	ADP	R-	_	17	case	_	Ref=ACTS_21.26
 16	τὸ	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	17	det	_	Ref=ACTS_21.26
-17	ἱερόν	ἱερός	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	14	obl	_	Ref=ACTS_21.26|SpaceAfter=No|ProielLemma=ἱερόν
+17	ἱερόν	ἱερόν	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	14	obl	_	Ref=ACTS_21.26|SpaceAfter=No|ProielLemma=ἱερόν
 18	,	,	PUNCT	Z	_	19	punct	_	Ref=ACTS_21.26
 19	διαγγέλλων	διαγγέλλω	VERB	V-	Case=Nom|Gender=Masc|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Act	14	advcl	_	Ref=ACTS_21.26
 20	τὴν	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Fem|Number=Sing|PronType=Dem	21	det	_	Ref=ACTS_21.26
@@ -184573,7 +184573,7 @@
 15	αὐτὸν	αὐτός	PRON	Pp	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	14	obj	_	Ref=ACTS_21.27
 16	ἐν	ἐν	ADP	R-	_	18	case	_	Ref=ACTS_21.27
 17	τῷ	ὁ	DET	S-	Case=Dat|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	18	det	_	Ref=ACTS_21.27
-18	ἱερῷ	ἱερός	NOUN	Nb	Case=Dat|Gender=Neut|Number=Sing	14	xcomp	_	Ref=ACTS_21.27|ProielLemma=ἱερόν
+18	ἱερῷ	ἱερόν	NOUN	Nb	Case=Dat|Gender=Neut|Number=Sing	14	xcomp	_	Ref=ACTS_21.27|ProielLemma=ἱερόν
 19	συνέχεον	συγχέω	VERB	V-	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	Ref=ACTS_21.27
 20	πάντα	πᾶς	DET	Px	Case=Acc|Gender=Masc|Number=Sing	22	det	_	Ref=ACTS_21.27
 21	τὸν	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	22	det	_	Ref=ACTS_21.27
@@ -184621,7 +184621,7 @@
 24	εἰσήγαγεν	εἰσάγω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	4	parataxis	_	Ref=ACTS_21.28
 25	εἰς	εἰς	ADP	R-	_	27	case	_	Ref=ACTS_21.28
 26	τὸ	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	27	det	_	Ref=ACTS_21.28
-27	ἱερὸν	ἱερός	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	24	obl	_	Ref=ACTS_21.28|ProielLemma=ἱερόν
+27	ἱερὸν	ἱερόν	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	24	obl	_	Ref=ACTS_21.28|ProielLemma=ἱερόν
 28	καὶ	καί	CCONJ	C-	_	24	cc	_	Ref=ACTS_21.28
 29	κεκοίνωκεν	κοινόω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	24	conj	_	Ref=ACTS_21.28
 30	τὸν	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	32	det	_	Ref=ACTS_21.28
@@ -184649,7 +184649,7 @@
 15	ὅτι	ὅτι	SCONJ	G-	_	19	mark	_	Ref=ACTS_21.29
 16	εἰς	εἰς	ADP	R-	_	18	case	_	Ref=ACTS_21.29
 17	τὸ	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	18	det	_	Ref=ACTS_21.29
-18	ἱερὸν	ἱερός	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	19	obl	_	Ref=ACTS_21.29|ProielLemma=ἱερόν
+18	ἱερὸν	ἱερόν	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	19	obl	_	Ref=ACTS_21.29|ProielLemma=ἱερόν
 19	εἰσήγαγεν	εἰσάγω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	14	ccomp	_	Ref=ACTS_21.29
 20	ὁ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	21	det	_	Ref=ACTS_21.29
 21	Παῦλος	Παῦλος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	19	nsubj	_	Ref=ACTS_21.29|SpaceAfter=No
@@ -184676,7 +184676,7 @@
 17	αὐτὸν	αὐτός	PRON	Pp	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	16	obj	_	Ref=ACTS_21.30
 18	ἔξω	ἔξω	ADP	R-	_	20	case	_	Ref=ACTS_21.30
 19	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	20	det	_	Ref=ACTS_21.30
-20	ἱεροῦ	ἱερός	NOUN	Nb	Case=Gen|Gender=Neut|Number=Sing	16	obl	_	Ref=ACTS_21.30|SpaceAfter=No|ProielLemma=ἱερόν
+20	ἱεροῦ	ἱερόν	NOUN	Nb	Case=Gen|Gender=Neut|Number=Sing	16	obl	_	Ref=ACTS_21.30|SpaceAfter=No|ProielLemma=ἱερόν
 21	,	,	PUNCT	Z	_	22	punct	_	Ref=ACTS_21.30
 22	καὶ	καί	CCONJ	C-	_	1	cc	_	Ref=ACTS_21.30
 23	εὐθέως	εὐθύς	ADV	Df	_	24	advmod	_	Ref=ACTS_21.30
@@ -185361,7 +185361,7 @@
 9	μου	ἐγώ	PRON	Pp	Case=Gen|Gender=Masc|Number=Sing|Person=1|PronType=Prs	8	nsubj	_	Ref=ACTS_22.17
 10	ἐν	ἐν	ADP	R-	_	12	case	_	Ref=ACTS_22.17
 11	τῷ	ὁ	DET	S-	Case=Dat|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	12	det	_	Ref=ACTS_22.17
-12	ἱερῷ	ἱερός	NOUN	Nb	Case=Dat|Gender=Neut|Number=Sing	8	obl	_	Ref=ACTS_22.17|ProielLemma=ἱερόν
+12	ἱερῷ	ἱερόν	NOUN	Nb	Case=Dat|Gender=Neut|Number=Sing	8	obl	_	Ref=ACTS_22.17|ProielLemma=ἱερόν
 13	γενέσθαι	γίγνομαι	VERB	V-	Aspect=Perf|Tense=Past|VerbForm=Inf|Voice=Mid	1	ccomp	_	Ref=ACTS_22.17
 14	με	ἐγώ	PRON	Pp	Case=Acc|Gender=Masc|Number=Sing|Person=1|PronType=Prs	13	nsubj	_	Ref=ACTS_22.17
 15	ἐν	ἐν	ADP	R-	_	16	case	_	Ref=ACTS_22.17
@@ -186696,7 +186696,7 @@
 24	ὃς	ὅς	PRON	Pr	Case=Nom|Gender=Masc|Number=Sing|PronType=Rel	28	nsubj	_	Ref=ACTS_24.6
 25	καὶ	καί	ADV	Df	_	28	advmod	_	LId=1|Ref=ACTS_24.6
 26	τὸ	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	27	det	_	Ref=ACTS_24.6
-27	ἱερὸν	ἱερός	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	29	obj	_	Ref=ACTS_24.6|ProielLemma=ἱερόν
+27	ἱερὸν	ἱερόν	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	29	obj	_	Ref=ACTS_24.6|ProielLemma=ἱερόν
 28	ἐπείρασεν	πειράω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	4	acl	_	Ref=ACTS_24.6|ProielLemma=πειράζω
 29	βεβηλῶσαι	βεβηλόω	VERB	V-	Aspect=Perf|Tense=Past|VerbForm=Inf|Voice=Act	28	xcomp	_	Ref=ACTS_24.6|SpaceAfter=No
 30	,	,	PUNCT	Z	_	28	punct	_	Ref=ACTS_24.6
@@ -186781,7 +186781,7 @@
 45	οὔτε	οὔτε	CCONJ	C-	_	48	cc	_	Ref=ACTS_24.12
 46	ἐν	ἐν	ADP	R-	_	48	case	_	Ref=ACTS_24.12
 47	τῷ	ὁ	DET	S-	Case=Dat|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	48	det	_	Ref=ACTS_24.12
-48	ἱερῷ	ἱερός	NOUN	Nb	Case=Dat|Gender=Neut|Number=Sing	49	obl	_	Ref=ACTS_24.12|ProielLemma=ἱερόν
+48	ἱερῷ	ἱερόν	NOUN	Nb	Case=Dat|Gender=Neut|Number=Sing	49	obl	_	Ref=ACTS_24.12|ProielLemma=ἱερόν
 49	εὗρόν	εὑρίσκω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	32	conj	_	Ref=ACTS_24.12
 50	με	ἐγώ	PRON	Pp	Case=Acc|Gender=Masc|Number=Sing|Person=1|PronType=Prs	49	obj	_	Ref=ACTS_24.12
 51	πρός	πρός	ADP	R-	_	52	case	_	Ref=ACTS_24.12
@@ -186906,7 +186906,7 @@
 19	ἡγνισμένον	ἁγνίζω	VERB	V-	Aspect=Perf|Case=Acc|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Mid	17	advcl	_	Ref=ACTS_24.18
 20	ἐν	ἐν	ADP	R-	_	22	case	_	Ref=ACTS_24.18
 21	τῷ	ὁ	DET	S-	Case=Dat|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	22	det	_	Ref=ACTS_24.18
-22	ἱερῷ	ἱερός	NOUN	Nb	Case=Dat|Gender=Neut|Number=Sing	17	obl	_	Ref=ACTS_24.18|SpaceAfter=No|ProielLemma=ἱερόν
+22	ἱερῷ	ἱερόν	NOUN	Nb	Case=Dat|Gender=Neut|Number=Sing	17	obl	_	Ref=ACTS_24.18|SpaceAfter=No|ProielLemma=ἱερόν
 23	,	,	PUNCT	Z	_	26	punct	_	Ref=ACTS_24.18
 24	οὐ	οὐ	ADV	Df	Polarity=Neg	26	advmod	_	Ref=ACTS_24.18
 25	μετὰ	μετά	ADP	R-	_	26	case	_	Ref=ACTS_24.18
@@ -187294,7 +187294,7 @@
 32	οὔτε	οὔτε	CCONJ	C-	_	29	cc	_	Ref=ACTS_25.8
 33	εἰς	εἰς	ADP	R-	_	35	case	_	Ref=ACTS_25.8
 34	τὸ	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	35	det	_	Ref=ACTS_25.8
-35	ἱερὸν	ἱερός	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	29	conj	_	Ref=ACTS_25.8|ProielLemma=ἱερόν
+35	ἱερὸν	ἱερόν	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	29	conj	_	Ref=ACTS_25.8|ProielLemma=ἱερόν
 36	οὔτε	οὔτε	CCONJ	C-	_	29	cc	_	Ref=ACTS_25.8
 37	εἰς	εἰς	ADP	R-	_	38	case	_	Ref=ACTS_25.8
 38	Καίσαρά	Καῖσαρ	NOUN	Nb	Case=Acc|Gender=Masc|Number=Sing	29	conj	_	Ref=ACTS_25.8
@@ -188307,7 +188307,7 @@
 6	ὄντα	εἰμί	AUX	V-	Case=Acc|Gender=Masc|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Act	9	cop	_	LId=1|Ref=ACTS_26.21
 7	ἐν	ἐν	ADP	R-	_	9	case	_	Ref=ACTS_26.21
 8	τῷ	ὁ	DET	S-	Case=Dat|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	9	det	_	Ref=ACTS_26.21
-9	ἱερῷ	ἱερός	NOUN	Nb	Case=Dat|Gender=Neut|Number=Sing	5	advcl	_	Ref=ACTS_26.21|ProielLemma=ἱερόν
+9	ἱερῷ	ἱερόν	NOUN	Nb	Case=Dat|Gender=Neut|Number=Sing	5	advcl	_	Ref=ACTS_26.21|ProielLemma=ἱερόν
 10	ἐπειρῶντο	πειράω	VERB	V-	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Mid	0	root	_	Ref=ACTS_26.21
 11	διαχειρίσασθαι	διαχειρίζω	VERB	V-	Aspect=Perf|Tense=Past|VerbForm=Inf|Voice=Mid	10	xcomp	_	Ref=ACTS_26.21|SpaceAfter=No
 12	.	.	PUNCT	Z	_	10	punct	_	Ref=ACTS_26.21
@@ -203145,7 +203145,7 @@
 8	τὰ	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Neut|Number=Plur|PronType=Dem	11	det	_	Ref=1COR_9.13
 9	ἐκ	ἐκ	ADP	R-	_	11	case	_	Ref=1COR_9.13
 10	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc,Neut|Number=Sing|PronType=Dem	11	det	_	Ref=1COR_9.13
-11	ἱεροῦ	ἱερός	NOUN	Nb	Case=Gen|Gender=Neut|Number=Sing	12	obj	_	Ref=1COR_9.13|ProielLemma=ἱερόν
+11	ἱεροῦ	ἱερόν	NOUN	Nb	Case=Gen|Gender=Neut|Number=Sing	12	obj	_	Ref=1COR_9.13|ProielLemma=ἱερόν
 12	ἐσθίουσιν	ἐσθίω	VERB	V-	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	ccomp	_	Ref=1COR_9.13|SpaceAfter=No
 13	,	,	PUNCT	Z	_	20	punct	_	Ref=1COR_9.13
 14	οἱ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Masc|Number=Plur|PronType=Dem	17	det	_	Ref=1COR_9.13

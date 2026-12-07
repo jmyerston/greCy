@@ -5612,7 +5612,7 @@
 81	περιποιῆσαι	περιποιέω	VERB	V-	Aspect=Perf|Tense=Past|VerbForm=Inf|Voice=Act	80	ccomp	_	Ref=6.13.2
 82	τά	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Neut|Number=Plur|PronType=Dem	84	det	_	Ref=6.13.2
 83	τε	τε	CCONJ	C-	_	84	cc	_	Ref=6.13.2
-84	ἱρὰ	ἱερός	NOUN	Nb	Case=Acc|Gender=Neut|Number=Plur	81	obj	_	Ref=6.13.2|ProielLemma=ἱερόν
+84	ἱρὰ	ἱερόν	NOUN	Nb	Case=Acc|Gender=Neut|Number=Plur	81	obj	_	Ref=6.13.2|ProielLemma=ἱερόν
 85	τὰ	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Neut|Number=Plur|PronType=Dem	86	det	_	Ref=6.13.2
 86	σφέτερα	σφέτερος	ADJ	Ps	Case=Acc|Gender=Neut|Number=Plur|Person=3|Poss=Yes	84	nmod	_	Ref=6.13.2
 87	καὶ	καί	CCONJ	C-	_	84	cc	_	Ref=6.13.2
@@ -6183,7 +6183,7 @@
 26	λόγῳ	λόγος	NOUN	Nb	Case=Dat|Gender=Masc|Number=Sing	27	xcomp	_	Ref=6.19.3
 27	ἐγίνοντο	γίγνομαι	VERB	V-	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Mid	6	parataxis	_	Ref=6.19.3|SpaceAfter=No
 28	,	,	PUNCT	Z	_	27	punct	_	Ref=6.19.3
-29	ἱρὸν	ἱερός	NOUN	Nb	Case=Nom|Gender=Neut|Number=Sing	43	nsubj:pass	_	Ref=6.19.3|ProielLemma=ἱερόν
+29	ἱρὸν	ἱερόν	NOUN	Nb	Case=Nom|Gender=Neut|Number=Sing	43	nsubj:pass	_	Ref=6.19.3|ProielLemma=ἱερόν
 30	δὲ	δέ	ADV	Df	_	43	discourse	_	Ref=6.19.3
 31	τὸ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	29	det	_	Ref=6.19.3
 32	ἐν	ἐν	ADP	R-	_	33	case	_	Ref=6.19.3
@@ -6206,7 +6206,7 @@
 2	δʼ	δέ	ADV	Df	_	13	discourse	_	Ref=6.19.3
 3	ἐν	ἐν	ADP	R-	_	5	case	_	Ref=6.19.3
 4	τῷ	ὁ	DET	S-	Case=Dat|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	5	det	_	Ref=6.19.3
-5	ἱρῷ	ἱερός	NOUN	Nb	Case=Dat|Gender=Neut|Number=Sing	7	nmod	_	Ref=6.19.3|ProielLemma=ἱερόν
+5	ἱρῷ	ἱερόν	NOUN	Nb	Case=Dat|Gender=Neut|Number=Sing	7	nmod	_	Ref=6.19.3|ProielLemma=ἱερόν
 6	τούτῳ	οὗτος	DET	Pd	Case=Dat|Gender=Neut|Number=Sing	5	det	_	Ref=6.19.3
 7	χρημάτων	χρῆμα	NOUN	Nb	Case=Gen|Gender=Neut|Number=Plur	9	nmod	_	Ref=6.19.3
 8	πολλάκις	πολλάκις	ADV	Df	_	13	advmod	_	Ref=6.19.3
