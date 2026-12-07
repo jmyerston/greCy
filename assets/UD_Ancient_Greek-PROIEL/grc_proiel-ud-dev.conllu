@@ -4059,7 +4059,7 @@
 # text = ἀποπεμφθέντος δὲ Ἰητραγόρεω κατʼ αὐτὸ τοῦτο καὶ συλλαβόντος δόλῳ Ὀλίατον Ἰβανώλλιος Μυλασσέα καὶ Ἱστιαῖον Τύμνεω Τερμερέα καὶ Κώην Ἐρξάνδρου, τῷ Δαρεῖος Μυτιλήνην ἐδωρήσατο, καὶ Ἀρισταγόρην Ἡρακλείδεω Κυμαῖον καὶ ἄλλους συχνούς, οὕτω δὴ ἐκ τοῦ ἐμφανέος ὁ Ἀρισταγόρης ἀπεστήκεε, πᾶν ἐπὶ Δαρείῳ μηχανώμενος.
 1	ἀποπεμφθέντος	ἀποπέμπω	VERB	V-	Aspect=Perf|Case=Gen|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Pass	41	dislocated	_	Ref=5.37.1
 2	δὲ	δέ	ADV	Df	_	41	discourse	_	Ref=5.37.1
-3	Ἰητραγόρεω	Ἰητραγόρας	PROPN	Ne	Case=Gen|Gender=Masc|Number=Sing	1	nsubj:pass	_	Ref=5.37.1
+3	Ἰητραγόρεω	Ἰητραγόρης	PROPN	Ne	Case=Gen|Gender=Masc|Number=Sing	1	nsubj:pass	_	Ref=5.37.1
 4	κατʼ	κατά	ADP	R-	_	5	case	_	Ref=5.37.1
 5	αὐτὸ	αὐτός	ADJ	Pd	Case=Acc|Gender=Neut|Number=Sing	1	obl	_	Ref=5.37.1
 6	τοῦτο	οὗτος	DET	Pd	Case=Acc|Gender=Neut|Number=Sing	5	det	_	Ref=5.37.1
@@ -15993,7 +15993,7 @@
 28	γενομένου	γίγνομαι	VERB	V-	Aspect=Perf|Case=Gen|Gender=Masc,Neut|Number=Sing|Tense=Past|VerbForm=Part|Voice=Mid	25	nmod	_	Ref=ROM_1.3
 29	ἐκ	ἐκ	ADP	R-	_	30	case	_	Ref=ROM_1.3
 30	σπέρματος	σπέρμα	NOUN	Nb	Case=Gen|Gender=Neut|Number=Sing	28	obl	_	Ref=ROM_1.3
-31	Δαυεὶδ	Δαυΐδ	PROPN	Ne	_	30	nmod	_	Ref=ROM_1.3|ProielLemma=Δαυίδ
+31	Δαυεὶδ	Δαυίδ	PROPN	Ne	_	30	nmod	_	Ref=ROM_1.3|ProielLemma=Δαυίδ
 32	κατὰ	κατά	ADP	R-	_	33	case	_	Ref=ROM_1.3
 33	σάρκα	σάρξ	NOUN	Nb	Case=Acc|Gender=Fem|Number=Sing	28	obl	_	Ref=ROM_1.3|SpaceAfter=No
 34	,	,	PUNCT	Z	_	36	punct	_	Ref=ROM_1.3
