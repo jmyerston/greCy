@@ -104,11 +104,14 @@ def read_gold_map(path: Path | None):
     return by_form, by_lemma
 
 
+MORPHEUS_PRONOUNS = {"ἡμεῖς": "ἐγώ", "ὑμεῖς": "σύ"}  # ruling, Dec 7: personal pronouns as Morpheus
+
+
 def normalize_gold(sentences, canon, redirect_path: Path, gold_map=({}, {})) -> dict:
     """Bring another treebank's lemmata to greCy's convention, in place: the headword decisions of
     the gold map (the lemma rule file, through greCy-tools' validator), then canonical spelling
     (LSJ > Bailly > LGPN), proper names capitalised and in their convention spelling (Attic, as
-    Logeion). The original lemma is kept in MISC as RawLemma=. Without a gold map, headword choices
+    Logeion); ἡμεῖς / ὑμεῖς -> ἐγώ / σύ, as Morpheus. The original lemma is kept in MISC as RawLemma=. Without a gold map, headword choices
     (e.g. εἶπον vs λέγω, γίνομαι vs γίγνομαι) stay as the treebank has them."""
     by_form, by_lemma = gold_map
     redirect = {}
@@ -123,6 +126,7 @@ def normalize_gold(sentences, canon, redirect_path: Path, gold_map=({}, {})) -> 
             raw = nfc(r[2])
             new = (by_form.get((nfc(r[1]), raw)) or by_lemma.get((raw, r[3])) or by_lemma.get((raw, ""))
                    or raw)
+            new = MORPHEUS_PRONOUNS.get(new, new)
             if new != raw:
                 st["headword_from_map"] += 1
             new = canon.spelling(new)
