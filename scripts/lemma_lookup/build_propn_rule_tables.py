@@ -90,6 +90,8 @@ def learn_exceptions(tables: dict, a, canon) -> dict:
 
 
 def main() -> None:
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    from format_tables import dumps  # noqa
     ap = argparse.ArgumentParser()
     ap.add_argument("--train", nargs="+", required=True)
     ap.add_argument("--lexica", required=True)
@@ -190,7 +192,7 @@ def main() -> None:
                 out["lemma_exc"][pos] = entries
     for table, data in out.items():
         path = Path(a.out_dir) / f"grc_{table}.json"
-        path.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+        path.write_text(dumps(data) + "\n", encoding="utf-8")
     print(f"{n:,} train PROPN tokens, {sum(map(len, by_key.values())):,} rules in {len(groups)} groups, "
           f"{len(names):,} names ({len(index):,} spellings)")
 

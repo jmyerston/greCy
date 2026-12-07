@@ -1,4 +1,4 @@
-"""Build the lemma_lookup table (data/lookup_normalization/grc_lemma_lookup.json.gz).
+"""Build the lemma_lookup table (data/lookup_normalization/grc_lemma_lookup.json).
 
 Sources, in order of precedence (later ones win):
   1. the "form" part of the GLAUx table built by build_pos_lookup.py (hand annotation
@@ -106,8 +106,14 @@ def main():
         if table.get(w) != l:
             won += 1
         table[w] = l
-    with gzip.open(a.out, "wt", encoding="utf8") as f:
-        json.dump(table, f, ensure_ascii=False)
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    from format_tables import dumps  # noqa
+    text = dumps(dict(sorted(table.items()))) + "\n"
+    if a.out.endswith(".gz"):
+        with gzip.open(a.out, "wt", encoding="utf8") as f:
+            f.write(text)
+    else:
+        Path(a.out).write_text(text, encoding="utf-8")
     print(f"GLAUx + variants {n1}; earlier table added {added}, left out (test forms) {dropped}; "
           f"train lemma wins {won}; total {len(table)}")
 

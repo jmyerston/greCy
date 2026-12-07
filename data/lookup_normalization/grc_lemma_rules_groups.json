@@ -1,358 +1,50 @@
 {
-"propn": [
-[
-"propn_acc_dual_masc",
-[
-"Case=Acc",
-"Number=Dual",
-"Gender=Masc"
-]
-],
-[
-"propn_acc_plur_fem",
-[
-"Case=Acc",
-"Number=Plur",
-"Gender=Fem"
-]
-],
-[
-"propn_acc_plur_masc",
-[
-"Case=Acc",
-"Number=Plur",
-"Gender=Masc"
-]
-],
-[
-"propn_acc_plur_neut",
-[
-"Case=Acc",
-"Number=Plur",
-"Gender=Neut"
-]
-],
-[
-"propn_acc_sing_fem",
-[
-"Case=Acc",
-"Number=Sing",
-"Gender=Fem"
-]
-],
-[
-"propn_acc_sing_masc",
-[
-"Case=Acc",
-"Number=Sing",
-"Gender=Masc"
-]
-],
-[
-"propn_acc_sing_neut",
-[
-"Case=Acc",
-"Number=Sing",
-"Gender=Neut"
-]
-],
-[
-"propn_dat_plur_fem",
-[
-"Case=Dat",
-"Number=Plur",
-"Gender=Fem"
-]
-],
-[
-"propn_dat_plur_masc",
-[
-"Case=Dat",
-"Number=Plur",
-"Gender=Masc"
-]
-],
-[
-"propn_dat_plur_neut",
-[
-"Case=Dat",
-"Number=Plur",
-"Gender=Neut"
-]
-],
-[
-"propn_dat_sing_fem",
-[
-"Case=Dat",
-"Number=Sing",
-"Gender=Fem"
-]
-],
-[
-"propn_dat_sing_masc",
-[
-"Case=Dat",
-"Number=Sing",
-"Gender=Masc"
-]
-],
-[
-"propn_dat_sing_neut",
-[
-"Case=Dat",
-"Number=Sing",
-"Gender=Neut"
-]
-],
-[
-"propn_gen_dual_fem",
-[
-"Case=Gen",
-"Number=Dual",
-"Gender=Fem"
-]
-],
-[
-"propn_gen_plur_fem",
-[
-"Case=Gen",
-"Number=Plur",
-"Gender=Fem"
-]
-],
-[
-"propn_gen_plur_masc",
-[
-"Case=Gen",
-"Number=Plur",
-"Gender=Masc"
-]
-],
-[
-"propn_gen_plur_neut",
-[
-"Case=Gen",
-"Number=Plur",
-"Gender=Neut"
-]
-],
-[
-"propn_gen_sing_fem",
-[
-"Case=Gen",
-"Number=Sing",
-"Gender=Fem"
-]
-],
-[
-"propn_gen_sing_masc",
-[
-"Case=Gen",
-"Number=Sing",
-"Gender=Masc"
-]
-],
-[
-"propn_gen_sing_neut",
-[
-"Case=Gen",
-"Number=Sing",
-"Gender=Neut"
-]
-],
-[
-"propn_nom_dual_fem",
-[
-"Case=Nom",
-"Number=Dual",
-"Gender=Fem"
-]
-],
-[
-"propn_nom_dual_masc",
-[
-"Case=Nom",
-"Number=Dual",
-"Gender=Masc"
-]
-],
-[
-"propn_nom_plur_fem",
-[
-"Case=Nom",
-"Number=Plur",
-"Gender=Fem"
-]
-],
-[
-"propn_nom_plur_masc",
-[
-"Case=Nom",
-"Number=Plur",
-"Gender=Masc"
-]
-],
-[
-"propn_nom_plur_neut",
-[
-"Case=Nom",
-"Number=Plur",
-"Gender=Neut"
-]
-],
-[
-"propn_nom_sing_fem",
-[
-"Case=Nom",
-"Number=Sing",
-"Gender=Fem"
-]
-],
-[
-"propn_nom_sing_masc",
-[
-"Case=Nom",
-"Number=Sing",
-"Gender=Masc"
-]
-],
-[
-"propn_nom_sing_neut",
-[
-"Case=Nom",
-"Number=Sing",
-"Gender=Neut"
-]
-],
-[
-"propn_voc_dual_fem",
-[
-"Case=Voc",
-"Number=Dual",
-"Gender=Fem"
-]
-],
-[
-"propn_voc_dual_masc",
-[
-"Case=Voc",
-"Number=Dual",
-"Gender=Masc"
-]
-],
-[
-"propn_voc_plur_fem",
-[
-"Case=Voc",
-"Number=Plur",
-"Gender=Fem"
-]
-],
-[
-"propn_voc_plur_masc",
-[
-"Case=Voc",
-"Number=Plur",
-"Gender=Masc"
-]
-],
-[
-"propn_voc_plur_neut",
-[
-"Case=Voc",
-"Number=Plur",
-"Gender=Neut"
-]
-],
-[
-"propn_voc_sing_fem",
-[
-"Case=Voc",
-"Number=Sing",
-"Gender=Fem"
-]
-],
-[
-"propn_voc_sing_masc",
-[
-"Case=Voc",
-"Number=Sing",
-"Gender=Masc"
-]
-],
-[
-"propn_voc_sing_neut",
-[
-"Case=Voc",
-"Number=Sing",
-"Gender=Neut"
-]
-],
-[
-"propn_sing_masc",
-[
-"Number=Sing",
-"Gender=Masc"
-]
-],
-[
-"propn_acc_sing",
-[
-"Case=Acc",
-"Number=Sing"
-]
-],
-[
-"propn_dat_plur",
-[
-"Case=Dat",
-"Number=Plur"
-]
-],
-[
-"propn_dat_sing",
-[
-"Case=Dat",
-"Number=Sing"
-]
-],
-[
-"propn_gen_plur",
-[
-"Case=Gen",
-"Number=Plur"
-]
-],
-[
-"propn_gen_sing",
-[
-"Case=Gen",
-"Number=Sing"
-]
-],
-[
-"propn_nom_plur",
-[
-"Case=Nom",
-"Number=Plur"
-]
-],
-[
-"propn_nom_sing",
-[
-"Case=Nom",
-"Number=Sing"
-]
-],
-[
-"propn_sing",
-[
-"Number=Sing"
-]
-],
-[
-"propn_any",
-[]
-]
-]
+ "propn": [
+  ["propn_acc_dual_masc", ["Case=Acc", "Number=Dual", "Gender=Masc"]],
+  ["propn_acc_plur_fem", ["Case=Acc", "Number=Plur", "Gender=Fem"]],
+  ["propn_acc_plur_masc", ["Case=Acc", "Number=Plur", "Gender=Masc"]],
+  ["propn_acc_plur_neut", ["Case=Acc", "Number=Plur", "Gender=Neut"]],
+  ["propn_acc_sing_fem", ["Case=Acc", "Number=Sing", "Gender=Fem"]],
+  ["propn_acc_sing_masc", ["Case=Acc", "Number=Sing", "Gender=Masc"]],
+  ["propn_acc_sing_neut", ["Case=Acc", "Number=Sing", "Gender=Neut"]],
+  ["propn_dat_plur_fem", ["Case=Dat", "Number=Plur", "Gender=Fem"]],
+  ["propn_dat_plur_masc", ["Case=Dat", "Number=Plur", "Gender=Masc"]],
+  ["propn_dat_plur_neut", ["Case=Dat", "Number=Plur", "Gender=Neut"]],
+  ["propn_dat_sing_fem", ["Case=Dat", "Number=Sing", "Gender=Fem"]],
+  ["propn_dat_sing_masc", ["Case=Dat", "Number=Sing", "Gender=Masc"]],
+  ["propn_dat_sing_neut", ["Case=Dat", "Number=Sing", "Gender=Neut"]],
+  ["propn_gen_dual_fem", ["Case=Gen", "Number=Dual", "Gender=Fem"]],
+  ["propn_gen_plur_fem", ["Case=Gen", "Number=Plur", "Gender=Fem"]],
+  ["propn_gen_plur_masc", ["Case=Gen", "Number=Plur", "Gender=Masc"]],
+  ["propn_gen_plur_neut", ["Case=Gen", "Number=Plur", "Gender=Neut"]],
+  ["propn_gen_sing_fem", ["Case=Gen", "Number=Sing", "Gender=Fem"]],
+  ["propn_gen_sing_masc", ["Case=Gen", "Number=Sing", "Gender=Masc"]],
+  ["propn_gen_sing_neut", ["Case=Gen", "Number=Sing", "Gender=Neut"]],
+  ["propn_nom_dual_fem", ["Case=Nom", "Number=Dual", "Gender=Fem"]],
+  ["propn_nom_dual_masc", ["Case=Nom", "Number=Dual", "Gender=Masc"]],
+  ["propn_nom_plur_fem", ["Case=Nom", "Number=Plur", "Gender=Fem"]],
+  ["propn_nom_plur_masc", ["Case=Nom", "Number=Plur", "Gender=Masc"]],
+  ["propn_nom_plur_neut", ["Case=Nom", "Number=Plur", "Gender=Neut"]],
+  ["propn_nom_sing_fem", ["Case=Nom", "Number=Sing", "Gender=Fem"]],
+  ["propn_nom_sing_masc", ["Case=Nom", "Number=Sing", "Gender=Masc"]],
+  ["propn_nom_sing_neut", ["Case=Nom", "Number=Sing", "Gender=Neut"]],
+  ["propn_voc_dual_fem", ["Case=Voc", "Number=Dual", "Gender=Fem"]],
+  ["propn_voc_dual_masc", ["Case=Voc", "Number=Dual", "Gender=Masc"]],
+  ["propn_voc_plur_fem", ["Case=Voc", "Number=Plur", "Gender=Fem"]],
+  ["propn_voc_plur_masc", ["Case=Voc", "Number=Plur", "Gender=Masc"]],
+  ["propn_voc_plur_neut", ["Case=Voc", "Number=Plur", "Gender=Neut"]],
+  ["propn_voc_sing_fem", ["Case=Voc", "Number=Sing", "Gender=Fem"]],
+  ["propn_voc_sing_masc", ["Case=Voc", "Number=Sing", "Gender=Masc"]],
+  ["propn_voc_sing_neut", ["Case=Voc", "Number=Sing", "Gender=Neut"]],
+  ["propn_sing_masc", ["Number=Sing", "Gender=Masc"]],
+  ["propn_acc_sing", ["Case=Acc", "Number=Sing"]],
+  ["propn_dat_plur", ["Case=Dat", "Number=Plur"]],
+  ["propn_dat_sing", ["Case=Dat", "Number=Sing"]],
+  ["propn_gen_plur", ["Case=Gen", "Number=Plur"]],
+  ["propn_gen_sing", ["Case=Gen", "Number=Sing"]],
+  ["propn_nom_plur", ["Case=Nom", "Number=Plur"]],
+  ["propn_nom_sing", ["Case=Nom", "Number=Sing"]],
+  ["propn_sing", ["Number=Sing"]],
+  ["propn_any", []]
+ ]
 }

@@ -34,7 +34,7 @@ greCy has one lemmatizer component, `lemmatizer`, built like spaCy's own languag
 ... morphologizer, tagger, parser, lemmatizer ...
 ```
 
-The tables follow the layout of [spacy-lookups-data](https://github.com/explosion/spacy-lookups-data), one file per table in `data/lookup_normalization`: `grc_lemma_lookup.json.gz`, `grc_lemma_index.json`, `grc_lemma_exc.json`, `grc_lemma_rules.json`, `grc_lemma_rules_groups.json` and `grc_lexeme_norm.json`. `scripts/custom_functions.py` registers them for `grc`, so `spacy.lookups.load_lookups("grc", ["lemma_lookup"])` works and the lemmatizer loads them itself when it is initialized. Scripts that build them are in `scripts/lemma_lookup`.
+The tables follow the layout of [spacy-lookups-data](https://github.com/explosion/spacy-lookups-data), one file per table in `data/lookup_normalization`: `grc_lemma_lookup.json`, `grc_lemma_index.json`, `grc_lemma_exc.json`, `grc_lemma_rules.json`, `grc_lemma_rules_groups.json` and `grc_lexeme_norm.json`. `scripts/custom_functions.py` registers them for `grc`, so `spacy.lookups.load_lookups("grc", ["lemma_lookup"])` works and the lemmatizer loads them itself when it is initialized. Scripts that build them are in `scripts/lemma_lookup`.
 
 The small (`_sm`) models do not use Morpheus (`morpheus = false`): they lemmatize with the look-up table and the proper-noun rules only, and do not need ikelos.
 
