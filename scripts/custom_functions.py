@@ -17,6 +17,7 @@ initialize() find them:
   lemma_rules_groups  {"propn": [[rule_set, [Feat=Val, ...]], ...]}   as spaCy's Spanish tables
   lexeme_norm         {form: norm}                                    for [initialize.lookups]
 
+A form written with iota adscript (papyri: ἱερῶι, τῆι) is read with iota subscript (ἱερῷ, τῇ) first.
 For each token, rule_lemmatize() takes lemma_exc[pos][form] if there is one (not PROPN; names
 use it in step 3); otherwise, in order:
   1. the lookup lemma (lemma_lookup; the form itself if the form is not in the table);
@@ -63,6 +64,33 @@ def _fold(s: str) -> str:
 def _breathing(s: str) -> str:
     """The breathing marks of a word (smooth U+0313, rough U+0314), in order."""
     return "".join(c for c in _ud.normalize("NFD", s) if c in "̓̔")
+
+
+_YPOGEGRAMMENI = chr(0x345)
+
+
+def _subscript(s: str) -> str:
+    """Iota adscript as written in papyri and inscriptions -> iota subscript (ἱερῶι -> ἱερῷ,
+    τῆι -> τῇ, ἀποδῶι -> ἀποδῷ). η or ω followed by a bare ι always (ηι, ωι are no diphthongs);
+    α only when it carries the accent (ᾶι -> ᾷ, άι -> ᾴ), since αι is a diphthong (καί)."""
+    if "ι" not in s:
+        return s
+    d = _ud.normalize("NFD", s)
+    out, i = [], 0
+    while i < len(d):
+        c = d[i]
+        j = i + 1
+        while j < len(d) and _ud.combining(d[j]):
+            j += 1
+        marks = d[i + 1:j]
+        bare_iota = j < len(d) and d[j] == "ι" and not (j + 1 < len(d) and _ud.combining(d[j + 1]))
+        if bare_iota and (c in "ηω" or (c == "α" and any(m in marks for m in (_ACUTE, chr(0x342))))):
+            out.append(c + marks + _YPOGEGRAMMENI)
+            i = j + 1
+            continue
+        out.append(d[i:j])
+        i = j
+    return _ud.normalize("NFC", "".join(out))
 
 
 def _acute(s: str) -> str:
@@ -515,7 +543,7 @@ class AncientGreekLemmatizer(Lemmatizer):
         cache_key = (token.orth, token.pos, token.morph.key)
         if cache_key in self.cache:
             return self.cache[cache_key]
-        text = token.text
+        text = _subscript(token.text)  # papyrus spelling: ἱερῶι is looked up as ἱερῷ
         pos = token.pos_.lower()
         if pos != "propn":
             # lemma_exc is keyed by part of speech, as in spaCy's rule lemmatizers: a form whose
@@ -524,7 +552,10 @@ class AncientGreekLemmatizer(Lemmatizer):
             if exc:
                 self.cache[cache_key] = [exc[0]]
                 return [exc[0]]
-        lemma = self.lookup_lemmatize(token)[0]
+        if text == token.text:
+            lemma = self.lookup_lemmatize(token)[0]
+        else:
+            lemma = self.lookups.get_table("lemma_lookup", {}).get(text, text)
         if self.morpheus and token.pos_ not in _SKIP_POS and any(c.isalpha() for c in text):
             new = self._morpheus.choose(text, token.pos_, token.morph, lemma)
             if new:
