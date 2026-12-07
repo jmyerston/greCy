@@ -4,11 +4,11 @@
 
 The outer two levels are expanded and anything deeper stays on one line, e.g.
     {
-     "λόγου": "λόγος",
+      "λόγου": "λόγος",
     }
     {
-     "propn": {
-      "Διός": ["Ζεύς"],
+      "propn": {
+        "Διός": ["Ζεύς"],
     ...
 lemma_lookup and lexeme_norm are sorted by form; the other tables keep their order (rule order matters).
 A .json.gz argument is written out as plain .json and the .gz removed.
@@ -24,7 +24,7 @@ SORTED = ("lemma_lookup", "lexeme_norm")
 def dumps(obj, depth=0):
     if depth >= 2 or not isinstance(obj, (dict, list)) or not obj:
         return json.dumps(obj, ensure_ascii=False)
-    pad, inner = " " * depth, " " * (depth + 1)
+    pad, inner = "  " * depth, "  " * (depth + 1)
     if isinstance(obj, dict):
         items = [f"{inner}{json.dumps(k, ensure_ascii=False)}: {dumps(v, depth + 1)}" for k, v in obj.items()]
         return "{\n" + ",\n".join(items) + "\n" + pad + "}"
