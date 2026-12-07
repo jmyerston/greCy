@@ -1,48 +1,55 @@
-import srsly
-from spacy.lookups import Lookups
-from spacy.util import registry
+"""greCy custom code: the Ancient Greek lemmatizer and its lookup tables.
 
+The lemmatizer follows spaCy's language-specific lemmatizers (spacy/lang/es, el, ca, fr): one
+component, registered for Ancient Greek as "lemmatizer", that subclasses spacy.pipeline.Lemmatizer
+and works in "rule" mode. Its tables are the standard spaCy tables, one file per table, named
+as in spacy-lookups-data (grc_<table>.json[.gz] in data/lookup_normalization) and registered for
+the language "grc", so spacy.lookups.load_lookups("grc", ...) and the lemmatizer's own
+initialize() find them:
 
-@registry.misc("greCy.load_lookup_table.v1")
-def load_lookup_table(path: str) -> Lookups:
-    data = srsly.read_gzip_json(path) if str(path).endswith(".gz") else srsly.read_json(path)
-    lookups = Lookups()
-    lookups.add_table("lemma_lookup", data)
-    return lookups
+  lemma_lookup        {form: lemma}                                   form-only lookup
+  lemma_index         {"propn": [names]}                              known names
+  lemma_exc           {"propn": {form: [lemma]}}                      irregular names, and the
+                      convention spelling of a name (Ionic Πυθαγόρης -> Attic Πυθαγόρας)
+  lemma_rules         {rule_set: [[old_suffix, new_suffix], ...]}     as spaCy's Spanish tables
+  lemma_rules_groups  {"propn": [[rule_set, [Feat=Val, ...]], ...]}   as spaCy's Spanish tables
+  lexeme_norm         {form: norm}                                    for [initialize.lookups]
 
-
-@registry.misc("greCy.load_norm_table.v1")
-def load_norm_table(path: str) -> Lookups:
-    data = srsly.read_json(path)
-    lookups = Lookups()
-    lookups.add_table("lexeme_norm", data)
-    return lookups
-
-
-# ---------------------------------------------------------------------------------------------
-# Proper-noun lemmatizer: spaCy's rule-based lemmatizer (mode "rule"), with Greek adjustments.
-# Tables follow the layout of spaCy's Spanish rule lemmatizer, all keyed by "propn" only:
-#   lemma_index        {"propn": [names]}                    known names (LGPN etc.)
-#   lemma_exc          {"propn": {form: [lemma, ...]}}        irregular forms
-#   lemma_rules_groups {"propn": [[rule_set, [Feat=Val,...]], ...]}  most specific first
-#   lemma_rules        {rule_set: [[old_suffix, new_suffix], ...]}
-#   lemma_propn_gender {name: "m" | "f" | "fm"}               optional, breaks ties
-#   lemma_propn_redirect {name: name}                         optional, lemma convention: a name
-#                       spelled otherwise in the convention (Ionic Πυθαγόρης -> Attic Πυθαγόρας)
-# Data: data/lookup_normalization/grc_propn_rule_tables.json
-#       (scripts/lemma_lookup/convert_propn_tables.py)
-# ---------------------------------------------------------------------------------------------
+For each token, rule_lemmatize() takes, in order:
+  1. the lookup lemma (lemma_lookup; the form itself if the form is not in the table);
+  2. the Morpheus analysis (ikelos) that best fits the predicted UPOS and morphology, with the
+     lookup lemma as tiebreaker and fallback (setting morpheus = false skips this step);
+  3. for capitalised PROPN tokens, the suffix rules for names (lemma_rules/lemma_rules_groups
+     against lemma_index, with lemma_exc for irregular names).
+Mode "lookup" is spaCy's plain lookup lemmatizer on lemma_lookup.
+"""
+import math as _math
+import re as _re
 import unicodedata as _ud
+from collections import Counter as _Counter, defaultdict as _dd
 from pathlib import Path as _Path
 from typing import Callable, Optional
 
-from spacy.language import Language
+import srsly
+from spacy.lang.grc import AncientGreek
 from spacy.pipeline import Lemmatizer
-from spacy.tokens import Doc, Token
+from spacy.pipeline.lemmatizer import lemmatizer_score
+from spacy.tokens import Token
+from spacy.util import registry
+
+# ---------------------------------------------------------------------------------------------
+# Lookup tables, in the layout of spacy-lookups-data (which has no Ancient Greek tables yet).
+# The registration below is what the "spacy_lookups" entry point of spacy-lookups-data does for
+# its languages; spacy.util.load_language_data also finds the .json.gz version of a file.
+# ---------------------------------------------------------------------------------------------
+GRC_LOOKUPS_DIR = _Path(__file__).resolve().parent.parent / "data" / "lookup_normalization"
+GRC_TABLES = ["lemma_lookup", "lemma_index", "lemma_exc", "lemma_rules", "lemma_rules_groups",
+              "lexeme_norm"]
+registry.lookups.register("grc", func={t: str(GRC_LOOKUPS_DIR / f"grc_{t}.json") for t in GRC_TABLES})
 
 _APOS = chr(0x2BC)
 _GRAVE, _ACUTE = chr(0x300), chr(0x301)
-_PROPN_TABLES = ["lemma_rules", "lemma_rules_groups", "lemma_index", "lemma_exc"]
+_RULE_TABLES = ["lemma_lookup", "lemma_index", "lemma_exc", "lemma_rules", "lemma_rules_groups"]
 
 
 def _fold(s: str) -> str:
@@ -52,138 +59,86 @@ def _fold(s: str) -> str:
 
 def _breathing(s: str) -> str:
     """The breathing marks of a word (smooth U+0313, rough U+0314), in order."""
-    return "".join(c for c in _ud.normalize("NFD", s) if c in "\u0313\u0314")
+    return "".join(c for c in _ud.normalize("NFD", s) if c in "̓̔")
 
 
 def _acute(s: str) -> str:
     return _ud.normalize("NFC", _ud.normalize("NFD", s).replace(_GRAVE, _ACUTE))
 
 
-@registry.misc("greCy.load_propn_rule_tables.v1")
-def load_propn_rule_tables(path: str) -> Lookups:
-    lookups = Lookups()
-    for table, data in srsly.read_json(path).items():
-        lookups.add_table(table, data)
-    return lookups
-
-
-class GreekPropnLemmatizer(Lemmatizer):
-    """spaCy's rule lemmatizer, restricted to proper nouns, adapted to Greek.
-
-    Differences from the stock rule lemmatizer (spacy.pipeline.Lemmatizer, mode "rule"):
-      * the form is not lowercased (a name keeps its capital);
-      * suffix rules are chosen by morphology, as in spaCy's Spanish lemmatizer: every group in
-        lemma_rules_groups["propn"] whose features are all on the token contributes its rules;
-        the longest matching suffix wins;
-      * rules work on the form without diacritics, and generated forms are matched against the
-        index without diacritics (Greek accents move with the ending), then mapped back to the
-        name as written in the index;
-      * when several candidates are names, one whose gender (lemma_propn_gender) agrees with the
-        token is preferred;
-      * breathings count (breathing="strict"): a name is matched without accents but with its
-        breathing, so a correct Ἑλιφάς is not turned into Ἐλίφας ("prefer" only ranks names with
-        the form's breathing first, "ignore" is the old behaviour);
-      * with protect_indeclinable, a token without Case (UD's mark of an indeclinable name, e.g.
-        Ἀβραάμ, Ἰσραήλ) gets no suffix rules; it keeps its form unless it is an exception or a
-        known name.
-    Only capitalised PROPN tokens are touched. A capitalised lemma already set upstream (the
-    lookup lemmatizer, i.e. the treebank's own lemma) is kept; a lowercase one is used,
-    capitalised, only when the rules find nothing.
-    """
-
-    def __init__(self, vocab, model=None, name: str = "propn_lemmatizer", *, mode: str = "rule",
-                 overwrite: bool = False, scorer=None, backoff: bool = True,
-                 breathing: str = "strict", protect_indeclinable: bool = True):
-        super().__init__(vocab, model, name, mode=mode, overwrite=overwrite, scorer=scorer)
+# ---------------------------------------------------------------------------------------------
+# Name step: spaCy's rule lemmatization, as in the Spanish lemmatizer, for proper nouns.
+# Differences from spaCy's stock rule_lemmatize:
+#   * the form is not lowercased (a name keeps its capital);
+#   * every group in lemma_rules_groups["propn"] whose features are all on the token contributes
+#     its rules; the longest matching suffix wins, and with backoff shorter suffixes are tried
+#     until one gives a known name (Ξέρξου: -ξου -> Ξέρξος unknown, -ου -> Ξέρξης known);
+#   * rules work on the form without diacritics, and generated forms are matched against the
+#     index without diacritics (Greek accents move with the ending), then mapped back to the
+#     name as written in the index;
+#   * breathings count (breathing="strict"): a correct Ἑλιφάς is not turned into Ἐλίφας
+#     ("prefer" only ranks names with the form's breathing first, "ignore" disregards them);
+#   * with protect_indeclinable, a token without Case (UD's mark of an indeclinable name, e.g.
+#     Ἀβραάμ, Ἰσραήλ) gets no suffix rules;
+#   * the lemma found is itself looked up once in lemma_exc, which gives the convention
+#     spelling of a name (Πυθαγόρης -> Πυθαγόρας).
+# A capitalised lemma that differs from the form (the lookup table's own name) is kept; a
+# lowercase one is used, capitalised, only when the rules find nothing.
+# ---------------------------------------------------------------------------------------------
+class NameRules:
+    def __init__(self, lookups, *, backoff: bool = True, breathing: str = "strict",
+                 protect_indeclinable: bool = True):
         self.backoff = backoff
         self.breathing = breathing
         self.protect_indeclinable = protect_indeclinable
-        self._folded = None
-
-    @classmethod
-    def get_lookups_config(cls, mode: str):
-        if mode == "rule":
-            return (_PROPN_TABLES, ["lemma_propn_gender", "lemma_propn_redirect"])
-        return super().get_lookups_config(mode)
-
-    def _prepare(self):
-        index = self.lookups.get_table("lemma_index", {}).get("propn", [])
+        index = lookups.get_table("lemma_index", {}).get("propn", [])
         folded: dict = {}
         for name in index:  # first spelling of a folded key is the canonical one
             folded.setdefault(_fold(name), []).append(name)
-        groups = self.lookups.get_table("lemma_rules_groups", {}).get("propn", [])
-        rules = self.lookups.get_table("lemma_rules", {})
+        groups = lookups.get_table("lemma_rules_groups", {}).get("propn", [])
+        rules = lookups.get_table("lemma_rules", {})
         self._index = set(index)
         self._folded = folded
         self._groups = [(set(feats), {o: [n for o2, n in rules.get(rs, []) if o2 == o]
                                       for o, _ in rules.get(rs, [])}) for rs, feats in groups]
-        self._exc = self.lookups.get_table("lemma_exc", {}).get("propn", {})
-        self._gender = (self.lookups.get_table("lemma_propn_gender", {})
-                        if self.lookups.has_table("lemma_propn_gender") else {})
-        self._redirect = (dict(self.lookups.get_table("lemma_propn_redirect", {}))
-                          if self.lookups.has_table("lemma_propn_redirect") else {})
+        self._exc = lookups.get_table("lemma_exc", {}).get("propn", {})
 
-    def _tables(self):
-        if self._folded is None:
-            self._prepare()
+    def settle(self, name: str) -> str:
+        """The convention spelling of a name lemma (lemma_exc), or the name itself."""
+        v = self._exc.get(name)
+        return v[0] if v else name
 
-    def initialize(self, get_examples=None, *, nlp=None, lookups=None):
-        super().initialize(get_examples, nlp=nlp, lookups=lookups)
-        self._folded = None
-
-    def from_disk(self, path, *, exclude=tuple()):
-        super().from_disk(path, exclude=exclude)
-        self._folded = None
-        return self
-
-    def from_bytes(self, bytes_data, *, exclude=tuple()):
-        super().from_bytes(bytes_data, exclude=exclude)
-        self._folded = None
-        return self
-
-    def __call__(self, doc: Doc) -> Doc:
-        self._tables()
+    def lemmatize(self, token: Token, lemma: str) -> str:
+        """The lemma of a capitalised PROPN token, given the lemma found so far."""
         if not self._folded:
-            return doc
-        for token in doc:
-            if token.pos_ != "PROPN" or not token.text[:1].isupper():
-                continue
-            lemma = token.lemma_
-            if lemma and lemma[:1].isupper() and lemma != token.text:
-                # the treebank (lookup) already has a name for this form; only its spelling may change
-                token.lemma_ = self._redirect.get(lemma, lemma)
-                continue
-            new = self.lemmatize(token)
-            if new:
-                token.lemma_ = self._redirect.get(new[0], new[0])
-            elif lemma and lemma[:1].islower():
-                token.lemma_ = lemma[:1].upper() + lemma[1:]
-            elif _GRAVE in _ud.normalize("NFD", token.lemma_ or token.text):
-                # an unknown name stays as it is, but a lemma takes no grave (Ἰσμαὴλ -> Ἰσμαήλ)
-                token.lemma_ = _acute(token.lemma_ or token.text)
-        return doc
-
-    def rule_lemmatize(self, token: Token) -> list:
-        """Candidate lemmas, best first; empty if nothing is known about this name."""
-        cache_key = (token.orth, token.pos, str(token.morph), token.lemma)
-        if cache_key in self.cache:
-            return self.cache[cache_key]
-        self._tables()
+            return lemma
         string = token.text
-        unlemmatized = token.lemma_ in (string, "")
+        if lemma and lemma[:1].isupper() and lemma != string:
+            return self.settle(lemma)
+        new = self.candidates(token, lemma)
+        if new:
+            return self.settle(new[0])
+        if lemma and lemma[:1].islower():
+            return lemma[:1].upper() + lemma[1:]
+        if _GRAVE in _ud.normalize("NFD", lemma or string):
+            # an unknown name stays as it is, but a lemma takes no grave (Ἰσμαὴλ -> Ἰσμαήλ)
+            return _acute(lemma or string)
+        return lemma
+
+    def candidates(self, token: Token, lemma: str) -> list:
+        """Candidate lemmas, best first; empty if nothing is known about this name."""
+        string = token.text
+        unlemmatized = lemma in (string, "")
         exc = self._exc.get(string) or self._exc.get(_acute(string))
         if exc:
-            lemmas = list(exc)
-        elif unlemmatized and string in self._index:  # an attested spelling stays (Αἰάκης)
-            lemmas = [string]
-        elif unlemmatized and self._name(_fold(string), string):  # a known name, other spelling
-            lemmas = [self._name(_fold(string), string)]
-        elif self.protect_indeclinable and not token.morph.get("Case"):
-            lemmas = []  # indeclinable: no Greek endings
-        else:
-            lemmas = self._apply_rules(string, token)
-        self.cache[cache_key] = lemmas
-        return lemmas
+            return list(exc)
+        if unlemmatized and string in self._index:  # an attested spelling stays (Αἰάκης)
+            return [string]
+        if unlemmatized and self._name(_fold(string), string):  # a known name, other spelling
+            return [self._name(_fold(string), string)]
+        if self.protect_indeclinable and not token.morph.get("Case"):
+            return []  # indeclinable: no Greek endings
+        return self._apply_rules(string, token)
 
     def _name(self, key: str, form: str):
         """The known name for a diacritic-free key, chosen by the breathing of the form."""
@@ -205,50 +160,21 @@ class GreekPropnLemmatizer(Lemmatizer):
         feats = set(str(f) for f in token.morph)
         groups = [rules for need, rules in self._groups if need <= feats]
         cands = []
-        # longest matching suffix first. With backoff (spaCy's own behaviour: matching rules are
-        # tried until one gives a known name), shorter suffixes are tried when the longer ones
-        # give no known name (Ξέρξου: -ξου -> Ξέρξος is unknown, -ου -> Ξέρξης is known).
-        for j in range(len(a)):
+        for j in range(len(a)):  # longest matching suffix first
             for rules in groups:
                 for new in rules.get(a[j:], ()):
                     cands.append(a[:j] + new)
             if cands and (not self.backoff or any(self._name(c, string) for c in cands)):
                 break
         cands.append(a)
-        gender = {"Masc": "m", "Fem": "f"}.get(",".join(token.morph.get("Gender")), "")
-        known = [n for n in (self._name(c, string) for c in dict.fromkeys(cands)) if n]
-        if gender:
-            agree = [n for n in known if not self._gender.get(n) or gender in self._gender[n]]
-            known = agree + [n for n in known if n not in agree]
-        return known
-
-
-@Language.factory(
-    "grecy_propn_rule_lemmatizer",
-    assigns=["token.lemma"],
-    requires=["token.pos", "token.morph", "token.lemma"],
-    default_config={"model": None, "mode": "rule", "overwrite": False, "backoff": True,
-                    "breathing": "strict", "protect_indeclinable": True,
-                    "scorer": {"@scorers": "spacy.lemmatizer_scorer.v1"}},
-)
-def make_propn_rule_lemmatizer(nlp: Language, model, name: str, mode: str, overwrite: bool,
-                               backoff: bool, breathing: str, protect_indeclinable: bool,
-                               scorer: Optional[Callable]):
-    return GreekPropnLemmatizer(nlp.vocab, model, name, mode=mode, overwrite=overwrite, scorer=scorer,
-                                backoff=backoff, breathing=breathing,
-                                protect_indeclinable=protect_indeclinable)
+        return [n for n in (self._name(c, string) for c in dict.fromkeys(cands)) if n]
 
 
 # ---------------------------------------------------------------------------------------------
-# Morpheus lemmatizer: the main lemmatizer. For each token it picks, among the analyses of the
-# pure-Python Morpheus port (ikelos), the one that best fits the predicted UPOS/morphology,
-# and maps its lemma to the treebank's conventions. Tables are learned from the gold training
-# docs in initialize(); the lookup lemmatizer's lemma is the tiebreaker and the fallback.
+# Morpheus step. For each token it picks, among the analyses of the pure-Python Morpheus port
+# (ikelos), the one that best fits the predicted UPOS/morphology, and maps its lemma to the
+# treebank's conventions. Tables are learned from the gold training docs in initialize().
 # ---------------------------------------------------------------------------------------------
-import math as _math
-import re as _re
-from collections import Counter as _Counter, defaultdict as _dd
-
 _DIGITS = _re.compile(r"\d+$")
 # Morpheus analysis field -> UD attributes whose joint value it is compared with
 _GROUPS = {
@@ -289,20 +215,17 @@ def _strip_accents(s: str) -> str:
                                         if c not in "́̀͂"))
 
 
-class MorpheusLemmatizer:
-    """Lemmatize with Morpheus, disambiguated by the predicted UPOS and morphology.
-
-    Runs after the morphologizer/tagger and the lookup lemmatizer (whose lemma is kept when
-    Morpheus has no analysis, and used to break ties). The learned tables travel inside the
-    packaged model; Morpheus's own data ships in the ikelos wheel.
+class MorpheusModel:
+    """Morpheus step of the lemmatizer: picks the Morpheus analysis that best fits the predicted
+    UPOS and morphology. The lookup lemma is kept when Morpheus has no analysis, and breaks ties.
+    The learned tables are saved with the lemmatizer (morpheus/tables.msgpack); Morpheus's own
+    data ships in the ikelos wheel.
     """
 
     TABLES = ("compat", "marg", "conventions", "known", "form_prior", "lemma_freq")
 
-    def __init__(self, nlp: Language, name: str = "morpheus_lemmatizer", *,
-                 min_convention_forms: int = 3, use_lookup_tiebreak: bool = True,
+    def __init__(self, *, min_convention_forms: int = 3, use_lookup_tiebreak: bool = True,
                  lookup_weight: float = 2.0, prior_weight: float = 1.0, trust_seen_lookup: bool = True):
-        self.name = name
         self.trust_seen_lookup = trust_seen_lookup
         self.min_convention_forms = min_convention_forms
         self.use_lookup_tiebreak = use_lookup_tiebreak
@@ -322,7 +245,7 @@ class MorpheusLemmatizer:
             try:
                 from ikelos import analyze
             except ImportError as e:  # pragma: no cover
-                raise ImportError("grecy_morpheus_lemmatizer needs ikelos: pip install ikelos") from e
+                raise ImportError("the Morpheus step of the lemmatizer needs ikelos (or set morpheus = false): pip install ikelos") from e
             self._analyze = analyze
         return self._analyze(text)
 
@@ -405,15 +328,6 @@ class MorpheusLemmatizer:
             return (s, self.lemma_freq.get(lemma, 0))
 
         return max(best, key=total)  # dict order = Morpheus order on full ties
-
-    def __call__(self, doc: Doc) -> Doc:
-        for t in doc:
-            if t.pos_ in _SKIP_POS or not any(c.isalpha() for c in t.text):
-                continue
-            new = self.choose(t.text, t.pos_, t.morph, t.lemma_)
-            if new:
-                t.lemma_ = new
-        return doc
 
     # ------------------------------------------------------------------ training
     def initialize(self, get_examples=None, *, nlp=None, lookups=None):
@@ -522,13 +436,116 @@ class MorpheusLemmatizer:
         return self._load(srsly.read_msgpack(_Path(path) / "tables.msgpack"))
 
 
-@Language.factory("grecy_morpheus_lemmatizer", requires=["token.pos", "token.morph"],
-                  assigns=["token.lemma"],
-                  default_config={"min_convention_forms": 3, "use_lookup_tiebreak": True,
-                                  "lookup_weight": 2.0, "prior_weight": 1.0, "trust_seen_lookup": True})
-def make_morpheus_lemmatizer(nlp: Language, name: str, min_convention_forms: int,
-                             use_lookup_tiebreak: bool, lookup_weight: float, prior_weight: float,
-                             trust_seen_lookup: bool):
-    return MorpheusLemmatizer(nlp, name, min_convention_forms=min_convention_forms,
-                              use_lookup_tiebreak=use_lookup_tiebreak, lookup_weight=lookup_weight,
-                              prior_weight=prior_weight, trust_seen_lookup=trust_seen_lookup)
+
+
+# ---------------------------------------------------------------------------------------------
+# The lemmatizer
+# ---------------------------------------------------------------------------------------------
+class AncientGreekLemmatizer(Lemmatizer):
+    """Ancient Greek lemmatizer: spaCy's Lemmatizer, mode "rule", with the steps described at
+    the top of this file (lookup, Morpheus, names)."""
+
+    def __init__(self, vocab, model=None, name: str = "lemmatizer", *, mode: str = "rule",
+                 overwrite: bool = False, scorer: Optional[Callable] = lemmatizer_score,
+                 morpheus: bool = True, min_convention_forms: int = 3,
+                 use_lookup_tiebreak: bool = True, lookup_weight: float = 2.0,
+                 prior_weight: float = 1.0, trust_seen_lookup: bool = True,
+                 backoff: bool = True, breathing: str = "strict",
+                 protect_indeclinable: bool = True):
+        super().__init__(vocab, model, name, mode=mode, overwrite=overwrite, scorer=scorer)
+        self.morpheus = morpheus
+        self._morpheus = MorpheusModel(min_convention_forms=min_convention_forms,
+                                       use_lookup_tiebreak=use_lookup_tiebreak,
+                                       lookup_weight=lookup_weight, prior_weight=prior_weight,
+                                       trust_seen_lookup=trust_seen_lookup)
+        self._name_cfg = {"backoff": backoff, "breathing": breathing,
+                          "protect_indeclinable": protect_indeclinable}
+        self._names = None
+
+    @classmethod
+    def get_lookups_config(cls, mode: str):
+        if mode == "rule":
+            return (_RULE_TABLES, [])
+        return super().get_lookups_config(mode)
+
+    def _reset(self):
+        self.cache = {}
+        self._names = None
+
+    @property
+    def names(self) -> NameRules:
+        if self._names is None:
+            self._names = NameRules(self.lookups, **self._name_cfg)
+        return self._names
+
+    def rule_lemmatize(self, token: Token) -> list:
+        cache_key = (token.orth, token.pos, token.morph.key)
+        if cache_key in self.cache:
+            return self.cache[cache_key]
+        text = token.text
+        lemma = self.lookup_lemmatize(token)[0]
+        if self.morpheus and token.pos_ not in _SKIP_POS and any(c.isalpha() for c in text):
+            new = self._morpheus.choose(text, token.pos_, token.morph, lemma)
+            if new:
+                lemma = new
+        if token.pos_ == "PROPN" and text[:1].isupper():
+            lemma = self.names.lemmatize(token, lemma)
+        self.cache[cache_key] = [lemma]
+        return [lemma]
+
+    def initialize(self, get_examples=None, *, nlp=None, lookups=None):
+        """Load the tables (from the "grc" lookups when ``lookups`` is None, as spaCy does) and
+        learn the Morpheus tables from the gold training docs."""
+        super().initialize(get_examples, nlp=nlp, lookups=lookups)
+        self._reset()
+        if self.mode == "rule" and self.morpheus:
+            self._morpheus.initialize(get_examples, lookups=self.lookups)
+
+    # serialization: spaCy's (vocab, lookups) plus the learned Morpheus tables
+    def to_disk(self, path, *, exclude=tuple()):
+        super().to_disk(path, exclude=exclude)
+        if "morpheus" not in exclude:
+            self._morpheus.to_disk(_Path(path) / "morpheus")
+
+    def from_disk(self, path, *, exclude=tuple()):
+        super().from_disk(path, exclude=exclude)
+        p = _Path(path) / "morpheus"
+        if "morpheus" not in exclude and p.exists():
+            self._morpheus.from_disk(p)
+        self._reset()
+        return self
+
+    def to_bytes(self, *, exclude=tuple()):
+        return srsly.msgpack_dumps({"lemmatizer": super().to_bytes(exclude=exclude),
+                                    "morpheus": self._morpheus.to_bytes()})
+
+    def from_bytes(self, bytes_data, *, exclude=tuple()):
+        data = srsly.msgpack_loads(bytes_data)
+        super().from_bytes(data["lemmatizer"], exclude=exclude)
+        self._morpheus.from_bytes(data["morpheus"])
+        self._reset()
+        return self
+
+
+@AncientGreek.factory(
+    "lemmatizer",
+    assigns=["token.lemma"],
+    default_config={
+        "model": None, "mode": "rule", "overwrite": False,
+        "scorer": {"@scorers": "spacy.lemmatizer_scorer.v1"},
+        "morpheus": True, "min_convention_forms": 3, "use_lookup_tiebreak": True,
+        "lookup_weight": 2.0, "prior_weight": 1.0, "trust_seen_lookup": True,
+        "backoff": True, "breathing": "strict", "protect_indeclinable": True,
+    },
+    default_score_weights={"lemma_acc": 1.0},
+)
+def make_lemmatizer(nlp, model, name: str, mode: str, overwrite: bool, scorer: Optional[Callable],
+                    morpheus: bool, min_convention_forms: int, use_lookup_tiebreak: bool,
+                    lookup_weight: float, prior_weight: float, trust_seen_lookup: bool,
+                    backoff: bool, breathing: str, protect_indeclinable: bool):
+    return AncientGreekLemmatizer(
+        nlp.vocab, model, name, mode=mode, overwrite=overwrite, scorer=scorer, morpheus=morpheus,
+        min_convention_forms=min_convention_forms, use_lookup_tiebreak=use_lookup_tiebreak,
+        lookup_weight=lookup_weight, prior_weight=prior_weight,
+        trust_seen_lookup=trust_seen_lookup, backoff=backoff, breathing=breathing,
+        protect_indeclinable=protect_indeclinable)

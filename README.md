@@ -22,13 +22,21 @@ For most annotation work, `grc_proiel_trf` is a better choice than a general-pur
 
 ### Lemmatization
 
-After having tested spaCy's built-in neural lemmatizer and lookup tables, I have decided to integrate into greCy, Morpheus, the Perseus morphological analyser, through [ikelos](https://github.com/jmyerston/ikelos), a pure-Python port. For each word the `morpheus_lemmatizer` component picks the Morpheus analysis that best fits the part of speech and morphology predicted by the model, and maps its lemma to the conventions of the treebank the model was trained on (for example εἶπον → λέγω). The greCy look-up table breaks ties and is used only for words Morpheus does not know; proper nouns are then checked by the `propn_lemmatizer` component. The pipeline is:
+After having tested spaCy's built-in neural lemmatizer and lookup tables, I have decided to integrate into greCy, Morpheus, the Perseus morphological analyser, through [ikelos](https://github.com/jmyerston/ikelos), a pure-Python port.
+
+greCy has one lemmatizer component, `lemmatizer`, built like spaCy's own language lemmatizers (Spanish, Modern Greek, Catalan, French): a subclass of spaCy's `Lemmatizer`, registered for Ancient Greek (`grc`), in `rule` mode. For each word it takes, in order:
+
+1. the lemma of the greCy look-up table (`lemma_lookup`);
+2. the Morpheus analysis that best fits the part of speech and morphology predicted by the model, with its lemma mapped to the conventions of the treebank the model was trained on (for example εἶπον → λέγω); the look-up lemma breaks ties and is kept for words Morpheus does not know;
+3. for proper nouns, suffix rules chosen by case, number and gender, as in spaCy's Spanish lemmatizer (`lemma_rules`, `lemma_rules_groups`), checked against a list of known names (`lemma_index`), with a table of irregular names (`lemma_exc`, e.g. Διός → Ζεύς). Names take their Attic spelling, the Logeion headword (Πυθαγόρης → Πυθαγόρας).
 
 ```
-... morphologizer, tagger, parser, lemmatizer (look-up), morpheus_lemmatizer, propn_lemmatizer ...
+... morphologizer, tagger, parser, lemmatizer ...
 ```
 
-The small (`_sm`) models do not use Morpheus: they lemmatize with the look-up table and the `propn_lemmatizer` only, and do not need ikelos.
+The tables follow the layout of [spacy-lookups-data](https://github.com/explosion/spacy-lookups-data), one file per table in `data/lookup_normalization`: `grc_lemma_lookup.json.gz`, `grc_lemma_index.json`, `grc_lemma_exc.json`, `grc_lemma_rules.json`, `grc_lemma_rules_groups.json` and `grc_lexeme_norm.json`. `scripts/custom_functions.py` registers them for `grc`, so `spacy.lookups.load_lookups("grc", ["lemma_lookup"])` works and the lemmatizer loads them itself when it is initialized. Scripts that build them are in `scripts/lemma_lookup`.
+
+The small (`_sm`) models do not use Morpheus (`morpheus = false`): they lemmatize with the look-up table and the proper-noun rules only, and do not need ikelos.
 
 ikelos and the Morpheus stem library it bundles are licensed under MPL-2.0.
 

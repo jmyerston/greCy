@@ -1,18 +1,21 @@
-"""Build the proper-noun tables for grecy_propn_rule_lemmatizer (spaCy rule lemmatizer layout).
+"""Build the proper-noun tables of the Ancient Greek lemmatizer (spaCy rule lemmatizer tables).
 
     python scripts/lemma_lookup/build_propn_rule_tables.py \
         --train TRAIN.conllu [...] --lexica GRECY_TOOLS/data/lexica --canonical GRECY_TOOLS/lemma_lookup \
-        [--lookup LOOKUP.json] --out data/lookup_normalization/grc_propn_rule_tables.json
+        [--lookup LOOKUP.json] [--redirect data/lookup_normalization/grc_propn_attic.tsv] \
+        --out-dir data/lookup_normalization
 
-Same method as greCy-tools' build_propn_tables.py, written straight to spaCy tables:
+Same method as greCy-tools' build_propn_tables.py, written straight to spaCy tables, one file per
+table as in spacy-lookups-data (grc_lemma_rules.json, grc_lemma_rules_groups.json,
+grc_lemma_index.json, grc_lemma_exc.json):
   lemma_rules / lemma_rules_groups  suffix rewrites learned from the PROPN tokens of the given
         training treebanks, on diacritic-free strings, grouped by Case/Number/Gender, plus a
         group for any morphology; lemma suffixes most frequent first
   lemma_index   known names: LSJ, Bailly, LGPN, training-treebank lemmata, Logeion, and the
         capitalised lemmata of the lookup table (optional), spelled by the highest authority
-  lemma_propn_gender   genders from LGPN
   lemma_exc     training forms the rules and names get wrong, with a consistent gold lemma
-        (at least --exc-min tokens, --exc-share of them with that lemma), plus HAND_EXC
+        (at least --exc-min tokens, --exc-share of them with that lemma), plus HAND_EXC, plus
+        the convention spelling of names (--redirect: Ionic Πυθαγόρης -> Attic Πυθαγόρας)
 Only names written as names are kept: capital first letter, no other capitals, letters only.
 For an evaluation, the lookup table and treebanks must not contain the test texts.
 """
@@ -58,13 +61,12 @@ def learn_exceptions(tables: dict, a, canon) -> dict:
     from spacy.lookups import Lookups
     from spacy.tokens import Doc
     sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-    from custom_functions import GreekPropnLemmatizer  # noqa
+    from custom_functions import NameRules  # noqa
     nlp = spacy.blank("grc")
     lk = Lookups()
     for t, d in tables.items():
         lk.add_table(t, d)
-    comp = GreekPropnLemmatizer(nlp.vocab, None, "x")
-    comp.initialize(lookups=lk)
+    names = NameRules(lk)
     seen = collections.defaultdict(collections.Counter)
     for form, lemma, feats in propn_tokens(a.train):
         if well_formed(form):
@@ -72,8 +74,8 @@ def learn_exceptions(tables: dict, a, canon) -> dict:
     by_form = collections.defaultdict(collections.Counter)
     wrong = collections.Counter()
     for (form, morph), lemmas in seen.items():
-        doc = comp(Doc(nlp.vocab, words=[form], pos=["PROPN"], morphs=[morph]))
-        got = doc[0].lemma_
+        doc = Doc(nlp.vocab, words=[form], pos=["PROPN"], morphs=[morph])
+        got = names.lemmatize(doc[0], "")
         for lem, n in lemmas.items():
             by_form[form][lem] += n
             if got != lem:
@@ -93,7 +95,7 @@ def main() -> None:
     ap.add_argument("--lexica", required=True)
     ap.add_argument("--canonical", required=True, help="folder holding greCy-tools canonical.py")
     ap.add_argument("--lookup", help="lemma table: {form: lemma} or POS table with a 'form' part")
-    ap.add_argument("--out", required=True)
+    ap.add_argument("--out-dir", required=True, help="writes grc_lemma_{rules,rules_groups,index,exc}.json")
     ap.add_argument("--redirect", help="TSV with columns name, attic: the convention's spelling of a name")
     ap.add_argument("--exc-min", type=int, default=2)
     ap.add_argument("--exc-share", type=float, default=0.9)
@@ -149,12 +151,10 @@ def main() -> None:
         for w in set((t["form"] if "form" in t and isinstance(t["form"], dict) else t).values()):
             add(w, "table")
 
-    index, gender = [], {}
+    index = []
     for _, e in sorted(names.items()):
         for w in [e["name"]] + sorted(e["variants"] - {e["name"]}):
             index.append(w)
-            if e["gender"]:
-                gender[w] = "".join(sorted(e["gender"]))
     by_key = collections.defaultdict(list)
     for (k, suffix), c in sorted(rules.items()):
         for new, _ in c.most_common(TOP_N):
@@ -174,16 +174,18 @@ def main() -> None:
         for dst in redirect.values():
             if dst not in index:
                 index.append(dst)
+        for src, dst in redirect.items():
+            exc[src] = [dst]
     out = {"lemma_index": {"propn": index}, "lemma_exc": {"propn": exc}, "lemma_rules": lemma_rules,
-           "lemma_rules_groups": {"propn": groups}, "lemma_propn_gender": gender}
-    if redirect:
-        out["lemma_propn_redirect"] = redirect
+           "lemma_rules_groups": {"propn": groups}}
     if not a.no_learned_exc:
         learned = learn_exceptions(out, a, canon)
         for f, lem in learned.items():
             exc.setdefault(f, [lem])
         print(f"{len(learned):,} learned exceptions, {len(exc):,} in all")
-    Path(a.out).write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    for table, data in out.items():
+        path = Path(a.out_dir) / f"grc_{table}.json"
+        path.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     print(f"{n:,} train PROPN tokens, {sum(map(len, by_key.values())):,} rules in {len(groups)} groups, "
           f"{len(names):,} names ({len(index):,} spellings)")
 
