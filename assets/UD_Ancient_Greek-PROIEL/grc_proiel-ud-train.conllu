@@ -1040,7 +1040,7 @@
 14	δὲ	δέ	ADV	Df	_	13	discourse	_	Ref=1.7.2
 15	Ἀλκαίου	Ἀλκαῖος	PROPN	Ne	Case=Gen|Gender=Masc|Number=Sing	13	nmod	_	Ref=1.7.2|ProielLemma=Ἄλκαιος
 16	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc,Neut|Number=Sing|PronType=Dem	17	det	_	Ref=1.7.2
-17	Ἡρακλέος	Ἡρακλέης	PROPN	Ne	Case=Gen|Gender=Masc|Number=Sing	15	nmod	_	Ref=1.7.2|SpaceAfter=No
+17	Ἡρακλέος	Ἡρακλῆς	PROPN	Ne	Case=Gen|Gender=Masc|Number=Sing	15	nmod	_	Ref=1.7.2|SpaceAfter=No
 18	.	.	PUNCT	Z	_	10	punct	_	Ref=1.7.2
 
 # sent_id = 64408
@@ -1117,7 +1117,7 @@
 15	Ἰαρδάνου	Ἰάρδανος	PROPN	Ne	Case=Gen|Gender=Masc|Number=Sing	12	nmod	_	Ref=1.7.4
 16	γεγονότες	γίγνομαι	VERB	V-	Aspect=Perf|Case=Nom|Gender=Masc|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	5	advcl	_	Ref=1.7.4
 17	καὶ	καί	CCONJ	C-	_	12	cc	_	Ref=1.7.4
-18	Ἡρακλέος	Ἡρακλέης	PROPN	Ne	Case=Gen|Gender=Masc|Number=Sing	12	conj	_	Ref=1.7.4|SpaceAfter=No
+18	Ἡρακλέος	Ἡρακλῆς	PROPN	Ne	Case=Gen|Gender=Masc|Number=Sing	12	conj	_	Ref=1.7.4|SpaceAfter=No
 19	,	,	PUNCT	Z	_	20	punct	_	Ref=1.7.4
 20	ἄρξαντες	ἄρχω	VERB	V-	Aspect=Perf|Case=Nom|Gender=Masc|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	5	advcl	_	Ref=1.7.4
 21	μὲν	μέν	ADV	Df	_	20	discourse	_	Ref=1.7.4
@@ -6819,7 +6819,7 @@
 3	Λέοντος	Λέων	PROPN	Ne	Case=Gen|Gender=Masc|Number=Sing	4	nsubj	_	Ref=1.65.1
 4	βασιλεύοντος	βασιλεύω	VERB	V-	Case=Gen|Gender=Masc|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Act	18	advcl	_	Ref=1.65.1
 5	καὶ	καί	CCONJ	C-	_	3	cc	_	Ref=1.65.1
-6	Ἡγησικλέος	Ἡγησικλέης	PROPN	Ne	Case=Gen|Gender=Masc|Number=Sing	3	conj	_	Ref=1.65.1
+6	Ἡγησικλέος	Ἡγησικλῆς	PROPN	Ne	Case=Gen|Gender=Masc|Number=Sing	3	conj	_	Ref=1.65.1
 7	ἐν	ἐν	ADP	R-	_	8	case	_	Ref=1.65.1
 8	Σπάρτῃ	Σπάρτη	PROPN	Ne	Case=Dat|Gender=Fem|Number=Sing	4	obl	_	Ref=1.65.1
 9	τοὺς	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Masc|Number=Plur|PronType=Dem	11	det	_	Ref=1.65.1
@@ -16307,7 +16307,7 @@
 5	τῷ	ὁ	PRON	Pr	Case=Dat|Gender=Masc|Number=Sing|PronType=Rel	8	iobj	_	Ref=1.144.3
 6	οὔνομα	ὄνομα	NOUN	Nb	Case=Nom|Gender=Neut|Number=Sing	8	nsubj	_	Ref=1.144.3
 7	ἦν	εἰμί	AUX	V-	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	8	cop	_	LId=1|Ref=1.144.3
-8	Ἀγασικλέης	Ἀγασικλέης	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	1	nmod	_	Ref=1.144.3|SpaceAfter=No
+8	Ἀγασικλέης	Ἀγασικλῆς	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	1	nmod	_	Ref=1.144.3|SpaceAfter=No
 9	,	,	PUNCT	Z	_	8	punct	_	Ref=1.144.3
 10	νικήσας	νικάω	VERB	V-	Aspect=Perf|Case=Nom|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	13	advcl	_	Ref=1.144.3
 11	τὸν	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	12	det	_	Ref=1.144.3
@@ -37867,7 +37867,7 @@
 23	εἶναι	εἰμί	AUX	V-	Tense=Pres|VerbForm=Inf|Voice=Act	24	cop	_	LId=1|Ref=5.43.1
 24	Ἡρακλειδέων	Ἡρακλείδης	NOUN	Nb	Case=Gen|Gender=Masc|Number=Plur	18	ccomp	_	Ref=5.43.1
 25	αὐτοῦ	αὐτός	DET	Pd	Case=Gen|Gender=Masc|Number=Sing	26	det	_	Ref=5.43.1
-26	Ἡρακλέος	Ἡρακλέης	PROPN	Ne	Case=Gen|Gender=Masc|Number=Sing	27	nsubj	_	Ref=5.43.1
+26	Ἡρακλέος	Ἡρακλῆς	PROPN	Ne	Case=Gen|Gender=Masc|Number=Sing	27	nsubj	_	Ref=5.43.1
 27	κτησαμένου	κτάομαι	VERB	V-	Aspect=Perf|Case=Gen|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Mid	24	advcl	_	Ref=5.43.1|SpaceAfter=No
 28	.	.	PUNCT	Z	_	7	punct	_	Ref=5.43.1
 
@@ -50782,7 +50782,7 @@
 21	θνητοῦ	θνητός	ADJ	A-	Case=Gen|Degree=Pos|Gender=Masc|Number=Sing	20	amod	_	Ref=6.53.2|SpaceAfter=No
 22	,	,	PUNCT	Z	_	25	punct	_	Ref=6.53.2
 23	ὥσπερ	ὥσπερ	ADV	Dq	PronType=Rel	25	orphan	_	Ref=6.53.2
-24	Ἡρακλέι	Ἡρακλέης	PROPN	Ne	Case=Dat|Gender=Masc|Number=Sing	25	orphan	_	Ref=6.53.2
+24	Ἡρακλέι	Ἡρακλῆς	PROPN	Ne	Case=Dat|Gender=Masc|Number=Sing	25	orphan	_	Ref=6.53.2
 25	Ἀμφιτρύων	Ἀμφιτρύων	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	16	obl	_	Ref=6.53.2|SpaceAfter=No
 26	.	.	PUNCT	Z	_	1	punct	_	Ref=6.53.2
 
@@ -58046,7 +58046,7 @@
 3	τεταγμένοισι	τάσσω	VERB	V-	Aspect=Perf|Case=Dat|Gender=Masc|Number=Plur|Tense=Past|VerbForm=Part|Voice=Pass	8	advcl	_	Ref=6.108.1
 4	ἐν	ἐν	ADP	R-	_	5	case	_	Ref=6.108.1
 5	τεμένεϊ	τέμενος	NOUN	Nb	Case=Dat|Gender=Neut|Number=Sing	3	obl	_	Ref=6.108.1
-6	Ἡρακλέος	Ἡρακλέης	PROPN	Ne	Case=Gen|Gender=Masc|Number=Sing	5	nmod	_	Ref=6.108.1
+6	Ἡρακλέος	Ἡρακλῆς	PROPN	Ne	Case=Gen|Gender=Masc|Number=Sing	5	nmod	_	Ref=6.108.1
 7	ἐπῆλθον	ἐπέρχομαι	VERB	V-	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	Ref=6.108.1
 8	βοηθέοντες	βοηθέω	VERB	V-	Case=Nom|Gender=Masc|Number=Plur|Tense=Pres|VerbForm=Part|Voice=Act	7	advcl	_	Ref=6.108.1
 9	Πλαταιέες	Πλαταιεύς	NOUN	Nb	Case=Nom|Gender=Masc|Number=Plur	7	nsubj	_	Ref=6.108.1
@@ -83325,7 +83325,7 @@
 16	καὶ	καί	CCONJ	C-	_	5	cc	_	Ref=7.176.3
 17	βωμὸς	βωμός	NOUN	Nb	Case=Nom|Gender=Masc|Number=Sing	18	nsubj:pass	_	Ref=7.176.3
 18	ἵδρυται	ἱδρύω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Pass	5	conj	_	Ref=7.176.3
-19	Ἡρακλέος	Ἡρακλέης	PROPN	Ne	Case=Gen|Gender=Masc|Number=Sing	17	nmod	_	Ref=7.176.3
+19	Ἡρακλέος	Ἡρακλῆς	PROPN	Ne	Case=Gen|Gender=Masc|Number=Sing	17	nmod	_	Ref=7.176.3
 20	ἐπʼ	ἐπί	ADP	R-	_	21	case	_	Ref=7.176.3
 21	αὐτοῖσι	αὐτός	PRON	Pp	Case=Dat|Gender=Neut|Number=Plur|Person=3|PronType=Prs	18	obl	_	Ref=7.176.3|SpaceAfter=No
 22	.	.	PUNCT	Z	_	5	punct	_	Ref=7.176.3
@@ -86628,7 +86628,7 @@
 60	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	59	det	_	Ref=7.204.1
 61	Ὕλλου	Ὕλλος	PROPN	Ne	Case=Gen|Gender=Masc|Number=Sing	59	nmod	_	Ref=7.204.1
 62	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	61	det	_	Ref=7.204.1
-63	Ἡρακλέος	Ἡρακλέης	PROPN	Ne	Case=Gen|Gender=Masc|Number=Sing	61	nmod	_	Ref=7.204.1|SpaceAfter=No
+63	Ἡρακλέος	Ἡρακλῆς	PROPN	Ne	Case=Gen|Gender=Masc|Number=Sing	61	nmod	_	Ref=7.204.1|SpaceAfter=No
 64	,	,	PUNCT	Z	_	65	punct	_	Ref=7.204.1
 65	κτησάμενος	κτάομαι	VERB	V-	Aspect=Perf|Case=Nom|Gender=Masc|Number=Plur|Tense=Past|VerbForm=Part|Voice=Mid	21	advcl	_	Ref=7.204.1
 66	τὴν	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Fem|Number=Sing|PronType=Dem	67	det	_	Ref=7.204.1
