@@ -5,7 +5,9 @@
 Ruling (El Enano, Dec 8): "Yes, as with the simple verbs" (greCy-tools lemma_rules.yaml
 supp.compounds): προεῖδον -> προοράω, ὑπεῖπον -> ὑπολέγω, ἀποίσω -> ἀποφέρω. The compound present
 must be an LSJ/Bailly headword; compounds without one stay as they are (open in the validator:
-προαπεῖπον, προσαπεῖπον, προσεπεῖδον, ἀντιπροσεῖπον). MAP = the validator's lemma-level remaps.
+προαπεῖπον, προσαπεῖπον, προσεπεῖδον, ἀντιπροσεῖπον), and so do compounds no LSJ/Bailly entry links to
+the compound present (ὑπεῖπον: LSJ ὑπαγορεύω; ἀντιπροεῖδον); παρεῖπον is pinned as its own lemma.
+MAP = the validator's lemma-level remaps.
 Applied to the lookup table, the exception table and the converted UD-PROIEL gold. Idempotent.
 """
 import json
@@ -20,17 +22,14 @@ TABLE = ROOT / "data" / "lookup_normalization" / "grc_lemma_lookup.json"
 EXC = ROOT / "data" / "lookup_normalization" / "grc_lemma_exc.json"
 GOLD = ROOT / "assets" / "UD_Ancient_Greek-PROIEL"
 MAP = {
-    "παρεῖπον": "παραλέγω",
     "προεῖδον": "προοράω",
     "προσεῖδον": "προσοράω",
     "προσοίσω": "προσφέρω",
     "συνεπεῖδον": "συνεφοράω",
-    "ἀντιπροεῖδον": "ἀντιπροοράω",
     "ἀποίσω": "ἀποφέρω",
     "ἐγκατεῖδον": "ἐγκαθοράω",
     "ἐξεῖδον": "ἐξοράω",
     "ἐπικατεῖδον": "ἐπικαθοράω",
-    "ὑπεῖπον": "ὑπολέγω",
     "ὑποίσω": "ὑποφέρω",
     "ὑφεῖλον": "ὑφαιρέω",
 }
