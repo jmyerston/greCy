@@ -1,0 +1,68 @@
+# Individual lemma decisions
+
+These are decisions about particular words, made where no general rule of
+[lemma-policy.md](lemma-policy.md) gives the right answer, or where the dictionaries and
+Logeion disagree. Each is a rule in greCy-tools' `lemma_lookup/lemma_rules.yaml` (identifier in
+the last column) and is applied to the tables and the gold standard.
+
+* **Own lemma** ("pin"): the word is its own headword, even where Logeion or a cross-reference
+  would file it under another word.
+* **Remap** ("map"): the word is always filed under another headword.
+* **Split by part of speech**: the lemma depends on the tag; in greCy this is an entry of the
+  exception table (`lemma_exc`), checked before the lookup.
+
+## Own lemma
+
+| Word | Instead of | Reason | Date | Rule |
+|---|---|---|---|---|
+| δεῖ | δέω | own entry in LSJ, DGE, Bailly, Pape | 7 Dec 2026 | `ind.dei` |
+| εἶμι | ἔρχομαι | own headword in Logeion; its compounds too | 6 Dec 2026 | `ind.eimi` |
+| ὄντως | εἰμί | adverb from a participle | 7 Dec 2026 | `ind.ontos` |
+| τις | τίς | indefinite vs interrogative; the accent decides | 7 Dec 2026 | `ind.tis` |
+| δώδεκα | δυώδεκα | standard form, never the epic one | 7 Dec 2026 | `ind.dodeka` |
+| ἕ | οὗ | reflexive pronoun, not the adverb "where" | 8 Dec 2026 | `ind.he` |
+| παρεῖπον | παραλέγω, παράφημι | aorist with no present in use | 8 Dec 2026 | `ind.pareipon` |
+| ὑπεῖπον | ὑπαγορεύω, ὑπολέγω | aorist with no present in use | 8 Dec 2026 | `ind.hypeipon` |
+| κλάω | κλαίω | κλάω "break" stays; κλάω "weep" goes under κλαίω, told apart by form (κλαυ-) or sense, never wholesale | 8 Dec 2026 | `ind.klao` |
+| ἔργω | ἔργον | the verb "shut in" (= εἴργω), not the noun | 8 Dec 2026 | `ind.ergo` |
+| θνῄσκω | ἀποθνῄσκω | two different headwords | 8 Dec 2026 | `ind.thnesko` |
+| πιπράσκω | πέρνημι | | 8 Dec 2026 | `ind.pipraskō` |
+| ἐπιλανθάνω | ἐπιλήθω | | 8 Dec 2026 | `ind.epilanthanō` |
+| δεκατέσσαρες | δέκα | | 8 Dec 2026 | `ind.dekatessares` |
+| πραΰς | πρᾶος | | 8 Dec 2026 | `ind.praus` |
+| ἐπενδύω | ἐπενδύνω | | 8 Dec 2026 | `ind.ependyō` |
+| Φθιώτης | Φθία | | 8 Dec 2026 | `ind.phthiōtēs` |
+| μεσότοιχον | | | 8 Dec 2026 | `ind.mesotoichon` |
+| μητρολῴας | μητραλοίας | | 8 Dec 2026 | `ind.mētrolōias` |
+| πατρολῴας | πατραλοίας | | 8 Dec 2026 | `ind.patrolōias` |
+| πρεσβῦτις | πρεσβύτης | | 8 Dec 2026 | `ind.presbytis` |
+| προσκέπτομαι | προσκοπέω | | 8 Dec 2026 | `ind.proskeptomai` |
+| Ἀρεοπαγίτης | | | 8 Dec 2026 | `ind.areopagitēs` |
+| πρῶτος | πρότερος | | 8 Dec 2026 | `ind.prōtos` |
+
+## Remaps
+
+| Word | Filed under | Reason | Date | Rule |
+|---|---|---|---|---|
+| ἡμεῖς (ἡμῖν, ἡμᾶς ...) | ἐγώ | personal pronouns follow Morpheus | 7 Dec 2026 | `ind.hemeis` |
+| ὑμεῖς (ὑμῖν, ὑμᾶς ...) | σύ | personal pronouns follow Morpheus | 7 Dec 2026 | `ind.hymeis` |
+| καθάπερ | καθά | LSJ (καθάπερ, v. καθά); no stored Logeion answer | 8 Dec 2026 | `ind.kathaper` |
+| χίλιος | χίλιοι | | 8 Dec 2026 | `ind.chilios` |
+| ὄνειρον | ὄνειρος | | 8 Dec 2026 | `ind.oneiron` |
+| πλεόνως | πλείων | | 8 Dec 2026 | `ind.pleonōs` |
+| ἰδού | ὁράω | imperative of ὁράω | 8 Dec 2026 | `prec.logeion_parse` (person_parses) |
+| ἐπειδάν | ἐπεί | Logeion's parse | 8 Dec 2026 | `prec.logeion_parse` (person_parses) |
+| ἔσοδος | εἴσοδος | Logeion's parse | 7 Dec 2026 | `prec.logeion_parse` (person_parses) |
+| σέβω | σέβομαι | LSJ's headword | 8 Dec 2026 | `prec.lsj` |
+
+πάντοτε was first recorded under πᾶς (Logeion's parse, read on 8 Dec 2026); the later decision
+on adverbs of the same day (`adv.nominal`) keeps it as its own lemma.
+
+## Split by part of speech
+
+| Word | Lemma by tag | Date | Rule | greCy exception table |
+|---|---|---|---|---|
+| ἱερόν | NOUN → ἱερόν; ADJ → ἱερός | 7 Dec 2026 | `pos.hieron` | `noun`, `adj` (40 forms each) |
+| πλατεῖα, πρωΐα ... | NOUN → own lemma; ADJ → the adjective (πλατύς, πρώϊος) | 7 Dec 2026 | `pos.substantivized` | `noun`, `adj` |
+| αὐτοῦ | ADV → αὐτοῦ; PRON, DET, ADJ → αὐτός | 8 Dec 2026 | `pos.autou` | `adv` |
+| τῇ, ἄλλῃ, ἀκμήν, ἀρχήν | ADV → the adverb; otherwise ὁ, ἄλλος, ἀκμή, ἀρχή | 8 Dec 2026 | `adv.nominal` | `adv` |

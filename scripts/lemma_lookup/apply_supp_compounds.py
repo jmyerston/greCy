@@ -3,10 +3,10 @@
     python scripts/lemma_lookup/apply_supp_compounds.py
 
 Ruling (El Enano, Dec 8): "Yes, as with the simple verbs" (greCy-tools lemma_rules.yaml
-supp.compounds): προεῖδον -> προοράω, ὑπεῖπον -> ὑπολέγω, ἀποίσω -> ἀποφέρω. The compound present
+supp.compounds): προεῖδον -> προοράω, ἀποίσω -> ἀποφέρω. The compound present
 must be an LSJ/Bailly headword; compounds without one stay as they are (open in the validator:
 προαπεῖπον, προσαπεῖπον, προσεπεῖδον, ἀντιπροσεῖπον), and so do compounds no LSJ/Bailly entry links to
-the compound present (ὑπεῖπον: LSJ ὑπαγορεύω; ἀντιπροεῖδον); παρεῖπον is pinned as its own lemma.
+the compound present (ἀντιπροεῖδον); παρεῖπον and ὑπεῖπον are pinned as their own lemmas.
 MAP = the validator's lemma-level remaps.
 Applied to the lookup table, the exception table and the converted UD-PROIEL gold. Idempotent.
 """
