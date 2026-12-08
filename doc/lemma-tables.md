@@ -44,6 +44,11 @@ converted gold at once, and can be run again without harm:
 | `apply_place_ethnic_fixes.py` | Ethnics and adjectives that had been filed under place names |
 | `apply_validator_remaps.py` | Every lemma the rule file decides differently (`validator_remaps_dec8.tsv`: lemma, new lemma, deciding rule), after all review questions were ruled on 8 Dec 2026 |
 
+On 8 Dec 2026 the 196 forms whose lemma was a lone lowercase letter or a letter with the numeral
+overline (β̅ → β, η → η̅, and fragments such as τω → ω, οντες → ο) were removed; they are listed in
+`scripts/lemma_lookup/removed_letter_numeral_forms.tsv`. Single letters themselves are lemmatized
+under the capital (see [lemma-policy.md](lemma-policy.md), section 9).
+
 Because a form can have only one lemma here, a form whose lemma depends on the part of speech
 (ἀρχήν the noun vs ἀρχήν the adverb) keeps the more common lemma in this table, and the other
 reading goes into the exception table.
