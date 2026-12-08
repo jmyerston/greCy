@@ -77904,7 +77904,7 @@
 36	μέλαν	μέλας	ADJ	A-	Case=Nom|Degree=Pos|Gender=Neut|Number=Sing	35	amod	_	Ref=7.140.3
 37	κέχυται	χέω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Mid	5	parataxis	_	Ref=7.140.3|SpaceAfter=No
 38	,	,	PUNCT	Z	_	39	punct	_	Ref=7.140.3
-39	προϊδὸν	προεῖδον	VERB	V-	Aspect=Perf|Case=Nom|Gender=Neut|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	37	advcl	_	Ref=7.140.3
+39	προϊδὸν	προοράω	VERB	V-	Aspect=Perf|Case=Nom|Gender=Neut|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	37	advcl	_	Ref=7.140.3|ProielLemma=προεῖδον
 40	κακότητος	κακότης	NOUN	Nb	Case=Gen|Gender=Fem|Number=Sing	41	nmod	_	Ref=7.140.3
 41	ἀνάγκας	ἀνάγκη	NOUN	Nb	Case=Acc|Gender=Fem|Number=Plur	39	obj	_	Ref=7.140.3|SpaceAfter=No
 42	.	.	PUNCT	Z	_	37	punct	_	Ref=7.140.3
