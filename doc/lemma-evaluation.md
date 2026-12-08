@@ -44,3 +44,30 @@ accents and no tokens left out.
   training data: PapyGreek documentary papyri (the default) and optionally UD-PTNK (Septuagint
   Genesis and Ruth). The held-out gold is converted to the convention by the same rule file.
   It is run with `weasel run heldout` on the branch `heldout-lemma-test`.
+
+### Held-out authors (Dec 8, tables of 09dc416)
+
+For each author or book, every lemma resource is rebuilt without it: the UD-PROIEL training
+sentences of the author, the GLAUx sentences of the author, and every UD or GLAUx sentence that
+shares a 5-word sequence with it (quotations) are removed, and forms attested only there drop
+out of the lookup table. The tagger is the released PROIEL trf model (v3.8.2), which trained on
+the training split of these texts; "tagger-unseen" scores only their dev/test sentences. Run:
+
+    python -m weasel run heldout . --vars.heldout_units "herodotus nt matthew mark luke john acts revelation paul"
+
+| Held-out unit | tokens | unseen forms % | lookup alone | **held-out** | unseen forms | tagger-unseen | shipped (leaky) |
+|---|---|---|---|---|---|---|---|
+| Herodotus | 112,439 | 34.5 | 93.49 | **97.38** | 94.44 | 96.57 | 99.49 |
+| New Testament | 131,482 | 20.3 | 97.94 | **98.83** | 95.17 | 98.90 | 99.80 |
+| Matthew | 20,953 | 8.3 | 98.79 | **99.39** | 96.14 | 99.58 | 99.78 |
+| Mark | 12,964 | 7.1 | 98.51 | **99.32** | 93.81 | 99.38 | 99.81 |
+| Luke | 22,332 | 9.4 | 98.31 | **99.23** | 94.69 | 99.41 | 99.75 |
+| John | 18,089 | 6.5 | 99.24 | **99.68** | 96.77 | 99.66 | 99.89 |
+| Acts | 20,640 | 13.1 | 97.66 | **99.01** | 94.21 | 99.11 | 99.77 |
+| Revelation | 11,034 | 9.9 | 98.88 | **99.23** | 93.86 | 98.94 | 99.76 |
+| Pauline letters and Hebrews | 23,432 | 12.6 | 97.91 | **99.15** | 94.77 | 99.38 | 99.84 |
+
+Proper nouns are the weakest class (Herodotus 92.4, New Testament 86.6). Many remaining errors
+are disagreements between the converted gold and the tables rather than lemmatizer mistakes
+(e.g. Ἴωνες vs Ἴων, Ἱερουσαλήμ vs Ἱεροσόλυμα, Πειλᾶτος vs Πιλᾶτος); see
+`metrics/heldout/UNIT.json` for the most frequent errors.
