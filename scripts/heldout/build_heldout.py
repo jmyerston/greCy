@@ -97,7 +97,7 @@ def read_gold_map(path: Path | None):
                 continue
             lem, new, form, upos = (nfc(row.get(k) or "") for k in ("current_lemma", "proposed_lemma", "form", "upos"))
             if form:
-                by_form[(form, lem)] = new
+                by_form[(normalize_form(form), lem)] = new  # the validator writes forms grave -> acute
             else:
                 by_lemma[(lem, upos)] = new
     print(f"gold map {path}: {len(by_form):,} form and {len(by_lemma):,} lemma decisions", flush=True)
@@ -124,7 +124,7 @@ def normalize_gold(sentences, canon, redirect_path: Path, gold_map=({}, {})) -> 
     for x in sentences:
         for r in x.words:
             raw = nfc(r[2])
-            new = (by_form.get((nfc(r[1]), raw)) or by_lemma.get((raw, r[3])) or by_lemma.get((raw, ""))
+            new = (by_form.get((normalize_form(r[1]), raw)) or by_lemma.get((raw, r[3])) or by_lemma.get((raw, ""))
                    or raw)
             new = MORPHEUS_PRONOUNS.get(new, new)
             if new != raw:
