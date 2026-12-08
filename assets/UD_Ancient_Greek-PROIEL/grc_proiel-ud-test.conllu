@@ -29,7 +29,7 @@
 16	ξεῖνον	ξένος	NOUN	Nb	Case=Acc|Gender=Masc|Number=Sing	31	advcl	_	Ref=1.20.1
 17	ἐς	εἰς	ADP	R-	_	19	case	_	Ref=1.20.1
 18	τὰ	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Neut|Number=Plur|PronType=Dem	19	det	_	Ref=1.20.1
-19	μάλιστα	μάλα	ADV	Df	Degree=Sup	16	advmod	_	Ref=1.20.1|SpaceAfter=No
+19	μάλιστα	μάλιστα	ADV	Df	Degree=Sup	16	advmod	_	Ref=1.20.1|SpaceAfter=No|ProielLemma=μάλα
 20	,	,	PUNCT	Z	_	16	punct	_	Ref=1.20.1
 21	πυθόμενον	πυνθάνομαι	VERB	V-	Aspect=Perf|Case=Acc|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Mid	31	advcl	_	Ref=1.20.1
 22	τὸ	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	23	det	_	Ref=1.20.1
@@ -454,7 +454,7 @@
 7	πιστεύοντα	πιστεύω	VERB	V-	Case=Acc|Gender=Masc|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Act	13	advcl	_	Ref=1.24.2
 8	δὲ	δέ	ADV	Df	_	13	discourse	_	Ref=1.24.2
 9	οὐδαμοῖσι	οὐδαμός	ADJ	A-	Case=Dat|Degree=Pos|Gender=Masc|Number=Plur	7	iobj	_	Ref=1.24.2
-10	μᾶλλον	μάλα	ADV	Df	Degree=Cmp	7	advmod	_	Ref=1.24.2
+10	μᾶλλον	μᾶλλον	ADV	Df	Degree=Cmp	7	advmod	_	Ref=1.24.2|ProielLemma=μάλα
 11	ἢ	ἤ	ADV	Df	_	10	advmod	_	Ref=1.24.2
 12	Κορινθίοισι	Κορίνθιος	ADJ	A-	Case=Dat|Degree=Pos|Gender=Masc|Number=Plur	11	iobj	_	Ref=1.24.2
 13	μισθώσασθαι	μισθόω	VERB	V-	Aspect=Perf|Tense=Past|VerbForm=Inf|Voice=Mid	1	ccomp	_	Ref=1.24.2
@@ -540,7 +540,7 @@
 6	ἀπορίην	ἀπορία	NOUN	Nb	Case=Acc|Gender=Fem|Number=Sing	1	obl	_	Ref=1.24.4
 7	παραιτήσασθαι	παραιτέομαι	VERB	V-	Aspect=Perf|Tense=Past|VerbForm=Inf|Voice=Mid	0	root	_	Ref=1.24.4|SpaceAfter=No
 8	,	,	PUNCT	Z	_	12	punct	_	Ref=1.24.4
-9	ἐπειδή	ἐπειδή	SCONJ	G-	_	12	mark	_	Ref=1.24.4
+9	ἐπειδή	ἐπεί	SCONJ	G-	_	12	mark	_	Ref=1.24.4|ProielLemma=ἐπειδή
 10	σφι	σφεῖς	PRON	Pp	Case=Dat|Gender=Masc|Number=Plur|Person=3|PronType=Prs	12	iobj	_	Ref=1.24.4
 11	οὕτω	οὕτως	ADV	Df	_	12	advmod	_	Ref=1.24.4
 12	δοκέοι	δοκέω	VERB	V-	Mood=Opt|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	14	advcl	_	Ref=1.24.4|SpaceAfter=No
@@ -2737,7 +2737,7 @@
 19	τὸν	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	20	det	_	Ref=1.132.1
 20	τιάραν	τιάρα	NOUN	Nb	Case=Acc|Gender=Masc|Number=Sing	18	obj	_	Ref=1.132.1
 21	μυρσίνῃ	μυρσίνη	NOUN	Nb	Case=Dat|Gender=Fem|Number=Sing	18	obl	_	Ref=1.132.1
-22	μάλιστα	μάλα	ADV	Df	Degree=Sup	21	advmod	_	Ref=1.132.1|SpaceAfter=No
+22	μάλιστα	μάλιστα	ADV	Df	Degree=Sup	21	advmod	_	Ref=1.132.1|SpaceAfter=No|ProielLemma=μάλα
 23	.	.	PUNCT	Z	_	14	punct	_	Ref=1.132.1
 
 # sent_id = 65345+75060
@@ -2798,7 +2798,7 @@
 13	ὡς	ὡς	ADV	Df	_	14	advmod	_	Ref=1.132.2
 14	ἁπαλωτάτην	ἁπαλός	ADJ	A-	Case=Acc|Degree=Sup|Gender=Fem|Number=Sing	12	amod	_	Ref=1.132.2|SpaceAfter=No
 15	,	,	PUNCT	Z	_	19	punct	_	Ref=1.132.2
-16	μάλιστα	μάλα	ADV	Df	Degree=Sup	19	advmod	_	Ref=1.132.2
+16	μάλιστα	μάλιστα	ADV	Df	Degree=Sup	19	advmod	_	Ref=1.132.2|ProielLemma=μάλα
 17	δὲ	δέ	ADV	Df	_	19	discourse	_	Ref=1.132.2
 18	τὸ	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	19	det	_	Ref=1.132.2
 19	τρίφυλλον	τρίφυλλον	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	12	appos	_	Ref=1.132.2|SpaceAfter=No
@@ -2871,7 +2871,7 @@
 1	ἡμέρην	ἡμέρα	NOUN	Nb	Case=Acc|Gender=Fem|Number=Sing	6	obj	_	Ref=1.133.1
 2	δὲ	δέ	ADV	Df	_	7	discourse	_	Ref=1.133.1
 3	ἁπασέων	ἅπας	ADJ	A-	Case=Gen|Degree=Pos|Gender=Fem|Number=Plur	4	nmod	_	Ref=1.133.1
-4	μάλιστα	μάλα	ADV	Df	Degree=Sup	6	advmod	_	Ref=1.133.1
+4	μάλιστα	μάλιστα	ADV	Df	Degree=Sup	6	advmod	_	Ref=1.133.1|ProielLemma=μάλα
 5	ἐκείνην	ἐκεῖνος	DET	Pd	Case=Acc|Gender=Fem|Number=Sing	1	det	_	Ref=1.133.1
 6	τιμᾶν	τιμάω	VERB	V-	Tense=Pres|VerbForm=Inf|Voice=Act	7	xcomp	_	Ref=1.133.1
 7	νομίζουσι	νομίζω	VERB	V-	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	Ref=1.133.1
@@ -3264,7 +3264,7 @@
 4	Πέρσαι	Πέρσης	NOUN	Nb	Case=Nom|Gender=Masc|Number=Plur	5	nsubj	_	Ref=1.135.1
 5	προσίενται	προσίημι	VERB	V-	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Mid	0	root	_	Ref=1.135.1
 6	ἀνδρῶν	ἀνήρ	NOUN	Nb	Case=Gen|Gender=Masc|Number=Plur	7	nmod	_	Ref=1.135.1
-7	μάλιστα	μάλα	ADV	Df	Degree=Sup	5	advmod	_	Ref=1.135.1|SpaceAfter=No
+7	μάλιστα	μάλιστα	ADV	Df	Degree=Sup	5	advmod	_	Ref=1.135.1|SpaceAfter=No|ProielLemma=μάλα
 8	.	.	PUNCT	Z	_	5	punct	_	Ref=1.135.1
 
 # sent_id = 65371
@@ -3590,7 +3590,7 @@
 17	ἄλλων	ἄλλος	DET	Px	Case=Gen|Number=Plur	14	det	_	Ref=1.138.1
 18	εἵνεκα	ἕνεκα	ADP	R-	_	14	case	_	Ref=1.138.1|SpaceAfter=No
 19	,	,	PUNCT	Z	_	14	punct	_	Ref=1.138.1
-20	μάλιστα	μάλα	ADV	Df	Degree=Sup	23	advmod	_	Ref=1.138.1
+20	μάλιστα	μάλιστα	ADV	Df	Degree=Sup	23	advmod	_	Ref=1.138.1|ProielLemma=μάλα
 21	δὲ	δέ	ADV	Df	_	23	discourse	_	Ref=1.138.1
 22	ἀναγκαίην	ἀνάγκη	NOUN	Nb	Case=Acc|Gender=Fem|Number=Sing	23	ccomp	_	Ref=1.138.1
 23	φασὶ	φημί	VERB	V-	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	parataxis	_	Ref=1.138.1
@@ -3689,7 +3689,7 @@
 18	ἀλλὰ	ἀλλά	CCONJ	C-	_	5	cc	_	Ref=1.138.2
 19	σέβονται	σέβω	VERB	V-	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Mid	5	conj	_	Ref=1.138.2
 20	ποταμοὺς	ποταμός	NOUN	Nb	Case=Acc|Gender=Masc|Number=Plur	19	obj	_	Ref=1.138.2
-21	μάλιστα	μάλα	ADV	Df	Degree=Sup	19	advmod	_	Ref=1.138.2|SpaceAfter=No
+21	μάλιστα	μάλιστα	ADV	Df	Degree=Sup	19	advmod	_	Ref=1.138.2|SpaceAfter=No|ProielLemma=μάλα
 22	.	.	PUNCT	Z	_	5	punct	_	Ref=1.138.2
 
 # sent_id = 65390
@@ -4736,7 +4736,7 @@
 3	τῶν	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Plur|PronType=Dem	4	det	_	Ref=5.120.1
 4	πάντων	πᾶς	ADJ	Px	Case=Gen|Gender=Masc|Number=Plur	5	nmod	_	Ref=5.120.1
 5	πολλῶν	πολύς	ADJ	A-	Case=Gen|Degree=Pos|Gender=Masc|Number=Plur	1	nsubj	_	Ref=5.120.1
-6	μάλιστα	μάλα	ADV	Df	Degree=Sup	8	advmod	_	Ref=5.120.1
+6	μάλιστα	μάλιστα	ADV	Df	Degree=Sup	8	advmod	_	Ref=5.120.1|ProielLemma=μάλα
 7	Μιλήσιοι	Μιλήσιος	ADJ	A-	Case=Nom|Degree=Pos|Gender=Masc|Number=Plur	8	nsubj:pass	_	Ref=5.120.1
 8	ἐπλήγησαν	πλήσσω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Pass	0	root	_	Ref=5.120.1|SpaceAfter=No
 9	.	.	PUNCT	Z	_	8	punct	_	Ref=5.120.1
@@ -5474,7 +5474,7 @@
 47	ἥτις	ὅστις	PRON	Pr	Case=Nom|Gender=Fem|Number=Sing|PronType=Rel	45	appos	_	Ref=6.12.3
 48	ἔσται	εἰμί	AUX	V-	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin|Voice=Mid	47	cop	_	LId=1|Ref=6.12.3|SpaceAfter=No
 49	,	,	PUNCT	Z	_	50	punct	_	Ref=6.12.3
-50	μᾶλλον	μάλα	ADV	Df	Degree=Cmp	46	advmod	_	Ref=6.12.3
+50	μᾶλλον	μᾶλλον	ADV	Df	Degree=Cmp	46	advmod	_	Ref=6.12.3|ProielLemma=μάλα
 51	ἢ	ἤ	ADV	Df	_	50	advmod	_	Ref=6.12.3
 52	τῇ	ὁ	DET	S-	Case=Dat|Definite=Def|Gender=Fem|Number=Sing|PronType=Dem	53	det	_	Ref=6.12.3
 53	παρεούσῃ	πάρειμι	VERB	V-	Case=Dat|Gender=Fem|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Act	54	iobj	_	LId=1|Ref=6.12.3
@@ -7914,7 +7914,7 @@
 # text = οὐχ ὑμεῖς μᾶλλον διαφέρετε αὐτῶν;
 1	οὐχ	οὐ	ADV	Df	Polarity=Neg	4	advmod	_	Ref=MATT_6.26
 2	ὑμεῖς	σύ	PRON	Pp	Case=Nom|Gender=Fem,Masc|Number=Plur|Person=2|PronType=Prs	4	nsubj	_	Ref=MATT_6.26
-3	μᾶλλον	μάλα	ADV	Df	Degree=Cmp	4	advmod	_	Ref=MATT_6.26
+3	μᾶλλον	μᾶλλον	ADV	Df	Degree=Cmp	4	advmod	_	Ref=MATT_6.26|ProielLemma=μάλα
 4	διαφέρετε	διαφέρω	VERB	V-	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	Ref=MATT_6.26
 5	αὐτῶν	αὐτός	PRON	Pp	Case=Gen|Gender=Neut|Number=Plur|Person=3|PronType=Prs	4	iobj	_	Ref=MATT_6.26|SpaceAfter=No
 6	;	;	PUNCT	Z	_	4	punct	_	Ref=MATT_6.26
@@ -8005,7 +8005,7 @@
 18	,	,	PUNCT	Z	_	19	punct	_	Ref=MATT_6.30
 19	οὐ	οὐ	ADV	Df	Polarity=Neg	17	advmod	_	Ref=MATT_6.30
 20	πολλῷ	πολύς	ADJ	A-	Case=Dat|Degree=Pos|Gender=Neut|Number=Sing	21	advmod	_	Ref=MATT_6.30
-21	μᾶλλον	μάλα	ADV	Df	Degree=Cmp	17	advmod	_	Ref=MATT_6.30
+21	μᾶλλον	μᾶλλον	ADV	Df	Degree=Cmp	17	advmod	_	Ref=MATT_6.30|ProielLemma=μάλα
 22	ὑμᾶς	σύ	PRON	Pp	Case=Acc|Gender=Fem,Masc|Number=Plur|Person=2|PronType=Prs	17	obj	_	Ref=MATT_6.30|SpaceAfter=No
 23	,	,	PUNCT	Z	_	24	punct	_	Ref=MATT_6.30
 24	ὀλιγόπιστοι	ὀλιγόπιστος	ADJ	A-	Case=Voc|Degree=Pos|Gender=Masc|Number=Plur	17	vocative	_	Ref=MATT_6.30|SpaceAfter=No
@@ -10414,7 +10414,7 @@
 
 # sent_id = 20502
 # text = μήτι δύναται τυφλὸς τυφλὸν ὁδηγεῖν;
-1	μήτι	μήτι	ADV	Du	PronType=Int	2	advmod	_	Ref=LUKE_6.39
+1	μήτι	μήτις	ADV	Du	PronType=Int	2	advmod	_	Ref=LUKE_6.39|ProielLemma=μήτι
 2	δύναται	δύναμαι	VERB	V-	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Mid	0	root	_	Ref=LUKE_6.39
 3	τυφλὸς	τυφλός	ADJ	A-	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	2	nsubj	_	Ref=LUKE_6.39
 4	τυφλὸν	τυφλός	ADJ	A-	Case=Acc|Degree=Pos|Gender=Masc|Number=Sing	5	obj	_	Ref=LUKE_6.39

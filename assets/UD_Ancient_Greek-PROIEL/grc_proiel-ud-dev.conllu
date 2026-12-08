@@ -156,7 +156,7 @@
 7	τῶν	ὁ	DET	S-	Case=Gen|Definite=Def|Number=Plur|PronType=Dem	8	det	_	Ref=1.11.1
 8	οἰκετέων	οἰκέτης	NOUN	Nb	Case=Gen|Gender=Masc|Number=Plur	17	obj	_	Ref=1.11.1
 9	τοὺς	ὁ	PRON	Pr	Case=Acc|Gender=Masc|Number=Plur|PronType=Rel	11	obj	_	Ref=1.11.1
-10	μάλιστα	μάλα	ADV	Df	Degree=Sup	12	advmod	_	Ref=1.11.1
+10	μάλιστα	μάλιστα	ADV	Df	Degree=Sup	12	advmod	_	Ref=1.11.1|ProielLemma=μάλα
 11	ὥρα	ὁράω	VERB	V-	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	8	acl	_	Ref=1.11.1
 12	πιστοὺς	πιστός	ADJ	A-	Case=Acc|Degree=Pos|Gender=Masc|Number=Plur	11	xcomp	_	Ref=1.11.1
 13	ἐόντας	εἰμί	AUX	V-	Case=Acc|Gender=Masc|Number=Plur|Tense=Pres|VerbForm=Part|Voice=Act	12	cop	_	LId=1|Ref=1.11.1
@@ -665,7 +665,7 @@
 43	τε	τε	CCONJ	C-	_	39	cc	_	Ref=1.14.1
 44	καὶ	καί	ADV	Df	_	42	advmod	_	LId=1|Ref=1.14.1
 45	τοῦ	ὁ	PRON	Pr	Case=Gen|Gender=Masc|Number=Sing|PronType=Rel	47	nmod	_	Ref=1.14.1
-46	μάλιστα	μάλα	ADV	Df	Degree=Sup	48	advmod	_	Ref=1.14.1
+46	μάλιστα	μάλιστα	ADV	Df	Degree=Sup	48	advmod	_	Ref=1.14.1|ProielLemma=μάλα
 47	μνήμην	μνήμη	NOUN	Nb	Case=Acc|Gender=Fem|Number=Sing	49	obj	_	Ref=1.14.1
 48	ἄξιον	ἄξιος	ADJ	A-	Case=Nom|Degree=Pos|Gender=Masc,Neut|Number=Sing	42	advcl	_	Ref=1.14.1
 49	ἔχειν	ἔχω	VERB	V-	Tense=Pres|VerbForm=Inf|Voice=Act	48	ccomp	_	Ref=1.14.1
@@ -2439,7 +2439,7 @@
 11	ἑωυτοῦ	ἑαυτοῦ	PRON	Pk	Case=Gen|Gender=Masc|Number=Sing|Person=3|PronType=Prs|Reflex=Yes	10	iobj	_	Ref=1.114.4
 12	παθών	πάσχω	VERB	V-	Aspect=Perf|Case=Nom|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	16	advcl	_	Ref=1.114.4|SpaceAfter=No
 13	,	,	PUNCT	Z	_	12	punct	_	Ref=1.114.4
-14	μᾶλλόν	μάλα	ADV	Df	Degree=Cmp	16	advmod	_	Ref=1.114.4
+14	μᾶλλόν	μᾶλλον	ADV	Df	Degree=Cmp	16	advmod	_	Ref=1.114.4|ProielLemma=μάλα
 15	τι	τις	DET	Px	Case=Acc|Gender=Neut|Number=Sing	14	det	_	Ref=1.114.4|ProielLemma=τίς
 16	περιημέκτεε	περιημεκτέω	VERB	V-	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	Ref=1.114.4|SpaceAfter=No
 17	,	,	PUNCT	Z	_	25	punct	_	Ref=1.114.4
@@ -3343,7 +3343,7 @@
 14	καὶ	καί	CCONJ	C-	_	13	cc	_	Ref=1.119.2
 15	δέκα	δέκα	NUM	Ma	_	13	conj	_	Ref=1.119.2
 16	κου	που	ADV	Df	_	18	discourse	_	Ref=1.119.2
-17	μάλιστα	μάλα	ADV	Df	Degree=Sup	18	advmod	_	Ref=1.119.2
+17	μάλιστα	μάλιστα	ADV	Df	Degree=Sup	18	advmod	_	Ref=1.119.2|ProielLemma=μάλα
 18	γεγονώς	γίγνομαι	VERB	V-	Aspect=Perf|Case=Nom|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	6	advcl	_	Ref=1.119.2|SpaceAfter=No
 19	,	,	PUNCT	Z	_	6	punct	_	Ref=1.119.2
 20	τοῦτον	οὗτος	ADJ	Pd	Case=Acc|Gender=Masc|Number=Sing	21	obj	_	Ref=1.119.2
@@ -4937,7 +4937,7 @@
 43	ἔπεσι	ἔπος	NOUN	Nb	Case=Dat|Gender=Neut|Number=Plur	44	obl	_	Ref=5.113.2
 44	αἴνεσε	αἰνέω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	32	acl	_	Ref=5.113.2
 45	τυράννων	τύραννος	NOUN	Nb	Case=Gen|Gender=Masc|Number=Plur	46	nmod	_	Ref=5.113.2
-46	μάλιστα	μάλα	ADV	Df	Degree=Sup	44	advmod	_	Ref=5.113.2|SpaceAfter=No
+46	μάλιστα	μάλιστα	ADV	Df	Degree=Sup	44	advmod	_	Ref=5.113.2|SpaceAfter=No|ProielLemma=μάλα
 47	.	.	PUNCT	Z	_	7	punct	_	Ref=5.113.2
 
 # sent_id = 70588
@@ -5378,7 +5378,7 @@
 14	γίνεσθαι	γίγνομαι	VERB	V-	Tense=Pres|VerbForm=Inf|Voice=Mid	5	conj	_	Ref=5.118.3
 15	τὸν	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	16	det	_	Ref=5.118.3
 16	Μαίανδρον	Μαίανδρος	PROPN	Ne	Case=Acc|Gender=Masc|Number=Sing	14	nsubj	_	Ref=5.118.3
-17	μᾶλλον	μάλα	ADV	Df	Degree=Cmp	14	advmod	_	Ref=5.118.3
+17	μᾶλλον	μᾶλλον	ADV	Df	Degree=Cmp	14	advmod	_	Ref=5.118.3|ProielLemma=μάλα
 18	ἢ	ἤ	ADV	Df	_	17	advmod	_	Ref=5.118.3
 19	σφίσι	σφεῖς	PRON	Pp	Case=Dat|Gender=Masc|Number=Plur|Person=3|PronType=Prs	18	iobj	_	Ref=5.118.3|SpaceAfter=No
 20	,	,	PUNCT	Z	_	26	punct	_	Ref=5.118.3
@@ -7277,7 +7277,7 @@
 12	Ἀρτεμισίης	Ἀρτεμισία	PROPN	Ne	Case=Gen|Gender=Fem|Number=Sing	6	conj	_	Ref=7.99.1
 13	δὲ	δέ	ADV	Df	_	12	discourse	_	Ref=7.99.1
 14	τῆς	ὁ	PRON	Pr	Case=Gen|Gender=Fem|Number=Sing|PronType=Rel	16	nmod	_	Ref=7.99.1
-15	μάλιστα	μάλα	ADV	Df	Degree=Sup	17	advmod	_	Ref=7.99.1
+15	μάλιστα	μάλιστα	ADV	Df	Degree=Sup	17	advmod	_	Ref=7.99.1|ProielLemma=μάλα
 16	θῶμα	θαῦμα	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	17	obj	_	Ref=7.99.1
 17	ποιεῦμαι	ποιέω	VERB	V-	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Mid	12	acl	_	Ref=7.99.1
 18	ἐπὶ	ἐπί	ADP	R-	_	20	case	_	Ref=7.99.1
@@ -9118,7 +9118,7 @@
 24	μηδὲν	μηδείς	ADJ	Px	Case=Acc|Gender=Neut|Number=Sing	25	obl	_	Ref=MARK_5.26
 25	ὠφεληθεῖσα	ὠφελέω	VERB	V-	Aspect=Perf|Case=Nom|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Pass	5	conj	_	Ref=MARK_5.26
 26	ἀλλὰ	ἀλλά	CCONJ	C-	_	25	cc	_	Ref=MARK_5.26
-27	μᾶλλον	μάλα	ADV	Df	Degree=Cmp	31	advmod	_	Ref=MARK_5.26
+27	μᾶλλον	μᾶλλον	ADV	Df	Degree=Cmp	31	advmod	_	Ref=MARK_5.26|ProielLemma=μάλα
 28	εἰς	εἰς	ADP	R-	_	30	case	_	Ref=MARK_5.26
 29	τὸ	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	30	det	_	Ref=MARK_5.26
 30	χεῖρον	κακός	ADJ	A-	Case=Acc|Degree=Cmp|Gender=Neut|Number=Sing	31	obl	_	Ref=MARK_5.26|ProielLemma=χείρων
@@ -9940,7 +9940,7 @@
 # text = διήρχετο δὲ μᾶλλον ὁ λόγος περὶ αὐτοῦ, καὶ συνήρχοντο ὄχλοι πολλοὶ ἀκούειν καὶ θεραπεύεσθαι ἀπὸ τῶν ἀσθενειῶν αὐτῶν·
 1	διήρχετο	διέρχομαι	VERB	V-	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Mid	0	root	_	Ref=LUKE_5.15
 2	δὲ	δέ	ADV	Df	_	1	discourse	_	Ref=LUKE_5.15
-3	μᾶλλον	μάλα	ADV	Df	Degree=Cmp	1	advmod	_	Ref=LUKE_5.15
+3	μᾶλλον	μᾶλλον	ADV	Df	Degree=Cmp	1	advmod	_	Ref=LUKE_5.15|ProielLemma=μάλα
 4	ὁ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	5	det	_	Ref=LUKE_5.15
 5	λόγος	λόγος	NOUN	Nb	Case=Nom|Gender=Masc|Number=Sing	1	nsubj	_	Ref=LUKE_5.15
 6	περὶ	περί	ADP	R-	_	7	case	_	Ref=LUKE_5.15
@@ -11730,7 +11730,7 @@
 # text = διὰ τοῦτο μᾶλλον ἐζήτουν αὐτὸν οἱ Ἰουδαῖοι ἀποκτεῖναι, ὅτι οὐ μόνον ἔλυεν τὸ σάββατον, ἀλλὰ καὶ πατέρα ἴδιον ἔλεγεν τὸν θεόν, ἴσον ἑαυτὸν ποιῶν τῷ θεῷ.
 1	διὰ	διά	ADP	R-	_	2	case	_	Ref=JOHN_5.18
 2	τοῦτο	οὗτος	ADJ	Pd	Case=Acc|Gender=Neut|Number=Sing	4	obl	_	Ref=JOHN_5.18
-3	μᾶλλον	μάλα	ADV	Df	Degree=Cmp	4	advmod	_	Ref=JOHN_5.18
+3	μᾶλλον	μᾶλλον	ADV	Df	Degree=Cmp	4	advmod	_	Ref=JOHN_5.18|ProielLemma=μάλα
 4	ἐζήτουν	ζητέω	VERB	V-	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	Ref=JOHN_5.18
 5	αὐτὸν	αὐτός	PRON	Pp	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	8	obj	_	Ref=JOHN_5.18
 6	οἱ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Masc|Number=Plur|PronType=Dem	7	det	_	Ref=JOHN_5.18
@@ -12780,7 +12780,7 @@
 
 # sent_id = 25118
 # text = μᾶλλον δὲ προσετίθεντο πιστεύοντες τῷ κυρίῳ πλήθη ἀνδρῶν τε καὶ γυναικῶν, ὥστε καὶ εἰς τὰς πλατείας ἐκφέρειν τοὺς ἀσθενεῖς καὶ τιθέναι ἐπὶ κλιναρίων καὶ κραβάττων, ἵνα ἐρχομένου Πέτρου καὶ ἄν ἡ σκιὰ ἐπισκιάσῃ τινὶ αὐτῶν.
-1	μᾶλλον	μάλα	ADV	Df	Degree=Cmp	3	advmod	_	Ref=ACTS_5.14
+1	μᾶλλον	μᾶλλον	ADV	Df	Degree=Cmp	3	advmod	_	Ref=ACTS_5.14|ProielLemma=μάλα
 2	δὲ	δέ	ADV	Df	_	3	discourse	_	Ref=ACTS_5.14
 3	προσετίθεντο	προστίθημι	VERB	V-	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Pass	0	root	_	Ref=ACTS_5.14
 4	πιστεύοντες	πιστεύω	VERB	V-	Case=Nom|Gender=Masc|Number=Plur|Tense=Pres|VerbForm=Part|Voice=Act	3	nsubj:pass	_	Ref=ACTS_5.14
@@ -13145,7 +13145,7 @@
 9	πειθαρχεῖν	πειθαρχέω	VERB	V-	Tense=Pres|VerbForm=Inf|Voice=Act	10	ccomp	_	Ref=ACTS_5.29
 10	δεῖ	δεῖ	VERB	V-	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	parataxis	_	Ref=ACTS_5.29|ProielLemma=δεῖ
 11	θεῷ	θεός	NOUN	Nb	Case=Dat|Gender=Masc|Number=Sing	9	iobj	_	Ref=ACTS_5.29
-12	μᾶλλον	μάλα	ADV	Df	Degree=Cmp	9	advmod	_	Ref=ACTS_5.29
+12	μᾶλλον	μᾶλλον	ADV	Df	Degree=Cmp	9	advmod	_	Ref=ACTS_5.29|ProielLemma=μάλα
 13	ἢ	ἤ	ADV	Df	_	12	advmod	_	Ref=ACTS_5.29
 14	ἀνθρώποις	ἄνθρωπος	NOUN	Nb	Case=Dat|Gender=Masc|Number=Plur	13	iobj	_	Ref=ACTS_5.29|SpaceAfter=No
 15	.	.	PUNCT	Z	_	10	punct	_	Ref=ACTS_5.29
@@ -14331,7 +14331,7 @@
 # text = Σαῦλος δὲ μᾶλλον ἐνεδυναμοῦτο καὶ συνέχυννεν Ἰουδαίους τοὺς κατοικοῦντας ἐν Δαμασκῷ, συμβιβάζων ὅτι οὗτός ἐστιν ὁ Χριστός.
 1	Σαῦλος	Σαῦλος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	4	nsubj:pass	_	Ref=ACTS_9.22
 2	δὲ	δέ	ADV	Df	_	4	discourse	_	Ref=ACTS_9.22
-3	μᾶλλον	μάλα	ADV	Df	Degree=Cmp	4	advmod	_	Ref=ACTS_9.22
+3	μᾶλλον	μᾶλλον	ADV	Df	Degree=Cmp	4	advmod	_	Ref=ACTS_9.22|ProielLemma=μάλα
 4	ἐνεδυναμοῦτο	ἐνδυναμόω	VERB	V-	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Pass	0	root	_	Ref=ACTS_9.22
 5	καὶ	καί	CCONJ	C-	_	4	cc	_	Ref=ACTS_9.22
 6	συνέχυννεν	συγχέω	VERB	V-	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	4	conj	_	Ref=ACTS_9.22
@@ -15917,7 +15917,7 @@
 2	ἀπεκρίθη	ἀποκρίνω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Pass	0	root	_	Ref=ACTS_10.46
 3	Πέτρος	Πέτρος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	2	nsubj:pass	_	Ref=ACTS_10.46|SpaceAfter=No
 4	,	,	PUNCT	Z	_	8	punct	_	Ref=ACTS_10.46
-5	μήτι	μήτι	ADV	Df	Polarity=Neg	8	advmod	_	Ref=ACTS_10.47
+5	μήτι	μήτις	ADV	Df	Polarity=Neg	8	advmod	_	Ref=ACTS_10.47|ProielLemma=μήτι
 6	τὸ	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	7	det	_	Ref=ACTS_10.47
 7	ὕδωρ	ὕδωρ	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	9	obj	_	Ref=ACTS_10.47
 8	δύναται	δύναμαι	VERB	V-	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Mid	2	parataxis	_	Ref=ACTS_10.47
