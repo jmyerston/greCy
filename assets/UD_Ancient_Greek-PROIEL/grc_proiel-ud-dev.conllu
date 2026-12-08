@@ -721,7 +721,7 @@
 2	δὲ	δέ	ADV	Df	_	12	discourse	_	Ref=1.14.2
 3	ὁ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	4	det	_	Ref=1.14.2
 4	Γύγης	Γύγης	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	12	nsubj	_	Ref=1.14.2
-5	πρῶτος	πρότερος	ADJ	Mo	Case=Nom|Gender=Masc|Number=Sing	12	xcomp	_	Ref=1.14.2|ProielLemma=πρῶτος
+5	πρῶτος	πρῶτος	ADJ	Mo	Case=Nom|Gender=Masc|Number=Sing	12	xcomp	_	Ref=1.14.2
 6	βαρβάρων	βάρβαρος	NOUN	Nb	Case=Gen|Gender=Masc|Number=Plur	5	nmod	_	Ref=1.14.2
 7	τῶν	ὁ	PRON	Pr	Case=Gen|Gender=Masc|Number=Plur|PronType=Rel	9	obj	_	Ref=1.14.2
 8	ἡμεῖς	ἐγώ	PRON	Pp	Case=Nom|Gender=Masc|Number=Plur|Person=1|PronType=Prs	9	nsubj	_	Ref=1.14.2
@@ -2578,7 +2578,7 @@
 23	τοῦδε	ὅδε	DET	Pd	Case=Gen|Gender=Masc|Number=Sing	24	det	_	Ref=1.115.2
 24	παῖδα	παῖς	NOUN	Nb	Case=Acc|Gender=Masc|Number=Sing	31	obj	_	Ref=1.115.2
 25	ἐόντος	εἰμί	AUX	V-	Case=Gen|Gender=Masc|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Act	26	cop	_	LId=1|Ref=1.115.2
-26	πρώτου	πρότερος	ADJ	Mo	Case=Gen|Gender=Masc|Number=Sing	31	advcl	_	Ref=1.115.2|ProielLemma=πρῶτος
+26	πρώτου	πρῶτος	ADJ	Mo	Case=Gen|Gender=Masc|Number=Sing	31	advcl	_	Ref=1.115.2
 27	παρʼ	παρά	ADP	R-	_	28	case	_	Ref=1.115.2
 28	ἐμοὶ	ἐγώ	PRON	Pp	Case=Dat|Gender=Masc|Number=Sing|Person=1|PronType=Prs	26	obl	_	Ref=1.115.2
 29	ἀεικείῃ	ἀεικία	NOUN	Nb	Case=Dat|Gender=Fem|Number=Sing	31	obl	_	Ref=1.115.2
@@ -3180,7 +3180,7 @@
 9	τὸ	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	10	det	_	Ref=1.118.1
 10	γεγονός	γίγνομαι	VERB	V-	Aspect=Perf|Case=Acc|Gender=Neut|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	6	obl	_	Ref=1.118.1|SpaceAfter=No
 11	,	,	PUNCT	Z	_	3	punct	_	Ref=1.118.1
-12	πρῶτα	πρότερος	ADJ	Mo	Case=Acc|Gender=Neut|Number=Plur	26	advmod	_	Ref=1.118.1|ProielLemma=πρῶτος
+12	πρῶτα	πρῶτος	ADJ	Mo	Case=Acc|Gender=Neut|Number=Plur	26	advmod	_	Ref=1.118.1
 13	μέν	μέν	ADV	Df	_	12	discourse	_	Ref=1.118.1|SpaceAfter=No
 14	,	,	PUNCT	Z	_	12	punct	_	Ref=1.118.1
 15	κατά	καθά	ADV	Dq	PronType=Rel	17	advmod	_	Ref=1.118.1
@@ -3883,7 +3883,7 @@
 2	δʼ	δέ	ADV	Df	_	8	discourse	_	Ref=5.36.2
 3	ὁ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	4	det	_	Ref=5.36.2
 4	λογοποιὸς	λογοποιός	NOUN	Nb	Case=Nom|Gender=Masc|Number=Sing	1	appos	_	Ref=5.36.2
-5	πρῶτα	πρότερος	ADJ	Mo	Case=Acc|Gender=Neut|Number=Plur	8	advmod	_	Ref=5.36.2|ProielLemma=πρῶτος
+5	πρῶτα	πρῶτος	ADJ	Mo	Case=Acc|Gender=Neut|Number=Plur	8	advmod	_	Ref=5.36.2
 6	μὲν	μέν	ADV	Df	_	8	discourse	_	Ref=5.36.2
 7	οὐκ	οὐ	ADV	Df	Polarity=Neg	8	advmod	_	Ref=5.36.2
 8	ἔα	ἐάω	VERB	V-	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	Ref=5.36.2
@@ -4007,7 +4007,7 @@
 10	μοι	ἐγώ	PRON	Pp	Case=Dat|Gender=Masc|Number=Sing|Person=1|PronType=Prs	9	obl:agent	_	Ref=5.36.4
 11	ἐν	ἐν	ADP	R-	_	13	case	_	Ref=5.36.4
 12	τῷ	ὁ	DET	S-	Case=Dat|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	13	det	_	Ref=5.36.4
-13	πρώτῳ	πρότερος	ADJ	Mo	Case=Dat|Gender=Masc|Number=Sing	9	advmod	_	Ref=5.36.4|ProielLemma=πρῶτος
+13	πρώτῳ	πρῶτος	ADJ	Mo	Case=Dat|Gender=Masc|Number=Sing	9	advmod	_	Ref=5.36.4
 14	τῶν	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Plur|PronType=Dem	15	det	_	Ref=5.36.4
 15	λόγων	λόγος	NOUN	Nb	Case=Gen|Gender=Masc|Number=Plur	13	nmod	_	Ref=5.36.4|SpaceAfter=No
 16	.	.	PUNCT	Z	_	6	punct	_	Ref=5.36.4
@@ -4108,7 +4108,7 @@
 # sent_id = 70051+81929+81930
 # text = καὶ πρῶτα μὲν λόγῳ μετεὶς τὴν τυραννίδα ἰσονομίην ἐποίεε τῇ Μιλήτῳ, ὡς ἂν ἑκόντες αὐτῷ οἱ Μιλήσιοι συναπισταίατο, μετὰ δὲ καὶ ἐν τῇ ἄλλῃ Ἰωνίῃ τὸαὐτὸ τοῦτο ἐποίεε, τοὺς μὲν ἐξελαύνων τῶν τυράννων, τοὺς δʼ ἔλαβε τυράννους ἀπὸ τῶν νεῶν τῶν συμπλευσασέων ἐπὶ Νάξον, τούτους δὲ φίλα βουλόμενος ποιέεσθαι τῇσι πόλισι ἐξεδίδου, ἄλλον ἐς ἄλλην πόλιν παραδιδούς, ὅθεν εἴη ἕκαστος.
 1	καὶ	καί	CCONJ	C-	_	9	cc	_	Ref=5.37.2
-2	πρῶτα	πρότερος	ADJ	Mo	Case=Acc|Gender=Neut|Number=Plur	9	advmod	_	Ref=5.37.2|ProielLemma=πρῶτος
+2	πρῶτα	πρῶτος	ADJ	Mo	Case=Acc|Gender=Neut|Number=Plur	9	advmod	_	Ref=5.37.2
 3	μὲν	μέν	ADV	Df	_	9	discourse	_	Ref=5.37.2
 4	λόγῳ	λόγος	NOUN	Nb	Case=Dat|Gender=Masc|Number=Sing	5	obl	_	Ref=5.37.2
 5	μετεὶς	μεθίημι	VERB	V-	Aspect=Perf|Case=Nom|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	9	advcl	_	Ref=5.37.2
@@ -5655,7 +5655,7 @@
 6	Ἀρταφρένεα	Ἀρταφρένης	PROPN	Ne	Case=Acc|Gender=Masc|Number=Sing	3	obj	_	Ref=6.2.1
 7	ὑπὸ	ὑπό	ADP	R-	_	11	case	_	Ref=6.2.1
 8	τὴν	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Fem|Number=Sing|PronType=Dem	11	det	_	Ref=6.2.1
-9	πρώτην	πρότερος	ADJ	Mo	Case=Acc|Gender=Fem|Number=Sing	11	nmod	_	Ref=6.2.1|ProielLemma=πρῶτος
+9	πρώτην	πρῶτος	ADJ	Mo	Case=Acc|Gender=Fem|Number=Sing	11	nmod	_	Ref=6.2.1
 10	ἐπελθοῦσαν	ἐπέρχομαι	VERB	V-	Aspect=Perf|Case=Acc|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	11	acl	_	Ref=6.2.1
 11	νύκτα	νύξ	NOUN	Nb	Case=Acc|Gender=Fem|Number=Sing	12	obl	_	Ref=6.2.1
 12	ἀπέδρη	ἀποδιδράσκω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	Ref=6.2.1
@@ -6896,7 +6896,7 @@
 6	,	,	PUNCT	Z	_	5	punct	_	Ref=7.93.1
 7	ἐν	ἐν	ADP	R-	_	9	case	_	Ref=7.93.1
 8	τοῖσι	ὁ	DET	S-	Case=Dat|Definite=Def|Gender=Masc|Number=Plur|PronType=Dem	9	det	_	Ref=7.93.1
-9	πρώτοισι	πρότερος	ADJ	Mo	Case=Dat|Gender=Masc|Number=Plur	12	advmod	_	Ref=7.93.1|ProielLemma=πρῶτος
+9	πρώτοισι	πρῶτος	ADJ	Mo	Case=Dat|Gender=Masc|Number=Plur	12	advmod	_	Ref=7.93.1
 10	τῶν	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Plur|PronType=Dem	11	det	_	Ref=7.93.1
 11	λόγων	λόγος	NOUN	Nb	Case=Gen|Gender=Masc|Number=Plur	9	nmod	_	Ref=7.93.1
 12	εἴρηται	λέγω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Pass	0	root	_	Ref=7.93.1|SpaceAfter=No
@@ -7974,7 +7974,7 @@
 30	,	,	PUNCT	Z	_	31	punct	_	Ref=MATT_5.24
 31	καὶ	καί	CCONJ	C-	_	22	cc	_	Ref=MATT_5.24
 32	ὕπαγε	ὑπάγω	VERB	V-	Mood=Imp|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	22	parataxis	_	Ref=MATT_5.24
-33	πρῶτον	πρότερος	ADJ	Mo	Case=Acc|Gender=Neut|Number=Sing	34	advmod	_	Ref=MATT_5.24|ProielLemma=πρῶτος
+33	πρῶτον	πρῶτος	ADJ	Mo	Case=Acc|Gender=Neut|Number=Sing	34	advmod	_	Ref=MATT_5.24
 34	διαλλάγηθι	διαλλάσσω	VERB	V-	Aspect=Perf|Mood=Imp|Number=Sing|Person=2|Tense=Past|VerbForm=Fin|Voice=Pass	22	conj	_	Ref=MATT_5.24
 35	τῷ	ὁ	DET	S-	Case=Dat|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	36	det	_	Ref=MATT_5.24
 36	ἀδελφῷ	ἀδελφός	NOUN	Nb	Case=Dat|Gender=Masc|Number=Sing	34	iobj	_	Ref=MATT_5.24
@@ -11117,7 +11117,7 @@
 1	ἐξενέγκατε	ἐκφέρω	VERB	V-	Aspect=Perf|Mood=Imp|Number=Plur|Person=2|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	Ref=LUKE_15.22
 2	στολὴν	στολή	NOUN	Nb	Case=Acc|Gender=Fem|Number=Sing	1	obj	_	Ref=LUKE_15.22
 3	τὴν	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Fem|Number=Sing|PronType=Dem	4	det	_	Ref=LUKE_15.22
-4	πρώτην	πρότερος	ADJ	Mo	Case=Acc|Gender=Fem|Number=Sing	2	nmod	_	Ref=LUKE_15.22|ProielLemma=πρῶτος
+4	πρώτην	πρῶτος	ADJ	Mo	Case=Acc|Gender=Fem|Number=Sing	2	nmod	_	Ref=LUKE_15.22
 5	καὶ	καί	CCONJ	C-	_	1	cc	_	Ref=LUKE_15.22
 6	ἐνδύσατε	ἐνδύω	VERB	V-	Aspect=Perf|Mood=Imp|Number=Plur|Person=2|Tense=Past|VerbForm=Fin|Voice=Act	1	conj	_	Ref=LUKE_15.22
 7	αὐτόν	αὐτός	PRON	Pp	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	6	obj	_	Ref=LUKE_15.22|SpaceAfter=No
@@ -16073,7 +16073,7 @@
 
 # sent_id = 26032
 # text = Πρῶτον μὲν εὐχαριστῶ τῷ θεῶ μου διὰ Ἰησοῦ Χριστοῦ περὶ πάντων ὑμῶν, ὅτι ἡ πίστις ὑμῶν καταγγέλλεται ἐν ὅλῳ τῷ κόσμῳ.
-1	Πρῶτον	πρότερος	ADJ	Mo	Case=Acc|Gender=Neut|Number=Sing	3	advmod	_	Ref=ROM_1.8|ProielLemma=πρῶτος
+1	Πρῶτον	πρῶτος	ADJ	Mo	Case=Acc|Gender=Neut|Number=Sing	3	advmod	_	Ref=ROM_1.8
 2	μὲν	μέν	ADV	Df	_	3	discourse	_	Ref=ROM_1.8
 3	εὐχαριστῶ	εὐχαριστέω	VERB	V-	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	Ref=ROM_1.8
 4	τῷ	ὁ	DET	S-	Case=Dat|Definite=Def|Gender=Masc,Neut|Number=Sing|PronType=Dem	5	det	_	Ref=ROM_1.8
@@ -16268,7 +16268,7 @@
 16	,	,	PUNCT	Z	_	17	punct	_	Ref=ROM_1.16
 17	Ἰουδαίῳ	Ἰουδαῖος	ADJ	A-	Case=Dat|Degree=Pos|Gender=Masc|Number=Sing	15	appos	_	Ref=ROM_1.16
 18	τε	τε	CCONJ	C-	_	17	cc	_	Ref=ROM_1.16
-19	πρῶτον	πρότερος	ADJ	Mo	Case=Acc|Gender=Neut|Number=Sing	17	advmod	_	Ref=ROM_1.16|ProielLemma=πρῶτος
+19	πρῶτον	πρῶτος	ADJ	Mo	Case=Acc|Gender=Neut|Number=Sing	17	advmod	_	Ref=ROM_1.16
 20	καὶ	καί	CCONJ	C-	_	17	cc	_	Ref=ROM_1.16
 21	Ἕλληνι	Ἕλλην	NOUN	Nb	Case=Dat|Gender=Masc|Number=Sing	17	conj	_	Ref=ROM_1.16|SpaceAfter=No
 22	.	.	PUNCT	Z	_	7	punct	_	Ref=ROM_1.16
@@ -17136,7 +17136,7 @@
 1	ἐγώ	ἐγώ	PRON	Pp	Case=Nom|Gender=Masc|Number=Sing|Person=1|PronType=Prs	4	nsubj	_	Ref=REV_1.17
 2	εἰμι	εἰμί	AUX	V-	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	4	cop	_	LId=1|Ref=REV_1.17
 3	ὁ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	4	det	_	Ref=REV_1.17
-4	πρῶτος	πρότερος	ADJ	Mo	Case=Nom|Gender=Masc|Number=Sing	0	root	_	Ref=REV_1.17|ProielLemma=πρῶτος
+4	πρῶτος	πρῶτος	ADJ	Mo	Case=Nom|Gender=Masc|Number=Sing	0	root	_	Ref=REV_1.17
 5	καὶ	καί	CCONJ	C-	_	4	cc	_	Ref=REV_1.17
 6	ὁ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	7	det	_	Ref=REV_1.17
 7	ἔσχατος	ἔσχατος	ADJ	A-	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	4	conj	_	Ref=REV_1.17|SpaceAfter=No
@@ -17328,7 +17328,7 @@
 7	ἀγάπην	ἀγάπη	NOUN	Nb	Case=Acc|Gender=Fem|Number=Sing	11	obj	_	Ref=REV_2.4
 8	σου	σύ	PRON	Pp	Case=Gen|Gender=Masc|Number=Sing|Person=2|PronType=Prs	7	det	_	Ref=REV_2.4
 9	τὴν	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Fem|Number=Sing|PronType=Dem	10	det	_	Ref=REV_2.4
-10	πρώτην	πρότερος	ADJ	Mo	Case=Acc|Gender=Fem|Number=Sing	7	nmod	_	Ref=REV_2.4|ProielLemma=πρῶτος
+10	πρώτην	πρῶτος	ADJ	Mo	Case=Acc|Gender=Fem|Number=Sing	7	nmod	_	Ref=REV_2.4
 11	ἀφῆκες	ἀφίημι	VERB	V-	Aspect=Perf|Mood=Ind|Number=Sing|Person=2|Tense=Past|VerbForm=Fin|Voice=Act	2	ccomp	_	Ref=REV_2.4|SpaceAfter=No
 12	.	.	PUNCT	Z	_	2	punct	_	Ref=REV_2.4
 
@@ -17343,7 +17343,7 @@
 7	μετανόησον	μετανοέω	VERB	V-	Aspect=Perf|Mood=Imp|Number=Sing|Person=2|Tense=Past|VerbForm=Fin|Voice=Act	1	conj	_	Ref=REV_2.5
 8	καὶ	καί	CCONJ	C-	_	1	cc	_	Ref=REV_2.5
 9	τὰ	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Neut|Number=Plur|PronType=Dem	11	det	_	Ref=REV_2.5
-10	πρῶτα	πρότερος	ADJ	Mo	Case=Acc|Gender=Neut|Number=Plur	11	nmod	_	Ref=REV_2.5|ProielLemma=πρῶτος
+10	πρῶτα	πρῶτος	ADJ	Mo	Case=Acc|Gender=Neut|Number=Plur	11	nmod	_	Ref=REV_2.5
 11	ἔργα	ἔργον	NOUN	Nb	Case=Acc|Gender=Neut|Number=Plur	12	obj	_	Ref=REV_2.5
 12	ποίησον	ποιέω	VERB	V-	Aspect=Perf|Mood=Imp|Number=Sing|Person=2|Tense=Past|VerbForm=Fin|Voice=Act	1	conj	_	Ref=REV_2.5|SpaceAfter=No
 13	·	·	PUNCT	Z	_	1	punct	_	Ref=REV_2.5
@@ -17443,7 +17443,7 @@
 1	τάδε	ὅδε	ADJ	Pd	Case=Acc|Gender=Neut|Number=Plur	2	obj	_	Ref=REV_2.8
 2	λέγει	λέγω	VERB	V-	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	Ref=REV_2.8
 3	ὁ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	4	det	_	Ref=REV_2.8
-4	πρῶτος	πρότερος	ADJ	Mo	Case=Nom|Gender=Masc|Number=Sing	2	nsubj	_	Ref=REV_2.8|ProielLemma=πρῶτος
+4	πρῶτος	πρῶτος	ADJ	Mo	Case=Nom|Gender=Masc|Number=Sing	2	nsubj	_	Ref=REV_2.8
 5	καὶ	καί	CCONJ	C-	_	4	cc	_	Ref=REV_2.8
 6	ὁ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	7	det	_	Ref=REV_2.8
 7	ἔσχατος	ἔσχατος	ADJ	A-	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	4	conj	_	Ref=REV_2.8|SpaceAfter=No
@@ -17820,7 +17820,7 @@
 23	ἔσχατα	ἔσχατος	ADJ	A-	Case=Nom|Degree=Pos|Gender=Neut|Number=Plur	20	nmod	_	Ref=REV_2.19
 24	πλείονα	πολύς	ADJ	A-	Case=Nom|Degree=Cmp|Gender=Neut|Number=Plur	1	conj	_	Ref=REV_2.19
 25	τῶν	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Neut|Number=Plur|PronType=Dem	26	det	_	Ref=REV_2.19
-26	πρώτων	πρότερος	ADJ	Mo	Case=Gen|Gender=Neut|Number=Plur	24	iobj	_	Ref=REV_2.19|SpaceAfter=No|ProielLemma=πρῶτος
+26	πρώτων	πρῶτος	ADJ	Mo	Case=Gen|Gender=Neut|Number=Plur	24	iobj	_	Ref=REV_2.19|SpaceAfter=No
 27	.	.	PUNCT	Z	_	1	punct	_	Ref=REV_2.19
 
 # sent_id = 33004
