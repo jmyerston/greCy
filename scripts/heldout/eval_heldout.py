@@ -43,10 +43,21 @@ TABLES = ["lemma_lookup", "lemma_index", "lemma_exc", "lemma_rules", "lemma_rule
 VARIANTS = ("heldout", "heldout_lookup", "shipped")
 
 
+SHIPPED_TABLES = ROOT / "data" / "lookup_normalization"
+
+
 def load_lookups(d: Path) -> Lookups:
     lk = Lookups()
     for t in TABLES:
         lk.add_table(t, read_table(find_table(d, t)))
+    # lemma_redirect holds the rule file's lemma -> lemma decisions, no forms of any text: the
+    # shipped one is used unless the unit's tables carry their own
+    try:
+        lk.add_table("lemma_redirect", read_table(find_table(d, "lemma_redirect")))
+    except FileNotFoundError:
+        p = SHIPPED_TABLES / "grc_lemma_redirect.json"
+        if p.exists():
+            lk.add_table("lemma_redirect", read_table(p))
     return lk
 
 

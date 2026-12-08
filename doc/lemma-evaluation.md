@@ -75,6 +75,12 @@ positive, Ἴων → Ἴωνες, Ἱερουσαλήμ → Ἱεροσόλυμ
 errors left on them come from forms the held-out tables lack, where the fallback (Morpheus,
 name rules) returns a lemma the rule file would have changed (Ἱερουσαλήμ, Δαυείδ, πλέον → πλειών).
 
+With fallback lemmata passed through the rule file (`lemma_redirect`, greCy 16c4b8c; the
+held-out units use the shipped redirect table, which holds lemma decisions only, no forms):
+Herodotus **97.80** (unseen forms 95.61), New Testament **99.00** (95.91), Matthew 99.39, Mark
+99.39, Luke 99.23, John 99.71, Acts 99.02, Revelation 99.23 → 99.26, Paul 99.18; all units per
+token 98.74 (unseen 95.64).
+
 Proper nouns are the weakest class (Herodotus 92.4, New Testament 86.6). Many remaining errors
 are disagreements between the converted gold and the tables rather than lemmatizer mistakes
 (e.g. Ἴωνες vs Ἴων, Ἱερουσαλήμ vs Ἱεροσόλυμα, Πειλᾶτος vs Πιλᾶτος); see
