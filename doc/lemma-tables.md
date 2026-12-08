@@ -49,6 +49,12 @@ overline (β̅ → β, η → η̅, and fragments such as τω → ω, οντε�
 `scripts/lemma_lookup/removed_letter_numeral_forms.tsv`. Single letters themselves are lemmatized
 under the capital (see [lemma-policy.md](lemma-policy.md), section 9).
 
+The 287 entries for letter numerals written with the numeral sign ʹ or ͵ (αʹ, ιβʹ, ͵αρʹ, and
+variants mapped to them such as Ια → ιαʹ) were removed as well (8 Dec 2026; list in
+`scripts/lemma_lookup/removed_keraia_numerals.tsv`). A numeral now keeps its own form as lemma.
+Recognising numerals is left to spaCy's `like_num` (spacy/lang/grc/lex_attrs.py), which covers
+bare letter numerals up to 100 but not the numeral sign.
+
 Because a form can have only one lemma here, a form whose lemma depends on the part of speech
 (ἀρχήν the noun vs ἀρχήν the adverb) keeps the more common lemma in this table, and the other
 reading goes into the exception table.
