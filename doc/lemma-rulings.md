@@ -43,6 +43,7 @@ the last column) and is applied to the tables and the gold standard.
 | προσκέπτομαι | προσκοπέω | | 8 Dec 2026 | `ind.proskeptomai` |
 | Ἀρεοπαγίτης | | | 8 Dec 2026 | `ind.areopagitēs` |
 | πρῶτος | πρότερος | | 8 Dec 2026 | `ind.prōtos` |
+| Δαυίδ, Ἠσαΐας, Ἰσκαριώθ | | NT names with no dictionary entry keep the gold's lemma | 8 Dec 2026 | `ind.dauid`, `ind.esaias`, `ind.iskarioth` |
 
 ## Remaps
 
@@ -53,7 +54,17 @@ the last column) and is applied to the tables and the gold standard.
 | καθάπερ | καθά | LSJ (καθάπερ, v. καθά); no stored Logeion answer | 8 Dec 2026 | `ind.kathaper` |
 | χίλιος | χίλιοι | | 8 Dec 2026 | `ind.chilios` |
 | ὄνειρον | ὄνειρος | | 8 Dec 2026 | `ind.oneiron` |
-| πλεόνως | πλείων | | 8 Dec 2026 | `ind.pleonōs` |
+| πλεόνως | πολύς | first πλείων; πλείων itself goes under πολύς by the comparative rule (`degree.positive`) | 8 Dec 2026 | `ind.pleonōs` |
+| Ἴων (ethnic) | Ἴωνες | the LSJ ethnic entry is plural | 8 Dec 2026 | `ind.iones` |
+| Παίων | Παίονες | the LSJ ethnic entry is plural | 8 Dec 2026 | `ind.paiones` |
+| Ἱερουσαλήμ | Ἱεροσόλυμα | one city, one lemma, as the gold has it | 8 Dec 2026 | `ind.hierousalem` |
+| Μαριάμ | Μαρία | one name, as the gold has it | 8 Dec 2026 | `ind.mariam` |
+| Δαυείδ | Δαυίδ | NT name with no dictionary entry: the gold's spelling | 8 Dec 2026 | `ind.daueid` |
+| Ἡσαΐας | Ἠσαΐας | NT name with no dictionary entry: the gold's spelling | 8 Dec 2026 | `ind.hesaias` |
+| Ἰσκαριώτης | Ἰσκαριώθ | NT name with no dictionary entry: the gold's lemma | 8 Dec 2026 | `ind.iskariotes` |
+| ἐπείρομαι | ἐπέρομαι | Ionic verb under the Attic one | 8 Dec 2026 | `ind.epeiromai` |
+| Σαδδουκαῖος | Σαδδουκαῖοι | LSJ has only the plural (ethnonyms as the dictionary writes them) | 8 Dec 2026 | `ind.saddoukaios` |
+| χράομαι | χράω | LSJ and Bailly have only a bare pointer to χράω (bare stubs are followed); stated here because LSJ's headword list counts χράομαι as a full entry | 8 Dec 2026 | `ind.chraomai` |
 | ἰδού | ὁράω | imperative of ὁράω | 8 Dec 2026 | `prec.logeion_parse` (person_parses) |
 | ἐπειδάν | ἐπεί | Logeion's parse | 8 Dec 2026 | `prec.logeion_parse` (person_parses) |
 | ἔσοδος | εἴσοδος | Logeion's parse | 7 Dec 2026 | `prec.logeion_parse` (person_parses) |
