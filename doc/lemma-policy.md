@@ -189,6 +189,10 @@ pointer depends on what kind of pointer it is.
   Λευεί, Βενιαμείν, Ἐλιακείμ ... (27 names, `ind.nt_names_ei.*`, `ind.daueid`). The ι spellings
   (Δαυίδ, Πιλᾶτος, Βενιαμίν) are surface forms of the ει headword in the lookup table. There is
   no spelling-lenient matching (ει = ι) anywhere in the lemmatizer.
+  The rule covers proper names only: the -ίτης nouns (Ἰσραηλίτης, Λευίτης, Νινευίτης,
+  Ἱεροσολυμίτης) and Χερουβίμ keep their current lemma; Λευεί and Λευείς stay two lemmas, as in
+  the gold; Ἠλείας keeps the gold's smooth breathing (8 Dec 2026). With this ruling the tables
+  are considered done.
 * **Names are matched exactly**: a name is never respelled by accent, breathing or diaeresis
   alone; only an ending changed by declension may move the accent (see
   [lemmatizer.md](lemmatizer.md)).
