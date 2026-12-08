@@ -28,6 +28,7 @@ the last column) and is applied to the tables and the gold standard.
 | θνῄσκω | ἀποθνῄσκω | two different headwords | 8 Dec 2026 | `ind.thnesko` |
 | δούλη | δοῦλος | own entry in Bailly | 8 Dec 2026 | `ind.doule` |
 | βράχος | βάτραχος, βραχύς | "shallows", Bailly's headword (Hdt. 4.179) | 8 Dec 2026 | `ind.brachos` |
+| συβαρίζω | συβριάζω | "live like a Sybarite", Bailly's headword | 8 Dec 2026 | `ind.sybarizo` |
 | μήτι | μήτις | adverb rule (the rule alone misses it: LSJ's μήτις entry reads as an adverb entry) | 8 Dec 2026 | `ind.meti` |
 | πιπράσκω | πέρνημι | | 8 Dec 2026 | `ind.pipraskō` |
 | ἐπιλανθάνω | ἐπιλήθω | | 8 Dec 2026 | `ind.epilanthanō` |
