@@ -135,6 +135,15 @@ Bailly, and are not part of the noun's or pronoun's inflection.
 * **Substantivized adjectives with an entry of their own are split by part of speech**
   (`pos.hieron`, `pos.substantivized`): ἱερόν as a noun → ἱερόν, as an adjective → ἱερός;
   likewise πλατεῖα / πλατύς, πρωΐα / πρώϊος.
+* **Comparatives and superlatives go under their positive** (`degree.positive`, 8 Dec 2026),
+  as the PROIEL gold files them, even where LSJ gives them a full entry: ἀμείνων, ἄριστος,
+  βελτίων → ἀγαθός; πλείων, πλεῖστος → πολύς; κρείσσων, κράτιστος → κρατύς; ἐλάσσων,
+  ἐλάχιστος → ἐλαχύς; χείρων → κακός; adverbial ones too (προσωτέρω → πρόσω, ἄγχιστα → ἄγχι).
+  The positive is the one LSJ names ("Comp. of X", "irreg. Sup. of X"). They keep their own
+  lemma when LSJ derives them as adjectives of their own ("Comp. Adj. from ἄνω": ἀνώτερος;
+  πρότερος), names two positives (μείων "of ὀλίγος or μικρός"), or has no positive in use
+  (ὕστερος, ὕψιστος); ἥσσων stays, as in the gold; μᾶλλον and μάλιστα keep their own lemma
+  (function words).
 * **Diminutives listed as headwords keep their own lemma** (`xref.diminutive`): δελτίον, not
   δέλτος.
 
@@ -170,6 +179,10 @@ pointer depends on what kind of pointer it is.
   (`names.ethnonym_dictionary`): Βρίγες, Λοκροί, since the singular is often unattested.
   A plural name whose dictionary entry is a pointer to the singular entry that lists it as its
   plural goes under the singular (`xref.names_plural`: Γέται → Γέτης).
+  Where LSJ has a plural ethnic entry, the singular goes under it too (8 Dec 2026: Ἴων →
+  Ἴωνες, Παίων → Παίονες; Σαδδουκαῖος → Σαδδουκαῖοι).
+* **NT names with no dictionary entry follow the gold** (8 Dec 2026): Δαυίδ, Ἠσαΐας, Ἰσκαριώθ;
+  Ἱερουσαλήμ and Μαριάμ are merged into Ἱεροσόλυμα and Μαρία.
 * **A name follows a cross-reference only to another name** (`xref.names`): Σκαιαί stays,
   although Bailly points to σκαιός.
 * **Places**: a place known to Pleiades keeps its name even where Bailly points to the
