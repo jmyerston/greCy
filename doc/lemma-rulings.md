@@ -28,6 +28,7 @@ the last column) and is applied to the tables and the gold standard.
 | θνῄσκω | ἀποθνῄσκω | two different headwords | 8 Dec 2026 | `ind.thnesko` |
 | δούλη | δοῦλος | own entry in Bailly | 8 Dec 2026 | `ind.doule` |
 | συβαρίζω | συβριάζω | "live like a Sybarite", Bailly's headword | 8 Dec 2026 | `ind.sybarizo` |
+| σίκα | σίκη | Laconian "pig" (LSJ, Hsch.), not σῖκα = σίκη "dagger" (LSJ: dat. pl. σίκαις); σῖκα, σίκαις, σίκῃσι go under σίκη | 8 Dec 2026 | `ind.sika` |
 | μήτι | μήτις | adverb rule (the rule alone misses it: LSJ's μήτις entry reads as an adverb entry) | 8 Dec 2026 | `ind.meti` |
 | πιπράσκω | πέρνημι | | 8 Dec 2026 | `ind.pipraskō` |
 | ἐπιλανθάνω | ἐπιλήθω | | 8 Dec 2026 | `ind.epilanthanō` |
