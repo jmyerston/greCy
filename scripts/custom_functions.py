@@ -48,7 +48,7 @@ from spacy.util import registry
 # ---------------------------------------------------------------------------------------------
 GRC_LOOKUPS_DIR = _Path(__file__).resolve().parent.parent / "data" / "lookup_normalization"
 GRC_TABLES = ["lemma_lookup", "lemma_index", "lemma_exc", "lemma_rules", "lemma_rules_groups",
-              "lexeme_norm"]
+              "lemma_redirect", "lexeme_norm"]
 registry.lookups.register("grc", func={t: str(GRC_LOOKUPS_DIR / f"grc_{t}.json") for t in GRC_TABLES})
 
 _APOS = chr(0x2BC)
@@ -531,7 +531,7 @@ class AncientGreekLemmatizer(Lemmatizer):
     @classmethod
     def get_lookups_config(cls, mode: str):
         if mode == "rule":
-            return (_RULE_TABLES, [])
+            return (_RULE_TABLES, ["lemma_redirect"])
         return super().get_lookups_config(mode)
 
     def _reset(self):
@@ -567,8 +567,19 @@ class AncientGreekLemmatizer(Lemmatizer):
                 lemma = new
         if token.pos_ == "PROPN" and text[:1].isupper():
             lemma = self.names.lemmatize(token, lemma)
+        lemma = self.redirect(lemma)
         self.cache[cache_key] = [lemma]
         return [lemma]
+
+    def redirect(self, lemma: str) -> str:
+        """The lemma greCy-tools' rule file decides for a lemma that Morpheus, the name rules or a
+        table lemma outside the policy produced (lemma_redirect, built by
+        scripts/lemma_lookup/build_lemma_redirect.py: νέα -> ναῦς, Ἱερουσαλήμ -> Ἱεροσόλυμα,
+        Δαυείδ -> Δαυίδ, ἀμείνων -> ἀγαθός); a grave accent becomes acute (never in a lemma)."""
+        if _GRAVE in _ud.normalize("NFD", lemma):
+            lemma = _ud.normalize("NFC", _ud.normalize("NFD", lemma).replace(_GRAVE, _ACUTE))
+        red = self.lookups.get_table("lemma_redirect", {}) if self.lookups.has_table("lemma_redirect") else {}
+        return red.get(lemma, lemma)
 
     def initialize(self, get_examples=None, *, nlp=None, lookups=None):
         """Load the tables (from the "grc" lookups when ``lookups`` is None, as spaCy does) and

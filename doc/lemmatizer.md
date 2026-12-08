@@ -35,6 +35,12 @@ For each token the lemmatizer does the following, in this order.
    lemmas Morpheus writes in Latin letters (it has about 150 English or Latin lemmas, e.g.
    "Flavius") are rejected, so the lookup lemma stands.
 4. **Proper names** (capitalised PROPN tokens only). See below.
+5. **Redirect** (`lemma_redirect`, optional table). The lemma from steps 2 to 4 is passed
+   through the lemma decisions of greCy-tools' rule file, so a lemma that Morpheus or the name
+   rules produce for a form missing from the table ends where the tables would have put it
+   (νέα → ναῦς, Ἱερουσαλήμ → Ἱεροσόλυμα, Δαυείδ → Δαυίδ, ἀμείνων → ἀγαθός). A grave accent in
+   the lemma becomes acute. Lemmata of the lookup table are never redirected, and step 1's
+   exceptions are final. The table is built by `scripts/lemma_lookup/build_lemma_redirect.py`.
 
 Mode `lookup` is spaCy's plain lookup lemmatizer on `lemma_lookup` alone.
 
