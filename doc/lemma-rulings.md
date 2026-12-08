@@ -26,6 +26,7 @@ the last column) and is applied to the tables and the gold standard.
 | κλάω | κλαίω | κλάω "break" stays; κλάω "weep" goes under κλαίω, told apart by form (κλαυ-) or sense, never wholesale | 8 Dec 2026 | `ind.klao` |
 | ἔργω | ἔργον | the verb "shut in" (= εἴργω), not the noun | 8 Dec 2026 | `ind.ergo` |
 | θνῄσκω | ἀποθνῄσκω | two different headwords | 8 Dec 2026 | `ind.thnesko` |
+| δούλη | δοῦλος | own entry in Bailly | 8 Dec 2026 | `ind.doule` |
 | πιπράσκω | πέρνημι | | 8 Dec 2026 | `ind.pipraskō` |
 | ἐπιλανθάνω | ἐπιλήθω | | 8 Dec 2026 | `ind.epilanthanō` |
 | δεκατέσσαρες | δέκα | | 8 Dec 2026 | `ind.dekatessares` |
@@ -55,8 +56,8 @@ the last column) and is applied to the tables and the gold standard.
 | ἔσοδος | εἴσοδος | Logeion's parse | 7 Dec 2026 | `prec.logeion_parse` (person_parses) |
 | σέβω | σέβομαι | Logeion's parse and LSJ's headword (Bailly has σέβω) | 8 Dec 2026 | `prec.logeion_parse` |
 
-πάντοτε was first recorded under πᾶς (Logeion's parse, read on 8 Dec 2026); the later decision
-on adverbs of the same day (`adv.nominal`) keeps it as its own lemma.
+Superseded on 8 Dec 2026 by the adverb rule (`adv.nominal`): πάντοτε (first recorded under πᾶς,
+Logeion's parse), μήτι (was → μήτις) and δημοσίᾳ (was → δημόσιος) keep their own lemma.
 
 ## Split by part of speech
 
@@ -65,4 +66,4 @@ on adverbs of the same day (`adv.nominal`) keeps it as its own lemma.
 | ἱερόν | NOUN → ἱερόν; ADJ → ἱερός | 7 Dec 2026 | `pos.hieron` | `noun`, `adj` (40 forms each) |
 | πλατεῖα, πρωΐα ... | NOUN → own lemma; ADJ → the adjective (πλατύς, πρώϊος) | 7 Dec 2026 | `pos.substantivized` | `noun`, `adj` |
 | αὐτοῦ | ADV → αὐτοῦ; PRON, DET, ADJ → αὐτός | 8 Dec 2026 | `pos.autou` | `adv` |
-| τῇ, ἄλλῃ, ἀκμήν, ἀρχήν | ADV → the adverb; otherwise ὁ, ἄλλος, ἀκμή, ἀρχή | 8 Dec 2026 | `adv.nominal` | `adv` |
+| τῇ, ἄλλῃ, ἀκμήν, ἀρχήν, δημοσίᾳ, μήτι | ADV → the adverb; otherwise ὁ, ἄλλος, ἀκμή, ἀρχή, δημόσιος, μήτις | 8 Dec 2026 | `adv.nominal` | `adv` |
