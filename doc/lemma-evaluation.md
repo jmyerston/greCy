@@ -81,6 +81,11 @@ Herodotus **97.80** (unseen forms 95.61), New Testament **99.00** (95.91), Matth
 99.39, Luke 99.23, John 99.71, Acts 99.02, Revelation 99.23 → 99.26, Paul 99.18; all units per
 token 98.74 (unseen 95.64).
 
+With ὁ / ὅς / ἕ told apart by the tagger's features (greCy f70010b): Herodotus **98.17**, New
+Testament **99.04**, Matthew 99.42, Mark 99.41, Luke 99.32, John 99.72, Acts 99.04, Revelation
+99.33, Paul 99.20; all units per token 98.88 (unseen forms 95.65). DET 99.86 / PRON 97.93 in
+Herodotus, 99.97 / 99.67 in the New Testament.
+
 Proper nouns are the weakest class (Herodotus 92.4, New Testament 86.6). Many remaining errors
 are disagreements between the converted gold and the tables rather than lemmatizer mistakes
 (e.g. Ἴωνες vs Ἴων, Ἱερουσαλήμ vs Ἱεροσόλυμα, Πειλᾶτος vs Πιλᾶτος); see
