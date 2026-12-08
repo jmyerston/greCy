@@ -236,6 +236,9 @@ class NameRules:
 # treebank's conventions. Tables are learned from the gold training docs in initialize().
 # ---------------------------------------------------------------------------------------------
 _DIGITS = _re.compile(r"\d+$")
+# Morpheus lemmas written in Latin letters (Flavius -> "Fλαϝιυς", Nepos -> "Nεπος": ~151 English/Latin
+# lemmas in its lemma list) are rejected, so the next step or the form handles the token (Dec 8)
+_LATIN = _re.compile(r"[A-Za-z\u00C0-\u024F]")
 # Morpheus analysis field -> UD attributes whose joint value it is compared with
 _GROUPS = {
     "pos": ("UPOS", "VerbForm"),
@@ -330,6 +333,8 @@ class MorpheusModel:
 
     def normalize(self, raw: str, fallback: str = "") -> str | None:
         lemma = _DIGITS.sub("", _ud.normalize("NFC", raw))
+        if _LATIN.search(lemma):
+            return None
         if lemma.endswith("-πλ"):
             lemma = lemma[:-3]
         if "-" in lemma:
