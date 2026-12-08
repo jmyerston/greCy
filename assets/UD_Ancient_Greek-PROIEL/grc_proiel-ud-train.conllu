@@ -132398,13 +132398,13 @@
 15	,	,	PUNCT	Z	_	16	punct	_	Ref=LUKE_3.23
 16	Ἰωσὴφ	Ἰωσήφ	PROPN	Ne	_	11	nmod	_	Ref=LUKE_3.23
 17	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	18	det	_	Ref=LUKE_3.23
-18	Ἡλεὶ	Ἡλεί	PROPN	Ne	_	16	nmod	_	Ref=LUKE_3.23
+18	Ἡλεὶ	Ἡλί	PROPN	Ne	_	16	nmod	_	Ref=LUKE_3.23|ProielLemma=Ἡλεί
 19	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	20	det	_	Ref=LUKE_3.24
 20	Μαθθὰθ	Μαθθάθ	PROPN	Ne	_	18	nmod	_	Ref=LUKE_3.24
 21	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	22	det	_	Ref=LUKE_3.24
 22	Λευεὶ	Λευί	PROPN	Ne	_	20	nmod	_	Ref=LUKE_3.24
 23	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	24	det	_	Ref=LUKE_3.24
-24	Μελχεὶ	Μελχεί	PROPN	Ne	_	22	nmod	_	Ref=LUKE_3.24
+24	Μελχεὶ	Μελχί	PROPN	Ne	_	22	nmod	_	Ref=LUKE_3.24|ProielLemma=Μελχεί
 25	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	26	det	_	Ref=LUKE_3.24
 26	Ἰανναὶ	Ἰανναί	PROPN	Ne	_	24	nmod	_	Ref=LUKE_3.24
 27	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	28	det	_	Ref=LUKE_3.24
@@ -132416,7 +132416,7 @@
 33	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	34	det	_	Ref=LUKE_3.25
 34	Ναοὺμ	Ναοῦμ	PROPN	Ne	_	32	nmod	_	Ref=LUKE_3.25|ProielLemma=Ναούμ
 35	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	36	det	_	Ref=LUKE_3.25
-36	Ἐσλεὶ	Ἐσλεί	PROPN	Ne	_	34	nmod	_	Ref=LUKE_3.25
+36	Ἐσλεὶ	Ἐσλί	PROPN	Ne	_	34	nmod	_	Ref=LUKE_3.25|ProielLemma=Ἐσλεί
 37	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	38	det	_	Ref=LUKE_3.25
 38	Ναγγαὶ	Ναγγαί	PROPN	Ne	_	36	nmod	_	Ref=LUKE_3.25
 39	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	40	det	_	Ref=LUKE_3.26
@@ -132424,7 +132424,7 @@
 41	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	42	det	_	Ref=LUKE_3.26
 42	Ματταθίου	Ματταθίας	PROPN	Ne	Case=Gen|Gender=Masc|Number=Sing	40	nmod	_	Ref=LUKE_3.26
 43	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	44	det	_	Ref=LUKE_3.26
-44	Σεμεεὶν	Σεμεείν	PROPN	Ne	_	42	nmod	_	Ref=LUKE_3.26
+44	Σεμεεὶν	Σεμεΐν	PROPN	Ne	_	42	nmod	_	Ref=LUKE_3.26|ProielLemma=Σεμεείν
 45	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	46	det	_	Ref=LUKE_3.26
 46	Ἰωσὴχ	Ἰωσήχ	PROPN	Ne	_	44	nmod	_	Ref=LUKE_3.26
 47	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	48	det	_	Ref=LUKE_3.26
@@ -132438,11 +132438,11 @@
 55	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	56	det	_	Ref=LUKE_3.27
 56	Σαλαθιὴλ	Σαλαθιήλ	PROPN	Ne	_	54	nmod	_	Ref=LUKE_3.27
 57	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	58	det	_	Ref=LUKE_3.27
-58	Νηρεὶ	Νηρεί	PROPN	Ne	_	56	nmod	_	Ref=LUKE_3.27
+58	Νηρεὶ	Νηρί	PROPN	Ne	_	56	nmod	_	Ref=LUKE_3.27|ProielLemma=Νηρεί
 59	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	60	det	_	Ref=LUKE_3.28
-60	Μελχεὶ	Μελχεί	PROPN	Ne	_	58	nmod	_	Ref=LUKE_3.28
+60	Μελχεὶ	Μελχί	PROPN	Ne	_	58	nmod	_	Ref=LUKE_3.28|ProielLemma=Μελχεί
 61	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	62	det	_	Ref=LUKE_3.28
-62	Ἀδδεὶ	Ἀδδεί	PROPN	Ne	_	60	nmod	_	Ref=LUKE_3.28
+62	Ἀδδεὶ	Ἀδδί	PROPN	Ne	_	60	nmod	_	Ref=LUKE_3.28|ProielLemma=Ἀδδεί
 63	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	64	det	_	Ref=LUKE_3.28
 64	Κωσὰμ	Κωσάμ	PROPN	Ne	_	62	nmod	_	Ref=LUKE_3.28
 65	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	66	det	_	Ref=LUKE_3.28
@@ -132454,7 +132454,7 @@
 71	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	72	det	_	Ref=LUKE_3.29
 72	Ἐλιέζερ	Ἐλιέζερ	PROPN	Ne	_	70	nmod	_	Ref=LUKE_3.29
 73	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	74	det	_	Ref=LUKE_3.29
-74	Ἰωρεὶμ	Ἰωρείμ	PROPN	Ne	_	72	nmod	_	Ref=LUKE_3.29
+74	Ἰωρεὶμ	Ἰωρίμ	PROPN	Ne	_	72	nmod	_	Ref=LUKE_3.29|ProielLemma=Ἰωρείμ
 75	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	76	det	_	Ref=LUKE_3.29
 76	Μαθθὰθ	Μαθθάθ	PROPN	Ne	_	74	nmod	_	Ref=LUKE_3.29
 77	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	78	det	_	Ref=LUKE_3.29
@@ -132468,7 +132468,7 @@
 85	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	86	det	_	Ref=LUKE_3.30
 86	Ἰωνὰμ	Ἰωνάμ	PROPN	Ne	_	84	nmod	_	Ref=LUKE_3.30
 87	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	88	det	_	Ref=LUKE_3.30
-88	Ἐλιακεὶμ	Ἐλιακείμ	PROPN	Ne	_	86	nmod	_	Ref=LUKE_3.30
+88	Ἐλιακεὶμ	Ἐλιακίμ	PROPN	Ne	_	86	nmod	_	Ref=LUKE_3.30|ProielLemma=Ἐλιακείμ
 89	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	90	det	_	Ref=LUKE_3.31
 90	Μελεὰ	Μελεά	PROPN	Ne	_	88	nmod	_	Ref=LUKE_3.31
 91	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	92	det	_	Ref=LUKE_3.31
@@ -132492,9 +132492,9 @@
 109	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	110	det	_	Ref=LUKE_3.33
 110	Ἀμιναδὰβ	Ἀμιναδάβ	PROPN	Ne	_	108	nmod	_	Ref=LUKE_3.33
 111	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	112	det	_	Ref=LUKE_3.33
-112	Ἀδμεὶν	Ἀδμείν	PROPN	Ne	_	110	nmod	_	Ref=LUKE_3.33
+112	Ἀδμεὶν	Ἀδμίν	PROPN	Ne	_	110	nmod	_	Ref=LUKE_3.33|ProielLemma=Ἀδμείν
 113	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	114	det	_	Ref=LUKE_3.33
-114	Ἀρνεὶ	Ἀρνεί	PROPN	Ne	_	112	nmod	_	Ref=LUKE_3.33
+114	Ἀρνεὶ	Ἀρνί	PROPN	Ne	_	112	nmod	_	Ref=LUKE_3.33|ProielLemma=Ἀρνεί
 115	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	116	det	_	Ref=LUKE_3.33
 116	Ἐσρὼμ	Ἑσρώμ	PROPN	Ne	_	114	nmod	_	Ref=LUKE_3.33
 117	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	118	det	_	Ref=LUKE_3.33
@@ -155041,7 +155041,7 @@
 7	Αἰνὼν	Αἰνών	PROPN	Ne	_	5	obl	_	Ref=JOHN_3.23
 8	ἐγγὺς	ἐγγύς	ADV	Df	Degree=Pos	7	appos	_	Ref=JOHN_3.23
 9	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	10	det	_	Ref=JOHN_3.23
-10	Σαλείμ	Σαλείμ	PROPN	Ne	_	8	iobj	_	Ref=JOHN_3.23|SpaceAfter=No
+10	Σαλείμ	Σαλίμ	PROPN	Ne	_	8	iobj	_	Ref=JOHN_3.23|SpaceAfter=No|ProielLemma=Σαλείμ
 11	,	,	PUNCT	Z	_	15	punct	_	Ref=JOHN_3.23
 12	ὅτι	ὅτι	SCONJ	G-	_	15	mark	_	Ref=JOHN_3.23
 13	ὕδατα	ὕδωρ	NOUN	Nb	Case=Nom|Gender=Neut|Number=Plur	15	nsubj	_	Ref=JOHN_3.23
@@ -177448,7 +177448,7 @@
 16	ἄνδρα	ἀνήρ	NOUN	Nb	Case=Acc|Gender=Masc|Number=Sing	12	appos	_	Ref=ACTS_13.21
 17	ἐκ	ἐκ	ADP	R-	_	18	case	_	Ref=ACTS_13.21
 18	φυλῆς	φυλή	NOUN	Nb	Case=Gen|Gender=Fem|Number=Sing	16	nmod	_	Ref=ACTS_13.21
-19	Βενιαμείν	Βενιαμείν	PROPN	Ne	_	18	nmod	_	Ref=ACTS_13.21|SpaceAfter=No
+19	Βενιαμείν	Βενιαμίν	PROPN	Ne	_	18	nmod	_	Ref=ACTS_13.21|SpaceAfter=No|ProielLemma=Βενιαμείν
 20	,	,	PUNCT	Z	_	21	punct	_	Ref=ACTS_13.21
 21	ἔτη	ἔτος	NOUN	Nb	Case=Acc|Gender=Neut|Number=Plur	7	obl	_	Ref=ACTS_13.21
 22	τεσσεράκοντα	τεσσαράκοντα	NUM	Ma	_	21	nummod	_	Ref=ACTS_13.21|SpaceAfter=No|ProielLemma=τεσσεράκοντα
@@ -195266,7 +195266,7 @@
 9	Ἀβραάμ	Ἀβραάμ	PROPN	Ne	_	8	nmod	_	Ref=ROM_11.1|SpaceAfter=No
 10	,	,	PUNCT	Z	_	11	punct	_	Ref=ROM_11.1
 11	φυλῆς	φυλή	NOUN	Nb	Case=Gen|Gender=Fem|Number=Sing	4	appos	_	Ref=ROM_11.1
-12	Βενιαμείν	Βενιαμείν	PROPN	Ne	_	11	nmod	_	Ref=ROM_11.1|SpaceAfter=No
+12	Βενιαμείν	Βενιαμίν	PROPN	Ne	_	11	nmod	_	Ref=ROM_11.1|SpaceAfter=No|ProielLemma=Βενιαμείν
 13	.	.	PUNCT	Z	_	4	punct	_	Ref=ROM_11.1
 
 # sent_id = 26346
@@ -234832,7 +234832,7 @@
 6	διὰ	διά	ADP	R-	_	7	case	_	Ref=HEB_7.9
 7	Ἀβραὰμ	Ἀβραάμ	PROPN	Ne	_	13	obl	_	Ref=HEB_7.9
 8	καὶ	καί	ADV	Df	_	9	advmod	_	LId=1|Ref=HEB_7.9
-9	Λευεὶς	Λευείς	PROPN	Ne	_	13	nsubj:pass	_	Ref=HEB_7.9
+9	Λευεὶς	Λευί	PROPN	Ne	_	13	nsubj:pass	_	Ref=HEB_7.9|ProielLemma=Λευείς
 10	ὁ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	12	det	_	Ref=HEB_7.9
 11	δεκάτας	δέκατος	NUM	Ma	Case=Acc|Gender=Fem|Number=Plur	12	obj	_	Ref=HEB_7.9
 12	λαμβάνων	λαμβάνω	VERB	V-	Case=Nom|Gender=Masc|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Act	9	appos	_	Ref=HEB_7.9
@@ -242577,7 +242577,7 @@
 67	,	,	PUNCT	Z	_	73	punct	_	Ref=REV_7.8
 68	ἐκ	ἐκ	ADP	R-	_	69	case	_	Ref=REV_7.8
 69	φυλῆς	φυλή	NOUN	Nb	Case=Gen|Gender=Fem|Number=Sing	72	nmod	_	Ref=REV_7.8
-70	Βενιαμεὶν	Βενιαμείν	PROPN	Ne	_	69	nmod	_	Ref=REV_7.8
+70	Βενιαμεὶν	Βενιαμίν	PROPN	Ne	_	69	nmod	_	Ref=REV_7.8|ProielLemma=Βενιαμείν
 71	δώδεκα	δώδεκα	NUM	Ma	_	72	nummod	_	Ref=REV_7.8
 72	χιλιάδες	χιλιάς	NOUN	Nb	Case=Nom|Gender=Fem|Number=Plur	73	nsubj:pass	_	Ref=REV_7.8
 73	ἐσφραγισμένοι	σφραγίζω	VERB	V-	Aspect=Perf|Case=Nom|Gender=Masc|Number=Plur|Tense=Past|VerbForm=Part|Voice=Pass	6	conj	_	Ref=REV_7.8|SpaceAfter=No

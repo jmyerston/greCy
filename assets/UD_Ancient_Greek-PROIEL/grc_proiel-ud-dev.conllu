@@ -17615,7 +17615,7 @@
 23	ἐν	ἐν	ADP	R-	_	25	case	_	Ref=REV_2.13
 24	ταῖς	ὁ	DET	S-	Case=Dat|Definite=Def|Gender=Fem|Number=Plur|PronType=Dem	25	det	_	Ref=REV_2.13
 25	ἡμέραις	ἡμέρα	NOUN	Nb	Case=Dat|Gender=Fem|Number=Plur	19	obl	_	Ref=REV_2.13
-26	Ἀντείπας	Ἀντείπας	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	25	nmod	_	Ref=REV_2.13
+26	Ἀντείπας	Ἀντίπας	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	25	nmod	_	Ref=REV_2.13|ProielLemma=Ἀντείπας
 27	ὁ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	28	det	_	Ref=REV_2.13
 28	μάρτυς	μάρτυς	NOUN	Nb	Case=Nom|Gender=Masc|Number=Sing	26	appos	_	Ref=REV_2.13
 29	μου	ἐγώ	PRON	Pp	Case=Gen|Gender=Masc|Number=Sing|Person=1|PronType=Prs	28	det	_	Ref=REV_2.13
