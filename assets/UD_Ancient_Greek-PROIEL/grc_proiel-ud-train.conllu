@@ -250286,7 +250286,7 @@
 3	ἄλφα	ἄλφα	NOUN	Nb	_	0	root	_	Ref=REV_21.6
 4	καὶ	καί	CCONJ	C-	_	3	cc	_	Ref=REV_21.6
 5	τὸ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	6	det	_	Ref=REV_21.6
-6	ω	ω	NOUN	Nb	_	3	conj	_	Ref=REV_21.6|SpaceAfter=No
+6	ω	Ω	NOUN	Nb	_	3	conj	_	Ref=REV_21.6|SpaceAfter=No|ProielLemma=ω
 7	,	,	PUNCT	Z	_	9	punct	_	Ref=REV_21.6
 8	ἡ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Fem|Number=Sing|PronType=Dem	9	det	_	Ref=REV_21.6
 9	ἀρχὴ	ἀρχή	NOUN	Nb	Case=Nom|Gender=Fem|Number=Sing	3	conj	_	Ref=REV_21.6
@@ -251256,7 +251256,7 @@
 3	ἄλφα	ἄλφα	NOUN	Nb	_	0	root	_	Ref=REV_22.13
 4	καὶ	καί	CCONJ	C-	_	3	cc	_	Ref=REV_22.13
 5	τὸ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	6	det	_	Ref=REV_22.13
-6	ω	ω	NOUN	Nb	_	3	conj	_	Ref=REV_22.13|SpaceAfter=No
+6	ω	Ω	NOUN	Nb	_	3	conj	_	Ref=REV_22.13|SpaceAfter=No|ProielLemma=ω
 7	,	,	PUNCT	Z	_	9	punct	_	Ref=REV_22.13
 8	ὁ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	9	det	_	Ref=REV_22.13
 9	πρῶτος	πρῶτος	ADJ	Mo	Case=Nom|Gender=Masc|Number=Sing	3	conj	_	Ref=REV_22.13

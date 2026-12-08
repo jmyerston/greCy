@@ -175,7 +175,14 @@ pointer depends on what kind of pointer it is.
 * **Places**: a place known to Pleiades keeps its name even where Bailly points to the
   ethnic adjective (`xref.names_place`: Βισαλτία stays).
 
-## 9. Individual decisions
+## 9. Letters
+
+A single letter, in either case, is lemmatized under the capital, as LSJ and Bailly head their
+letter entries ("Α, α, ἄλφα, τό, indecl."; "Ξ, ξ, ξεῖ"): ξ and Ξ → Ξ, ω → Ω (`letters.capital`,
+8 Dec 2026). The names of the letters (ἄλφα, βῆτα, ξεῖ) are words with their own entries and
+keep their own lemmas. Numerals written with a letter (αʹ, α̅) are not covered by this rule.
+
+## 10. Individual decisions
 
 Words decided one by one, without a general rule, are listed in
 [lemma-rulings.md](lemma-rulings.md).

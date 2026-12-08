@@ -16867,7 +16867,7 @@
 4	ἄλφα	ἄλφα	NOUN	Nb	_	0	root	_	Ref=REV_1.8
 5	καὶ	καί	CCONJ	C-	_	4	cc	_	Ref=REV_1.8
 6	τὸ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	7	det	_	Ref=REV_1.8
-7	ω	ω	NOUN	Nb	_	4	conj	_	Ref=REV_1.8|SpaceAfter=No
+7	ω	Ω	NOUN	Nb	_	4	conj	_	Ref=REV_1.8|SpaceAfter=No|ProielLemma=ω
 8	,	,	PUNCT	Z	_	9	punct	_	Ref=REV_1.8
 9	λέγει	λέγω	VERB	V-	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	parataxis	_	Ref=REV_1.8
 10	κύριος	κύριος	NOUN	Nb	Case=Nom|Gender=Masc|Number=Sing	9	nsubj	_	Ref=REV_1.8
