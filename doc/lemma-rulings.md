@@ -55,6 +55,7 @@ the last column) and is applied to the tables and the gold standard.
 | ἐπειδάν | ἐπεί | Logeion's parse | 8 Dec 2026 | `prec.logeion_parse` (person_parses) |
 | ἔσοδος | εἴσοδος | Logeion's parse | 7 Dec 2026 | `prec.logeion_parse` (person_parses) |
 | σέβω | σέβομαι | Logeion's parse and LSJ's headword (Bailly has σέβω) | 8 Dec 2026 | `prec.logeion_parse` |
+| βίβλος | βύβλος | Logeion's parse; LSJ's headword | 8 Dec 2026 | `prec.logeion_parse` |
 
 Superseded on 8 Dec 2026 by the adverb rule (`adv.nominal`): πάντοτε (first recorded under πᾶς,
 Logeion's parse), μήτι (was → μήτις) and δημοσίᾳ (was → δημόσιος) keep their own lemma.
