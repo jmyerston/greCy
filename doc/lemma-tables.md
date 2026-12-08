@@ -42,6 +42,7 @@ converted gold at once, and can be run again without harm:
 | `apply_function_word_rulings.py` | Function words following Logeion's parse (ἐπειδή → ἐπεί ...) |
 | `apply_supp_compounds.py` | Compound suppletive aorists under the compound present (προεῖδον → προοράω) |
 | `apply_place_ethnic_fixes.py` | Ethnics and adjectives that had been filed under place names |
+| `apply_validator_remaps.py` | Every lemma the rule file decides differently (`validator_remaps_dec8.tsv`: lemma, new lemma, deciding rule), after all review questions were ruled on 8 Dec 2026 |
 
 Because a form can have only one lemma here, a form whose lemma depends on the part of speech
 (ἀρχήν the noun vs ἀρχήν the adverb) keeps the more common lemma in this table, and the other

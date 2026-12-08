@@ -80,7 +80,7 @@
 17	καὶ	καί	CCONJ	C-	_	14	cc	_	Ref=1.10.2
 18	ἡ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Fem|Number=Sing|PronType=Dem	19	det	_	Ref=1.10.2
 19	γυνὴ	γυνή	NOUN	Nb	Case=Nom|Gender=Fem|Number=Sing	20	nsubj	_	Ref=1.10.2
-20	ἐπορᾷ	ἐποράω	VERB	V-	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	14	conj	_	Ref=1.10.2
+20	ἐπορᾷ	ἐφοράω	VERB	V-	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	14	conj	_	Ref=1.10.2|ProielLemma=ἐποράω
 21	μιν	μιν	PRON	Pp	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	20	obj	_	Ref=1.10.2
 22	ἐξιόντα	ἐξέρχομαι	VERB	V-	Case=Acc|Gender=Masc|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Act	20	xcomp	_	LId=2|Ref=1.10.2|SpaceAfter=No|ProielLemma=ἔξειμι
 23	.	.	PUNCT	Z	_	14	punct	_	Ref=1.10.2
@@ -811,7 +811,7 @@
 11	Μίλητον	Μίλητος	PROPN	Ne	Case=Acc|Gender=Fem|Number=Sing	1	obl	_	Ref=1.15.1
 12	καὶ	καί	CCONJ	C-	_	11	cc	_	Ref=1.15.1
 13	ἐς	εἰς	ADP	R-	_	14	case	_	Ref=1.15.1
-14	Σμύρνην	Σμύρνη	PROPN	Ne	Case=Acc|Gender=Fem|Number=Sing	11	conj	_	Ref=1.15.1|SpaceAfter=No|ProielLemma=Σμύρνα
+14	Σμύρνην	Σμύρνα	PROPN	Ne	Case=Acc|Gender=Fem|Number=Sing	11	conj	_	Ref=1.15.1|SpaceAfter=No
 15	,	,	PUNCT	Z	_	16	punct	_	Ref=1.15.1
 16	καὶ	καί	CCONJ	C-	_	1	cc	_	Ref=1.15.1
 17	Κολοφῶνος	Κολοφών	PROPN	Ne	Case=Gen|Gender=Masc|Number=Sing	19	nmod	_	Ref=1.15.1
@@ -935,7 +935,7 @@
 16	Ἀσίης	Ἀσία	PROPN	Ne	Case=Gen|Gender=Fem|Number=Sing	17	obl	_	Ref=1.16.2
 17	ἐξήλασε	ἐξελαύνω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	8	conj	_	Ref=1.16.2|SpaceAfter=No
 18	,	,	PUNCT	Z	_	19	punct	_	Ref=1.16.2
-19	Σμύρνην	Σμύρνη	PROPN	Ne	Case=Acc|Gender=Fem|Number=Sing	25	obj	_	Ref=1.16.2|ProielLemma=Σμύρνα
+19	Σμύρνην	Σμύρνα	PROPN	Ne	Case=Acc|Gender=Fem|Number=Sing	25	obj	_	Ref=1.16.2
 20	τε	τε	CCONJ	C-	_	8	cc	_	Ref=1.16.2
 21	τὴν	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Fem|Number=Sing|PronType=Dem	19	det	_	Ref=1.16.2
 22	ἀπὸ	ἀπό	ADP	R-	_	24	obl:agent	_	Ref=1.16.2
@@ -1073,7 +1073,7 @@
 2	δὲ	δέ	ADV	Df	_	16	discourse	_	Ref=1.17.2
 3	τὰ	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Neut|Number=Plur|PronType=Dem	5	det	_	Ref=1.17.2
 4	τε	τε	CCONJ	C-	_	5	cc	_	Ref=1.17.2
-5	δένδρεα	δένδρεον	NOUN	Nb	Case=Acc|Gender=Neut|Number=Plur	14	obj	_	Ref=1.17.2
+5	δένδρεα	δένδρον	NOUN	Nb	Case=Acc|Gender=Neut|Number=Plur	14	obj	_	Ref=1.17.2|ProielLemma=δένδρεον
 6	καὶ	καί	CCONJ	C-	_	5	cc	_	Ref=1.17.2
 7	τὸν	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	8	det	_	Ref=1.17.2
 8	καρπὸν	καρπός	NOUN	Nb	Case=Acc|Gender=Masc|Number=Sing	5	conj	_	Ref=1.17.2
@@ -1780,7 +1780,7 @@
 9	ἀσπαῖρόν	ἀσπαίρω	VERB	V-	Case=Acc|Gender=Neut|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Act	8	conj	_	Ref=1.111.3
 10	τε	τε	CCONJ	C-	_	8	cc	_	Ref=1.111.3
 11	καὶ	καί	CCONJ	C-	_	8	cc	_	Ref=1.111.3
-12	κραυγανόμενον	κραυγάνομαι	VERB	V-	Case=Acc|Gender=Masc,Neut|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Mid	8	conj	_	Ref=1.111.3|SpaceAfter=No
+12	κραυγανόμενον	κραγγάνομαι	VERB	V-	Case=Acc|Gender=Masc,Neut|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Mid	8	conj	_	Ref=1.111.3|SpaceAfter=No|ProielLemma=κραυγάνομαι
 13	,	,	PUNCT	Z	_	14	punct	_	Ref=1.111.3
 14	κεκοσμημένον	κοσμέω	VERB	V-	Aspect=Perf|Case=Acc|Gender=Neut|Number=Sing|Tense=Past|VerbForm=Part|Voice=Pass	6	advcl	_	Ref=1.111.3
 15	χρυσῷ	χρυσός	NOUN	Nb	Case=Dat|Gender=Masc|Number=Sing	14	obl	_	Ref=1.111.3
@@ -3738,7 +3738,7 @@
 47	μὲν	μέν	ADV	Df	_	46	discourse	_	Ref=5.35.3
 48	οὐδέν	οὐδείς	DET	Px	Case=Acc|Gender=Neut|Number=Sing	46	det	_	Ref=5.35.3|SpaceAfter=No
 49	,	,	PUNCT	Z	_	50	punct	_	Ref=5.35.3
-50	ἐπεὰν	ἐπειδάν	SCONJ	G-	_	52	mark	_	Ref=5.35.3
+50	ἐπεὰν	ἐπεί	SCONJ	G-	_	52	mark	_	Ref=5.35.3|ProielLemma=ἐπειδάν
 51	δὲ	δέ	ADV	Df	_	56	discourse	_	Ref=5.35.3
 52	ἀπίκηται	ἀφικνέομαι	VERB	V-	Aspect=Perf|Mood=Sub|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Mid	56	advcl	_	Ref=5.35.3
 53	ἐς	εἰς	ADP	R-	_	54	case	_	Ref=5.35.3
@@ -4068,7 +4068,7 @@
 9	δόλῳ	δόλος	NOUN	Nb	Case=Dat|Gender=Masc|Number=Sing	8	obl	_	Ref=5.37.1
 10	Ὀλίατον	Ὀλίατος	PROPN	Ne	Case=Acc|Gender=Masc|Number=Sing	8	obj	_	Ref=5.37.1
 11	Ἰβανώλλιος	Ἰβάνωλλις	PROPN	Ne	Case=Gen|Gender=Masc|Number=Sing	10	flat:name	_	Ref=5.37.1
-12	Μυλασσέα	Μυλασσεύς	NOUN	Nb	Case=Acc|Gender=Masc|Number=Sing	10	appos	_	Ref=5.37.1
+12	Μυλασσέα	Μυλασεύς	NOUN	Nb	Case=Acc|Gender=Masc|Number=Sing	10	appos	_	Ref=5.37.1|ProielLemma=Μυλασσεύς
 13	καὶ	καί	CCONJ	C-	_	10	cc	_	Ref=5.37.1
 14	Ἱστιαῖον	Ἱστιαῖος	PROPN	Ne	Case=Acc|Gender=Masc|Number=Sing	10	conj	_	Ref=5.37.1
 15	Τύμνεω	Τύμνης	PROPN	Ne	Case=Gen|Gender=Masc|Number=Sing	14	flat:name	_	Ref=5.37.1
@@ -4581,7 +4581,7 @@
 21	αὐτῶν	αὐτός	PRON	Pp	Case=Gen|Gender=Neut|Number=Plur|Person=3|PronType=Prs	20	nmod	_	Ref=5.111.3|SpaceAfter=No
 22	,	,	PUNCT	Z	_	23	punct	_	Ref=5.111.3
 23	καὶ	καί	CCONJ	C-	_	17	cc	_	Ref=5.111.3
-24	πάντως	πάντως	ADV	Df	_	28	advmod	_	Ref=5.111.3
+24	πάντως	πᾶς	ADV	Df	_	28	advmod	_	Ref=5.111.3|ProielLemma=πάντως
 25	τὸ	ὁ	PRON	Pr	Case=Acc|Gender=Neut|Number=Sing|PronType=Rel	28	obj	_	Ref=5.111.3
 26	ἂν	ἄν	ADV	Df	_	28	advmod	_	Ref=5.111.3
 27	σὺ	σύ	PRON	Pp	Case=Nom|Gender=Masc|Number=Sing|Person=2|PronType=Prs	28	nsubj	_	Ref=5.111.3
@@ -5797,7 +5797,7 @@
 # text = οὐδέν τι πάντως ταῦτα βασιλέος βουλευσαμένου ἐδειμάτου τοὺς Ἴωνας.
 1	οὐδέν	οὐδείς	ADJ	Px	Case=Acc|Gender=Neut|Number=Sing	6	obl	_	Ref=6.3.1
 2	τι	τις	DET	Px	Case=Acc|Gender=Neut|Number=Sing	1	det	_	Ref=6.3.1|ProielLemma=τίς
-3	πάντως	πάντως	ADV	Df	_	6	advmod	_	Ref=6.3.1
+3	πάντως	πᾶς	ADV	Df	_	6	advmod	_	Ref=6.3.1|ProielLemma=πάντως
 4	ταῦτα	οὗτος	ADJ	Pd	Case=Acc|Gender=Neut|Number=Plur	6	obj	_	Ref=6.3.1
 5	βασιλέος	βασιλεύς	NOUN	Nb	Case=Gen|Gender=Masc|Number=Sing	6	nsubj	_	Ref=6.3.1
 6	βουλευσαμένου	βουλεύω	VERB	V-	Aspect=Perf|Case=Gen|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Mid	7	advcl	_	Ref=6.3.1
@@ -6534,7 +6534,7 @@
 7	,	,	PUNCT	Z	_	13	punct	_	Ref=6.9.4
 8	οἳ	ὁ	PRON	Pp	Case=Nom|Gender=Masc|Number=Plur|Person=3|PronType=Prs	13	nsubj	_	Ref=6.9.4
 9	δὲ	δέ	ADV	Df	_	13	discourse	_	Ref=6.9.4
-10	πάντως	πάντως	ADV	Df	_	13	advmod	_	Ref=6.9.4
+10	πάντως	πᾶς	ADV	Df	_	13	advmod	_	Ref=6.9.4|ProielLemma=πάντως
 11	διὰ	διά	ADP	R-	_	12	case	_	Ref=6.9.4
 12	μάχης	μάχη	NOUN	Nb	Case=Gen|Gender=Fem|Number=Sing	13	obl	_	Ref=6.9.4
 13	ἐλεύσονται	ἔρχομαι	VERB	V-	Mood=Ind|Number=Plur|Person=3|Tense=Fut|VerbForm=Fin|Voice=Mid	6	conj	_	Ref=6.9.4|SpaceAfter=No
@@ -6710,7 +6710,7 @@
 6	ξίφος	ξίφος	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	3	conj	_	Ref=7.91.1
 7	εἶχον	ἔχω	VERB	V-	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	Ref=7.91.1|SpaceAfter=No
 8	,	,	PUNCT	Z	_	13	punct	_	Ref=7.91.1
-9	ἀγχοτάτω	ἀγχοτάτω	ADV	Df	Degree=Sup	13	advmod	_	Ref=7.91.1|ProielLemma=ἀγχοῦ
+9	ἀγχοτάτω	ἀγχοῦ	ADV	Df	Degree=Sup	13	advmod	_	Ref=7.91.1
 10	τῇσι	ὁ	DET	S-	Case=Dat|Definite=Def|Gender=Fem|Number=Plur|PronType=Dem	12	det	_	Ref=7.91.1
 11	Αἰγυπτίῃσι	Αἰγύπτιος	ADJ	A-	Case=Dat|Degree=Pos|Gender=Fem|Number=Plur	12	amod	_	Ref=7.91.1
 12	μαχαίρῃσι	μάχαιρα	NOUN	Nb	Case=Dat|Gender=Fem|Number=Plur	9	iobj	_	Ref=7.91.1
@@ -9843,7 +9843,7 @@
 10	πόλεων	πόλις	NOUN	Nb	Case=Gen|Gender=Fem|Number=Plur	8	nmod	_	Ref=LUKE_5.12|SpaceAfter=No
 11	,	,	PUNCT	Z	_	12	punct	_	Ref=LUKE_5.12
 12	καὶ	καί	CCONJ	C-	_	2	cc	_	Ref=LUKE_5.12
-13	ἰδοὺ	ἰδού	INTJ	I-	_	2	vocative	_	Ref=LUKE_5.12
+13	ἰδοὺ	ὁράω	INTJ	I-	_	2	vocative	_	Ref=LUKE_5.12|ProielLemma=ἰδού
 14	ἀνὴρ	ἀνήρ	NOUN	Nb	Case=Nom|Gender=Masc|Number=Sing	2	conj	_	Ref=LUKE_5.12
 15	πλήρης	πλήρης	ADJ	A-	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	14	amod	_	Ref=LUKE_5.12
 16	λέπρας	λέπρα	NOUN	Nb	Case=Gen|Gender=Fem|Number=Sing	15	iobj	_	Ref=LUKE_5.12|SpaceAfter=No
@@ -10021,7 +10021,7 @@
 # sent_id = 20408
 # text = καὶ ἰδοὺ ἄνδρες φέροντες ἐπὶ κλίνης ἄνθρωπον ὃς ἦν παραλελυμένος, καὶ ἐζήτουν αὐτὸν εἰσενεγκεῖν καὶ θεῖναι ἐνώπιον αὐτοῦ.
 1	καὶ	καί	CCONJ	C-	_	0	root	_	Ref=LUKE_5.18
-2	ἰδοὺ	ἰδού	INTJ	I-	_	1	vocative	_	Ref=LUKE_5.18
+2	ἰδοὺ	ὁράω	INTJ	I-	_	1	vocative	_	Ref=LUKE_5.18|ProielLemma=ἰδού
 3	ἄνδρες	ἀνήρ	NOUN	Nb	Case=Nom|Gender=Masc|Number=Plur	1	nsubj	_	Ref=LUKE_5.18
 4	φέροντες	φέρω	VERB	V-	Case=Nom|Gender=Masc|Number=Plur|Tense=Pres|VerbForm=Part|Voice=Act	3	acl	_	Ref=LUKE_5.18
 5	ἐπὶ	ἐπί	ADP	R-	_	6	case	_	Ref=LUKE_5.18
@@ -11246,7 +11246,7 @@
 
 # sent_id = 21209
 # text = ἰδοὺ τοσαῦτα ἔτη δουλεύω σοι καὶ οὐδέποτε ἐντολήν σου παρῆλθον, καὶ ἐμοὶ οὐδέποτε ἔδωκας ἔριφον ἵνα μετὰ τῶν φίλων μου εὐφρανθῶ·
-1	ἰδοὺ	ἰδού	INTJ	I-	_	4	vocative	_	Ref=LUKE_15.29
+1	ἰδοὺ	ὁράω	INTJ	I-	_	4	vocative	_	Ref=LUKE_15.29|ProielLemma=ἰδού
 2	τοσαῦτα	τοσοῦτος	DET	Pd	Case=Acc|Gender=Neut|Number=Plur	3	det	_	Ref=LUKE_15.29
 3	ἔτη	ἔτος	NOUN	Nb	Case=Acc|Gender=Neut|Number=Plur	4	obl	_	Ref=LUKE_15.29
 4	δουλεύω	δουλεύω	VERB	V-	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	Ref=LUKE_15.29
@@ -12665,7 +12665,7 @@
 
 # sent_id = 25111
 # text = ἰδοὺ οἱ πόδες τῶν θαψάντων τὸν ἄνδρα σου ἐπὶ τῇ θύρᾳ καὶ ἐξοίσουσίν σε.
-1	ἰδοὺ	ἰδού	INTJ	I-	_	11	vocative	_	Ref=ACTS_5.9
+1	ἰδοὺ	ὁράω	INTJ	I-	_	11	vocative	_	Ref=ACTS_5.9|ProielLemma=ἰδού
 2	οἱ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Masc|Number=Plur|PronType=Dem	3	det	_	Ref=ACTS_5.9
 3	πόδες	πούς	NOUN	Nb	Case=Nom|Gender=Masc|Number=Plur	11	nsubj	_	Ref=ACTS_5.9
 4	τῶν	ὁ	DET	S-	Case=Gen|Definite=Def|Number=Plur|PronType=Dem	5	det	_	Ref=ACTS_5.9
@@ -13033,7 +13033,7 @@
 4	ἀπήγγειλεν	ἀπαγγέλλω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	Ref=ACTS_5.25
 5	αὐτοῖς	αὐτός	PRON	Pp	Case=Dat|Gender=Masc|Number=Plur|Person=3|PronType=Prs	4	iobj	_	Ref=ACTS_5.25
 6	ὅτι	ὅτι	SCONJ	G-	_	19	mark	_	Ref=ACTS_5.25
-7	ἰδοὺ	ἰδού	INTJ	I-	_	19	vocative	_	Ref=ACTS_5.25
+7	ἰδοὺ	ὁράω	INTJ	I-	_	19	vocative	_	Ref=ACTS_5.25|ProielLemma=ἰδού
 8	οἱ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Masc|Number=Plur|PronType=Dem	9	det	_	Ref=ACTS_5.25
 9	ἄνδρες	ἀνήρ	NOUN	Nb	Case=Nom|Gender=Masc|Number=Plur	19	nsubj	_	Ref=ACTS_5.25
 10	οὓς	ὅς	PRON	Pr	Case=Acc|Gender=Masc|Number=Plur|PronType=Rel	11	obj	_	Ref=ACTS_5.25
@@ -13112,7 +13112,7 @@
 # sent_id = 25130
 # text = καὶ ἰδοὺ πεπληρώκατε τὴν Ἱερουσαλὴμ τῆς διδαχῆς ὑμῶν, καὶ βούλεσθε ἐπαγαγεῖν ἐφʼ ἡμᾶς τὸ αἷμα τοῦ ἀνθρώπου τούτου.
 1	καὶ	καί	CCONJ	C-	_	3	cc	_	Ref=ACTS_5.28
-2	ἰδοὺ	ἰδού	INTJ	I-	_	3	vocative	_	Ref=ACTS_5.28
+2	ἰδοὺ	ὁράω	INTJ	I-	_	3	vocative	_	Ref=ACTS_5.28|ProielLemma=ἰδού
 3	πεπληρώκατε	πληρόω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Plur|Person=2|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	Ref=ACTS_5.28
 4	τὴν	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Fem|Number=Sing|PronType=Dem	5	det	_	Ref=ACTS_5.28
 5	Ἱερουσαλὴμ	Ἱεροσόλυμα	PROPN	Ne	_	3	obj	_	Ref=ACTS_5.28
@@ -14040,7 +14040,7 @@
 2	δὲ	δέ	ADV	Df	_	3	discourse	_	Ref=ACTS_9.10
 3	εἶπεν	λέγω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	Ref=ACTS_9.10|SpaceAfter=No
 4	,	,	PUNCT	Z	_	6	punct	_	Ref=ACTS_9.10
-5	ἰδοὺ	ἰδού	INTJ	I-	_	6	vocative	_	Ref=ACTS_9.10
+5	ἰδοὺ	ὁράω	INTJ	I-	_	6	vocative	_	Ref=ACTS_9.10|ProielLemma=ἰδού
 6	ἐγώ	ἐγώ	PRON	Pp	Case=Nom|Gender=Masc|Number=Sing|Person=1|PronType=Prs	3	parataxis	_	Ref=ACTS_9.10|SpaceAfter=No
 7	,	,	PUNCT	Z	_	8	punct	_	Ref=ACTS_9.10
 8	κύριε	κύριος	NOUN	Nb	Case=Voc|Gender=Masc|Number=Sing	6	vocative	_	Ref=ACTS_9.10|SpaceAfter=No
@@ -14074,7 +14074,7 @@
 
 # sent_id = 25289
 # text = ἰδοὺ γὰρ προσεύχεται, καὶ εἶδεν ἄνδρα Ἀνανίαν ὀνόματι εἰσελθόντα καὶ ἐπιθέντα αὐτῷ χεῖρας, ὅπως ἀναβλέψῃ.
-1	ἰδοὺ	ἰδού	INTJ	I-	_	3	vocative	_	Ref=ACTS_9.11
+1	ἰδοὺ	ὁράω	INTJ	I-	_	3	vocative	_	Ref=ACTS_9.11|ProielLemma=ἰδού
 2	γὰρ	γάρ	ADV	Df	_	3	discourse	_	Ref=ACTS_9.11
 3	προσεύχεται	προσεύχομαι	VERB	V-	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Mid	0	root	_	Ref=ACTS_9.11|SpaceAfter=No
 4	,	,	PUNCT	Z	_	5	punct	_	Ref=ACTS_9.11
@@ -15202,7 +15202,7 @@
 13	ὃ	ὅς	PRON	Pr	Case=Acc|Gender=Neut|Number=Sing|PronType=Rel	14	obj	_	Ref=ACTS_10.17
 14	εἶδεν	ὁράω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	12	acl	_	Ref=ACTS_10.17|SpaceAfter=No
 15	,	,	PUNCT	Z	_	5	punct	_	Ref=ACTS_10.17
-16	ἰδοὺ	ἰδού	INTJ	I-	_	29	vocative	_	Ref=ACTS_10.17
+16	ἰδοὺ	ὁράω	INTJ	I-	_	29	vocative	_	Ref=ACTS_10.17|ProielLemma=ἰδού
 17	οἱ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Masc|Number=Plur|PronType=Dem	18	det	_	Ref=ACTS_10.17
 18	ἄνδρες	ἀνήρ	NOUN	Nb	Case=Nom|Gender=Masc|Number=Plur	29	nsubj	_	Ref=ACTS_10.17
 19	οἱ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Masc|Number=Plur|PronType=Dem	20	det	_	Ref=ACTS_10.17
@@ -15246,7 +15246,7 @@
 10	πνεῦμα	πνεῦμα	NOUN	Nb	Case=Nom|Gender=Neut|Number=Sing	8	nsubj	_	Ref=ACTS_10.19
 11	αὐτῷ	αὐτός	PRON	Pp	Case=Dat|Gender=Masc|Number=Sing|Person=3|PronType=Prs	8	iobj	_	Ref=ACTS_10.19|SpaceAfter=No
 12	,	,	PUNCT	Z	_	15	punct	_	Ref=ACTS_10.19
-13	ἰδοὺ	ἰδού	INTJ	I-	_	15	vocative	_	Ref=ACTS_10.19
+13	ἰδοὺ	ὁράω	INTJ	I-	_	15	vocative	_	Ref=ACTS_10.19|ProielLemma=ἰδού
 14	ἄνδρες	ἀνήρ	NOUN	Nb	Case=Nom|Gender=Masc|Number=Plur	15	nsubj	_	Ref=ACTS_10.19
 15	ζητοῦντές	ζητέω	VERB	V-	Case=Nom|Gender=Masc|Number=Plur|Tense=Pres|VerbForm=Part|Voice=Act	8	parataxis	_	Ref=ACTS_10.19
 16	σε	σύ	PRON	Pp	Case=Acc|Gender=Masc|Number=Sing|Person=2|PronType=Prs	15	obj	_	Ref=ACTS_10.19|SpaceAfter=No
@@ -15280,7 +15280,7 @@
 6	ἄνδρας	ἀνήρ	NOUN	Nb	Case=Acc|Gender=Masc|Number=Plur	1	obl	_	Ref=ACTS_10.21
 7	εἶπεν	λέγω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	Ref=ACTS_10.21|SpaceAfter=No
 8	,	,	PUNCT	Z	_	13	punct	_	Ref=ACTS_10.21
-9	ἰδοὺ	ἰδού	INTJ	I-	_	13	vocative	_	Ref=ACTS_10.21
+9	ἰδοὺ	ὁράω	INTJ	I-	_	13	vocative	_	Ref=ACTS_10.21|ProielLemma=ἰδού
 10	ἐγώ	ἐγώ	PRON	Pp	Case=Nom|Gender=Masc|Number=Sing|Person=1|PronType=Prs	13	nsubj	_	Ref=ACTS_10.21
 11	εἰμι	εἰμί	AUX	V-	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	13	cop	_	LId=1|Ref=ACTS_10.21
 12	ὃν	ὅς	PRON	Pr	Case=Acc|Gender=Masc|Number=Sing|PronType=Rel	13	obj	_	Ref=ACTS_10.21
@@ -15527,7 +15527,7 @@
 20	μου	ἐγώ	PRON	Pp	Case=Gen|Gender=Masc|Number=Sing|Person=1|PronType=Prs	19	det	_	Ref=ACTS_10.30|SpaceAfter=No
 21	,	,	PUNCT	Z	_	22	punct	_	Ref=ACTS_10.30
 22	καὶ	καί	CCONJ	C-	_	16	cc	_	Ref=ACTS_10.30
-23	ἰδοὺ	ἰδού	INTJ	I-	_	16	vocative	_	Ref=ACTS_10.30
+23	ἰδοὺ	ὁράω	INTJ	I-	_	16	vocative	_	Ref=ACTS_10.30|ProielLemma=ἰδού
 24	ἀνὴρ	ἀνήρ	NOUN	Nb	Case=Nom|Gender=Masc|Number=Sing	25	nsubj	_	Ref=ACTS_10.30
 25	ἔστη	ἵστημι	VERB	V-	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	16	conj	_	Ref=ACTS_10.30
 26	ἐνώπιόν	ἐνώπιον	ADP	R-	_	27	case	_	Ref=ACTS_10.30
@@ -16825,7 +16825,7 @@
 
 # sent_id = 32960
 # text = Ἰδοὺ ἔρχεται μετὰ τῶν νεφελῶν, καὶ ὄψεται αὐτὸν πᾶς ὀφθαλμὸς καὶ οἵτινες αὐτὸν ἐξεκέντησαν, καὶ κόψονται ἐπʼ αὐτὸν πᾶσαι αἱ φυλαὶ τῆς γῆς.
-1	Ἰδοὺ	ἰδού	INTJ	I-	_	2	vocative	_	Ref=REV_1.7
+1	Ἰδοὺ	ὁράω	INTJ	I-	_	2	vocative	_	Ref=REV_1.7|ProielLemma=ἰδού
 2	ἔρχεται	ἔρχομαι	VERB	V-	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Mid	0	root	_	Ref=REV_1.7
 3	μετὰ	μετά	ADP	R-	_	5	case	_	Ref=REV_1.7
 4	τῶν	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Fem|Number=Plur|PronType=Dem	5	det	_	Ref=REV_1.7
@@ -17149,7 +17149,7 @@
 14	ἐγενόμην	γίγνομαι	VERB	V-	Aspect=Perf|Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin|Voice=Mid	4	conj	_	Ref=REV_1.18
 15	νεκρὸς	νεκρός	ADJ	A-	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	14	xcomp	_	Ref=REV_1.18
 16	καὶ	καί	CCONJ	C-	_	4	cc	_	Ref=REV_1.18
-17	ἰδοὺ	ἰδού	INTJ	I-	_	4	vocative	_	Ref=REV_1.18
+17	ἰδοὺ	ὁράω	INTJ	I-	_	4	vocative	_	Ref=REV_1.18|ProielLemma=ἰδού
 18	ζῶν	ζάω	VERB	V-	Case=Nom|Gender=Masc|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Act	4	conj	_	Ref=REV_1.18|ProielLemma=ζῶ
 19	εἰμι	εἰμί	AUX	V-	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	18	cop	_	LId=1|Ref=REV_1.18
 20	εἰς	εἰς	ADP	R-	_	22	case	_	Ref=REV_1.18
@@ -17499,7 +17499,7 @@
 
 # sent_id = 32988
 # text = ἰδοὺ μέλλει βαλεῖν ὁ διάβολος ἐξ ὑμῶν εἰς φυλακὴν ἵνα πειρασθῆτε, καὶ ἕξετε θλῖψιν ἡμερῶν δέκα.
-1	ἰδοὺ	ἰδού	INTJ	I-	_	2	vocative	_	Ref=REV_2.10
+1	ἰδοὺ	ὁράω	INTJ	I-	_	2	vocative	_	Ref=REV_2.10|ProielLemma=ἰδού
 2	μέλλει	μέλλω	VERB	V-	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	Ref=REV_2.10
 3	βαλεῖν	βάλλω	VERB	V-	Aspect=Perf|Tense=Past|VerbForm=Inf|Voice=Act	2	xcomp	_	Ref=REV_2.10
 4	ὁ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	5	det	_	Ref=REV_2.10
@@ -17874,7 +17874,7 @@
 
 # sent_id = 33006
 # text = ἰδοὺ βάλλω αὐτὴν εἰς κλίνην, καὶ τοὺς μοιχεύοντας μετʼ αὐτῆς εἰς θλῖψιν μεγάλην, ἐὰν μὴ μετανοήσουσιν ἐκ τῶν ἔργων αὐτῆς·
-1	ἰδοὺ	ἰδού	INTJ	I-	_	2	vocative	_	Ref=REV_2.22
+1	ἰδοὺ	ὁράω	INTJ	I-	_	2	vocative	_	Ref=REV_2.22|ProielLemma=ἰδού
 2	βάλλω	βάλλω	VERB	V-	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	Ref=REV_2.22
 3	αὐτὴν	αὐτός	PRON	Pp	Case=Acc|Gender=Fem|Number=Sing|Person=3|PronType=Prs	2	obj	_	Ref=REV_2.22
 4	εἰς	εἰς	ADP	R-	_	5	case	_	Ref=REV_2.22
