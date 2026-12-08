@@ -53,7 +53,7 @@ def test_form_kept(lemmatizer, word, expected):
 def test_exceptions_still_win(lemmatizer):
     # convention spellings in lemma_exc apply before the rule
     assert lemma(lemmatizer, "Ἱερουσαλήμ", "Case=Gen|Gender=Fem|Number=Sing") == "Ἱεροσόλυμα"
-    assert lemma(lemmatizer, "Δαυείδ") == "Δαυίδ"
+    assert lemma(lemmatizer, "Δαυίδ") == "Δαυείδ"  # ι spelling: surface form of the ει headword
 
 
 @pytest.mark.parametrize("month", ["Τῦβι", "Παῦνι", "Φαῶφι", "Παχών", "Ἁθύρ", "Μεχείρ", "Μεσορή"])

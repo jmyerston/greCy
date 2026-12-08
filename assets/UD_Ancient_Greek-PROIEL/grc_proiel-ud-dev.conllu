@@ -9037,7 +9037,7 @@
 5	ἀρχισυναγώγων	ἀρχισυνάγωγος	NOUN	Nb	Case=Gen|Gender=Masc|Number=Plur	3	nmod	_	Ref=MARK_5.22|SpaceAfter=No
 6	,	,	PUNCT	Z	_	8	punct	_	Ref=MARK_5.22
 7	ὀνόματι	ὄνομα	NOUN	Nb	Case=Dat|Gender=Neut|Number=Sing	8	nmod	_	Ref=MARK_5.22
-8	Ἰάειρος	Ἰάϊρος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	3	appos	_	Ref=MARK_5.22|SpaceAfter=No
+8	Ἰάειρος	Ἰάειρος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	3	appos	_	Ref=MARK_5.22|SpaceAfter=No|ProielLemma=Ἰάϊρος
 9	,	,	PUNCT	Z	_	10	punct	_	Ref=MARK_5.22
 10	καὶ	καί	CCONJ	C-	_	2	cc	_	Ref=MARK_5.22
 11	ἰδὼν	ὁράω	VERB	V-	Aspect=Perf|Case=Nom|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	13	advcl	_	Ref=MARK_5.22
@@ -10274,7 +10274,7 @@
 7	ἐθεάσατο	θεάομαι	VERB	V-	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Mid	4	conj	_	Ref=LUKE_5.27
 8	τελώνην	τελώνης	NOUN	Nb	Case=Acc|Gender=Masc|Number=Sing	7	obj	_	Ref=LUKE_5.27
 9	ὀνόματι	ὄνομα	NOUN	Nb	Case=Dat|Gender=Neut|Number=Sing	10	nmod	_	Ref=LUKE_5.27
-10	Λευεὶν	Λευί	PROPN	Ne	Case=Acc|Gender=Masc|Number=Sing	8	appos	_	Ref=LUKE_5.27
+10	Λευεὶν	Λευεί	PROPN	Ne	Case=Acc|Gender=Masc|Number=Sing	8	appos	_	Ref=LUKE_5.27|ProielLemma=Λευί
 11	καθήμενον	κάθημαι	VERB	V-	Case=Acc|Gender=Masc|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Mid	7	xcomp	_	Ref=LUKE_5.27
 12	ἐπὶ	ἐπί	ADP	R-	_	14	case	_	Ref=LUKE_5.27
 13	τὸ	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	14	det	_	Ref=LUKE_5.27
@@ -10307,7 +10307,7 @@
 2	ἐποίησεν	ποιέω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	Ref=LUKE_5.29
 3	δοχὴν	δοχή	NOUN	Nb	Case=Acc|Gender=Fem|Number=Sing	2	obj	_	Ref=LUKE_5.29
 4	μεγάλην	μέγας	ADJ	A-	Case=Acc|Degree=Pos|Gender=Fem|Number=Sing	3	amod	_	Ref=LUKE_5.29
-5	Λευεὶς	Λευί	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	2	nsubj	_	Ref=LUKE_5.29
+5	Λευεὶς	Λευεί	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	2	nsubj	_	Ref=LUKE_5.29|ProielLemma=Λευί
 6	αὐτῷ	αὐτός	PRON	Pp	Case=Dat|Gender=Masc|Number=Sing|Person=3|PronType=Prs	2	obl	_	Ref=LUKE_5.29
 7	ἐν	ἐν	ADP	R-	_	9	case	_	Ref=LUKE_5.29
 8	τῇ	ὁ	DET	S-	Case=Dat|Definite=Def|Gender=Fem|Number=Sing|PronType=Dem	9	det	_	Ref=LUKE_5.29
@@ -15993,7 +15993,7 @@
 28	γενομένου	γίγνομαι	VERB	V-	Aspect=Perf|Case=Gen|Gender=Masc,Neut|Number=Sing|Tense=Past|VerbForm=Part|Voice=Mid	25	nmod	_	Ref=ROM_1.3
 29	ἐκ	ἐκ	ADP	R-	_	30	case	_	Ref=ROM_1.3
 30	σπέρματος	σπέρμα	NOUN	Nb	Case=Gen|Gender=Neut|Number=Sing	28	obl	_	Ref=ROM_1.3
-31	Δαυεὶδ	Δαυίδ	PROPN	Ne	_	30	nmod	_	Ref=ROM_1.3|ProielLemma=Δαυίδ
+31	Δαυεὶδ	Δαυείδ	PROPN	Ne	_	30	nmod	_	Ref=ROM_1.3|ProielLemma=Δαυίδ
 32	κατὰ	κατά	ADP	R-	_	33	case	_	Ref=ROM_1.3
 33	σάρκα	σάρξ	NOUN	Nb	Case=Acc|Gender=Fem|Number=Sing	28	obl	_	Ref=ROM_1.3|SpaceAfter=No
 34	,	,	PUNCT	Z	_	36	punct	_	Ref=ROM_1.3
@@ -17615,7 +17615,7 @@
 23	ἐν	ἐν	ADP	R-	_	25	case	_	Ref=REV_2.13
 24	ταῖς	ὁ	DET	S-	Case=Dat|Definite=Def|Gender=Fem|Number=Plur|PronType=Dem	25	det	_	Ref=REV_2.13
 25	ἡμέραις	ἡμέρα	NOUN	Nb	Case=Dat|Gender=Fem|Number=Plur	19	obl	_	Ref=REV_2.13
-26	Ἀντείπας	Ἀντίπας	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	25	nmod	_	Ref=REV_2.13|ProielLemma=Ἀντείπας
+26	Ἀντείπας	Ἀντείπας	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	25	nmod	_	Ref=REV_2.13
 27	ὁ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	28	det	_	Ref=REV_2.13
 28	μάρτυς	μάρτυς	NOUN	Nb	Case=Nom|Gender=Masc|Number=Sing	26	appos	_	Ref=REV_2.13
 29	μου	ἐγώ	PRON	Pp	Case=Gen|Gender=Masc|Number=Sing|Person=1|PronType=Prs	28	det	_	Ref=REV_2.13

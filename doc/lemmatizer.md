@@ -62,8 +62,14 @@ lemmatizer (`lemma_rules`, `lemma_rules_groups`), and checked against a list of 
 * **matching is otherwise exact** (8 Dec 2026): a form or lemma whose ending is unchanged
   matches a known name only if it is spelled exactly the same. No name is respelled by
   accent, breathing, diaeresis or itacism alone (Ἰωαθάμ stays Ἰωαθάμ, not Ἰωάθαμ). Variant
-  spellings such as the NT's ει for ι (Πειλᾶτος) are surface forms in the lookup table, not
-  a lenient match;
+  spellings such as ι for the NT's ει (Πιλᾶτος for the headword Πειλᾶτος) are surface forms
+  in the lookup table, not a lenient match;
+* the form a name is compared in is the token's NORM, as spaCy's grc language gives it
+  (grave → acute; the second accent an enclitic throws back dropped: Ὀνήσιλός τις →
+  Ὀνήσιλος), with its capital restored; with a spaCy whose grc NORM is only the lowercase
+  form, grave → acute alone applies. A rule that changes only the iota subscript of the
+  ending (the dative Μαλήνῃ → Μαλήνη) gives a name only if the stem is spelled as in the
+  form;
 * for a form the lookup table does not have (`known_names`): a form that is itself a known
   name stays as it is when it is indeclinable (no Case, foreign ending: Βενιαμίν) or when
   neither an ending nor Morpheus gives another known name (an Ionic Παυσανίης still goes to

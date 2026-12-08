@@ -8459,7 +8459,7 @@
 2	δὲ	δέ	ADV	Df	_	3	discourse	_	Ref=MARK_6.15
 3	ἔλεγον	λέγω	VERB	V-	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	Ref=MARK_6.15
 4	ὅτι	ὅτι	SCONJ	G-	_	5	mark	_	Ref=MARK_6.15
-5	Ἡλείας	Ἠλίας	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	3	ccomp	_	Ref=MARK_6.15|ProielLemma=Ἡλίας
+5	Ἡλείας	Ἠλείας	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	3	ccomp	_	Ref=MARK_6.15|ProielLemma=Ἡλίας
 6	ἐστίν	εἰμί	AUX	V-	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	cop	_	LId=1|Ref=MARK_6.15|SpaceAfter=No
 7	·	·	PUNCT	Z	_	3	punct	_	Ref=MARK_6.15
 
@@ -9521,7 +9521,7 @@
 3	ἀνέγνωτε	ἀναγιγνώσκω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Plur|Person=2|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	Ref=LUKE_6.3
 4	ὃ	ὅς	PRON	Pr	Case=Acc|Gender=Neut|Number=Sing|PronType=Rel	5	obj	_	Ref=LUKE_6.3
 5	ἐποίησεν	ποιέω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	2	acl	_	Ref=LUKE_6.3
-6	Δαυεὶδ	Δαυίδ	PROPN	Ne	_	5	nsubj	_	Ref=LUKE_6.3|ProielLemma=Δαυίδ
+6	Δαυεὶδ	Δαυείδ	PROPN	Ne	_	5	nsubj	_	Ref=LUKE_6.3|ProielLemma=Δαυίδ
 7	ὁπότε	ὁπότε	SCONJ	G-	_	8	mark	_	Ref=LUKE_6.3
 8	ἐπείνασεν	πεινάω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	5	advcl	_	Ref=LUKE_6.3
 9	αὐτὸς	αὐτός	PRON	Pp	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	8	nsubj	_	Ref=LUKE_6.3
@@ -14503,7 +14503,7 @@
 50	ἕως	ἕως	ADP	R-	_	52	case	_	Ref=ACTS_7.45
 51	τῶν	ὁ	DET	S-	Case=Gen|Definite=Def|Number=Plur|PronType=Dem	52	det	_	Ref=ACTS_7.45
 52	ἡμερῶν	ἡμέρα	NOUN	Nb	Case=Gen|Gender=Fem|Number=Plur	5	obl	_	Ref=ACTS_7.45
-53	Δαυείδ	Δαυίδ	PROPN	Ne	_	52	nmod	_	Ref=ACTS_7.45|SpaceAfter=No|ProielLemma=Δαυίδ
+53	Δαυείδ	Δαυείδ	PROPN	Ne	_	52	nmod	_	Ref=ACTS_7.45|SpaceAfter=No|ProielLemma=Δαυίδ
 54	,	,	PUNCT	Z	_	56	punct	_	Ref=ACTS_7.45
 55	ὃς	ὅς	PRON	Pr	Case=Nom|Gender=Masc|Number=Sing|PronType=Rel	56	nsubj	_	Ref=ACTS_7.46
 56	εὗρεν	εὑρίσκω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	53	acl	_	Ref=ACTS_7.46
@@ -16535,7 +16535,7 @@
 9	ἔχων	ἔχω	VERB	V-	Case=Nom|Gender=Masc|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Act	4	appos	_	Ref=REV_3.7
 10	τὴν	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Fem|Number=Sing|PronType=Dem	11	det	_	Ref=REV_3.7
 11	κλεῖν	κλείς	NOUN	Nb	Case=Acc|Gender=Fem|Number=Sing	9	obj	_	Ref=REV_3.7
-12	Δαυείδ	Δαυίδ	PROPN	Ne	_	11	nmod	_	Ref=REV_3.7|SpaceAfter=No|ProielLemma=Δαυίδ
+12	Δαυείδ	Δαυείδ	PROPN	Ne	_	11	nmod	_	Ref=REV_3.7|SpaceAfter=No|ProielLemma=Δαυίδ
 13	,	,	PUNCT	Z	_	15	punct	_	Ref=REV_3.7
 14	ὁ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	15	det	_	Ref=REV_3.7
 15	ἀνοίγων	ἀνοίγνυμι	VERB	V-	Case=Nom|Gender=Masc|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Act	4	appos	_	Ref=REV_3.7
@@ -17497,7 +17497,7 @@
 10	,	,	PUNCT	Z	_	12	punct	_	Ref=REV_5.5
 11	ἡ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Fem|Number=Sing|PronType=Dem	12	det	_	Ref=REV_5.5
 12	ῥίζα	ῥίζα	NOUN	Nb	Case=Nom|Gender=Fem|Number=Sing	4	appos	_	Ref=REV_5.5
-13	Δαυείδ	Δαυίδ	PROPN	Ne	_	12	nmod	_	Ref=REV_5.5|SpaceAfter=No|ProielLemma=Δαυίδ
+13	Δαυείδ	Δαυείδ	PROPN	Ne	_	12	nmod	_	Ref=REV_5.5|SpaceAfter=No|ProielLemma=Δαυίδ
 14	,	,	PUNCT	Z	_	15	punct	_	Ref=REV_5.5
 15	ἀνοῖξαι	ἀνοίγνυμι	VERB	V-	Aspect=Perf|Tense=Past|VerbForm=Inf|Voice=Act	2	xcomp	_	Ref=REV_5.5
 16	τὸ	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	17	det	_	Ref=REV_5.5
