@@ -183,6 +183,13 @@ pointer depends on what kind of pointer it is.
   Ἴωνες, Παίων → Παίονες; Σαδδουκαῖος → Σαδδουκαῖοι).
 * **NT names with no dictionary entry follow the gold** (8 Dec 2026): Δαυίδ, Ἠσαΐας, Ἰσκαριώθ;
   Ἱερουσαλήμ and Μαριάμ are merged into Ἱεροσόλυμα and Μαρία.
+* **Semitic NT names are spelled with ι, not ει, as in Nestle-Aland** (8 Dec 2026):
+  Βενιαμίν, Ἐλιακίμ, Μελχί, Λευί, Ἀντίπας, Πιλᾶτος, Ἠλίας (`ind.nt_itacism.*`). The ει spellings
+  of the PROIEL text (Βενιαμείν, Πειλᾶτος) are added to the lookup table as surface forms of
+  the ι headword. There is no spelling-lenient matching (ει = ι) anywhere in the lemmatizer.
+* **Names are matched exactly**: a name is never respelled by accent, breathing or diaeresis
+  alone; only an ending changed by declension may move the accent (see
+  [lemmatizer.md](lemmatizer.md)).
 * **A name follows a cross-reference only to another name** (`xref.names`): Σκαιαί stays,
   although Bailly points to σκαιός.
 * **Places**: a place known to Pleiades keeps its name even where Bailly points to the

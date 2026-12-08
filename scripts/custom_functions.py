@@ -117,9 +117,11 @@ def _foreign_ending(s: str) -> bool:
 #   * every group in lemma_rules_groups["propn"] whose features are all on the token contributes
 #     its rules; the longest matching suffix wins, and with backoff shorter suffixes are tried
 #     until one gives a known name (Ξέρξου: -ξου -> Ξέρξος unknown, -ου -> Ξέρξης known);
-#   * rules work on the form without diacritics, and generated forms are matched against the
-#     index without diacritics (Greek accents move with the ending), then mapped back to the
-#     name as written in the index;
+#   * rules work on the form without diacritics, and a form whose ending a rule changed is
+#     matched against the index without diacritics (Greek accents move with the ending:
+#     Φιλίππου -> Φίλιππος), then mapped back to the name as written in the index; a form or
+#     lemma whose ending is unchanged matches a known name only if spelled exactly the same
+#     (Ἰωαθάμ is never respelled Ἰωάθαμ: no accent-, breathing- or itacism-lenient matching);
 #   * breathings count (breathing="strict"): a correct Ἑλιφάς is not turned into Ἐλίφας
 #     ("prefer" only ranks names with the form's breathing first, "ignore" disregards them);
 #   * with protect_indeclinable, a token without Case (UD's mark of an indeclinable name, e.g.
@@ -136,7 +138,9 @@ def _foreign_ending(s: str) -> bool:
 # ---------------------------------------------------------------------------------------------
 class NameRules:
     def __init__(self, lookups, *, backoff: bool = True, breathing: str = "strict",
-                 protect_indeclinable: bool = True, foreign_endings: bool = True):
+                 protect_indeclinable: bool = True, foreign_endings: bool = True,
+                 known_names: bool = True):
+        self.known_names = known_names
         self.backoff = backoff
         self.foreign_endings = foreign_endings
         self.breathing = breathing
@@ -158,14 +162,19 @@ class NameRules:
         v = self._exc.get(name)
         return v[0] if v else name
 
-    def lemmatize(self, token: Token, lemma: str) -> str:
-        """The lemma of a capitalised PROPN token, given the lemma found so far."""
+    def lemmatize(self, token: Token, lemma: str, in_table: bool = False) -> str:
+        """The lemma of a capitalised PROPN token, given the lemma found so far (in_table: the
+        lookup table had the form, so its lemma is the treebank's, not a fallback's)."""
         if not self._folded:
             return lemma
         string = token.text
         exc = self._exc.get(string) or self._exc.get(_acute(string))
         if exc:  # a listed form wins over the lookup table (indeclinable months, conventions)
             return exc[0]
+        if self.known_names and not in_table:
+            new = self._fallback_name(token, string, lemma)
+            if new:
+                return self.settle(new)
         if self.foreign_endings and _foreign_ending(string):
             if lemma and lemma != string and lemma[:1].isupper() and _foreign_ending(lemma):
                 return self.settle(lemma)  # the lookup table's own foreign name (Μολόχ -> Μόλοχ)
@@ -183,6 +192,33 @@ class NameRules:
             return _acute(lemma or string)
         return lemma
 
+    def _fallback_name(self, token: Token, string: str, lemma: str):
+        """Dec 8 rules for a name the lookup table does not have (Morpheus or nothing gave the
+        lemma; known_names=True): (1) a form that is itself a known name, spelled exactly so, stays
+        as it is when it is indeclinable (no Case, foreign ending: Βενιαμίν) or when neither an ending
+        nor Morpheus turns it into another known name (an Ionic Παυσανίης still goes to Παυσανίας); (2) a feminine token goes to a
+        known place in -α/-η rather than to a masculine ethnic or adjective (Πυθίη -> Πυθία, not
+        Πύθιος; Ἰουδαίας -> Ἰουδαία, not Ἰουδαῖος). A name is never respelled by accent,
+        breathing or diaeresis alone."""
+        form = _acute(string)
+        if form in self._index:
+            indeclinable = ((self.protect_indeclinable and not token.morph.get("Case"))
+                            or (self.foreign_endings and _foreign_ending(string)))
+            if indeclinable:
+                return form
+            other = [c for c in self._apply_rules(string, token) if c != form]
+            if lemma and lemma != string and lemma in self._index:
+                other.append(lemma)  # Morpheus's known name wins (Παυσανίης -> Παυσανίας)
+            if not other:  # no ending turns it into another known name (Λυδίη -> Λυδία)
+                return form
+        if lemma and lemma[:1].isupper() and lemma != string and lemma not in self._index:
+            if "Fem" in token.morph.get("Gender"):
+                cands = [c for c in self._apply_rules(string, token) if c != lemma]
+                fem = [c for c in cands if _fold(c)[-1:] in ("α", "η")]
+                if fem and _fold(lemma)[-1:] not in ("α", "η"):
+                    return fem[0]
+        return None
+
     def candidates(self, token: Token, lemma: str) -> list:
         """Candidate lemmas, best first; empty if nothing is known about this name."""
         string = token.text
@@ -190,10 +226,8 @@ class NameRules:
         exc = self._exc.get(string) or self._exc.get(_acute(string))
         if exc:
             return list(exc)
-        if unlemmatized and string in self._index:  # an attested spelling stays (Αἰάκης)
-            return [string]
-        if unlemmatized and self._name(_fold(string), string):  # a known name, other spelling
-            return [self._name(_fold(string), string)]
+        if unlemmatized and _acute(string) in self._index:  # an attested spelling stays (Αἰάκης)
+            return [_acute(string)]
         if self.protect_indeclinable and not token.morph.get("Case"):
             return []  # indeclinable: no Greek endings
         if self.foreign_endings and _foreign_ending(string):
@@ -201,7 +235,8 @@ class NameRules:
         return self._apply_rules(string, token)
 
     def _name(self, key: str, form: str):
-        """The known name for a diacritic-free key, chosen by the breathing of the form."""
+        """The known name for a diacritic-free key, chosen by the breathing of the form. Spelling
+        is never relaxed: variant spellings (ει for ι) are surface forms in the lookup table."""
         names = self._folded.get(key)
         if not names or self.breathing == "ignore":
             return names[0] if names else None
@@ -216,6 +251,10 @@ class NameRules:
         return names[0]
 
     def _apply_rules(self, string: str, token: Token) -> list:
+        """Names from the suffix rules. Only a changed ending is matched against the index
+        without diacritics, because the accent moves with the ending (Φιλίππου -> Φίλιππος,
+        Περικλέους -> Περικλῆς); the stem's letters and breathing must match, and the form
+        itself counts only when spelled exactly as a known name (no respelling by accent)."""
         a = _fold(string)
         feats = set(str(f) for f in token.morph)
         groups = [rules for need, rules in self._groups if need <= feats]
@@ -223,11 +262,15 @@ class NameRules:
         for j in range(len(a)):  # longest matching suffix first
             for rules in groups:
                 for new in rules.get(a[j:], ()):
-                    cands.append(a[:j] + new)
+                    if a[:j] + new != a:
+                        cands.append(a[:j] + new)
             if cands and (not self.backoff or any(self._name(c, string) for c in cands)):
                 break
-        cands.append(a)
-        return [n for n in (self._name(c, string) for c in dict.fromkeys(cands)) if n]
+        out = [n for n in (self._name(c, string) for c in dict.fromkeys(cands)) if n]
+        form = _acute(string)
+        if form in self._index and form not in out:
+            out.append(form)
+        return out
 
 
 # ---------------------------------------------------------------------------------------------
@@ -591,16 +634,18 @@ class AncientGreekLemmatizer(Lemmatizer):
             if exc:
                 self.cache[cache_key] = [exc[0]]
                 return [exc[0]]
+        table = self.lookups.get_table("lemma_lookup", {})
+        in_table = text in table
         if text == token.text:
             lemma = self.lookup_lemmatize(token)[0]
         else:
-            lemma = self.lookups.get_table("lemma_lookup", {}).get(text, text)
+            lemma = table.get(text, text)
         if self.morpheus and token.pos_ not in _SKIP_POS and any(c.isalpha() for c in text):
             new = self._morpheus.choose(text, token.pos_, token.morph, lemma)
             if new:
                 lemma = new
         if token.pos_ == "PROPN" and text[:1].isupper():
-            lemma = self.names.lemmatize(token, lemma)
+            lemma = self.names.lemmatize(token, lemma, in_table=in_table)
         lemma = self.redirect(lemma)
         self.cache[cache_key] = [lemma]
         return [lemma]

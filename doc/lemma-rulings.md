@@ -64,6 +64,7 @@ the last column) and is applied to the tables and the gold standard.
 | Ἰσκαριώτης | Ἰσκαριώθ | NT name with no dictionary entry: the gold's lemma | 8 Dec 2026 | `ind.iskariotes` |
 | ἐπείρομαι | ἐπέρομαι | Ionic verb under the Attic one | 8 Dec 2026 | `ind.epeiromai` |
 | Σαδδουκαῖος | Σαδδουκαῖοι | LSJ has only the plural (ethnonyms as the dictionary writes them) | 8 Dec 2026 | `ind.saddoukaios` |
+| Βενιαμείν, Ἐλιακείμ, Μελχεί, Ἡλεί, Ἐσλεί, Σεμεείν, Νηρεί, Ἀδδεί, Ἰωρείμ, Ἀδμείν, Ἀρνεί, Σαλείμ, Λευείς, Ἀντείπας | Βενιαμίν, Ἐλιακίμ, Μελχί, Ἡλί, Ἐσλί, Σεμεΐν, Νηρί, Ἀδδί, Ἰωρίμ, Ἀδμίν, Ἀρνί, Σαλίμ, Λευί, Ἀντίπας | Semitic NT names take ι, not ει, the Nestle-Aland convention; ει spellings are lookup surface forms (27 added) | 8 Dec 2026 | `ind.nt_itacism.*` |
 | χράομαι | χράω | LSJ and Bailly have only a bare pointer to χράω (bare stubs are followed); stated here because LSJ's headword list counts χράομαι as a full entry | 8 Dec 2026 | `ind.chraomai` |
 | ἰδού | ὁράω | imperative of ὁράω | 8 Dec 2026 | `prec.logeion_parse` (person_parses) |
 | ἐπειδάν | ἐπεί | Logeion's parse | 8 Dec 2026 | `prec.logeion_parse` (person_parses) |

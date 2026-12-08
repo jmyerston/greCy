@@ -56,8 +56,19 @@ lemmatizer (`lemma_rules`, `lemma_rules_groups`), and checked against a list of 
 (`lemma_index`). The differences from spaCy's stock rule lemmatization:
 
 * the form is not lowercased;
-* rules work on the form without diacritics, and the result is matched against the index
-  without diacritics, then written as the index has it (Greek accents move with the ending);
+* rules work on the form without diacritics; a form whose ending a rule changed is matched
+  against the index without diacritics, then written as the index has it, because Greek
+  accents move with the ending (Φιλίππου → Φίλιππος, Περικλέους → Περικλῆς);
+* **matching is otherwise exact** (8 Dec 2026): a form or lemma whose ending is unchanged
+  matches a known name only if it is spelled exactly the same. No name is respelled by
+  accent, breathing, diaeresis or itacism alone (Ἰωαθάμ stays Ἰωαθάμ, not Ἰωάθαμ). Variant
+  spellings such as the NT's ει for ι (Πειλᾶτος) are surface forms in the lookup table, not
+  a lenient match;
+* for a form the lookup table does not have (`known_names`): a form that is itself a known
+  name stays as it is when it is indeclinable (no Case, foreign ending: Βενιαμίν) or when
+  neither an ending nor Morpheus gives another known name (an Ionic Παυσανίης still goes to
+  Παυσανίας); a feminine token goes to a known place in -α/-η rather than to a masculine
+  ethnic (Πυθίη → Πυθία, not Πύθιος);
 * with `backoff`, shorter suffixes are tried until one gives a known name (Ξέρξου: -ξου →
   Ξέρξος is unknown, -ου → Ξέρξης is known);
 * breathings must agree (`breathing = "strict"`): Ἑλιφάς is not turned into Ἐλίφας;
@@ -83,7 +94,7 @@ Set in the `[components.lemmatizer]` block of a config file:
 | `use_lookup_tiebreak`, `lookup_weight` | `true`, 2.0 | How much the lookup lemma counts when choosing among Morpheus analyses |
 | `prior_weight` | 1.0 | Weight of how often a lemma was seen for the form in training |
 | `trust_seen_lookup` | `true` | Keep the table lemma for training forms whose lemma Morpheus does not offer |
-| `backoff`, `breathing`, `protect_indeclinable`, `foreign_endings` | `true`, `"strict"`, `true`, `true` | Name step, see above |
+| `backoff`, `breathing`, `protect_indeclinable`, `foreign_endings`, `known_names` | `true`, `"strict"`, `true`, `true`, `true` | Name step, see above |
 
 What the Morpheus step learns from the training data (how Morpheus's tags correspond to UD,
 the lemma conventions, frequencies) is saved with the model (`morpheus/tables.msgpack`).
