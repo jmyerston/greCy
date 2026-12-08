@@ -68,4 +68,5 @@ Logeion's parse), μήτι (was → μήτις) and δημοσίᾳ (was → δ�
 | ἱερόν | NOUN → ἱερόν; ADJ → ἱερός | 7 Dec 2026 | `pos.hieron` | `noun`, `adj` (40 forms each) |
 | πλατεῖα, πρωΐα ... | NOUN → own lemma; ADJ → the adjective (πλατύς, πρώϊος) | 7 Dec 2026 | `pos.substantivized` | `noun`, `adj` |
 | αὐτοῦ | ADV → αὐτοῦ; PRON, DET, ADJ → αὐτός | 8 Dec 2026 | `pos.autou` | `adv` |
+| μέλαν | NOUN ("ink", LSJ's own entry) → μέλαν; ADJ → μέλας | 8 Dec 2026 | `pos.melan` | `noun` |
 | τῇ, ἄλλῃ, ἀκμήν, ἀρχήν, δημοσίᾳ, μήτι | ADV → the adverb; otherwise ὁ, ἄλλος, ἀκμή, ἀρχή, δημόσιος, μήτις | 8 Dec 2026 | `adv.nominal` | `adv` |
