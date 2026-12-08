@@ -45,7 +45,8 @@ For each token the lemmatizer does the following, in this order.
    rules produce for a form missing from the table ends where the tables would have put it
    (νέα → ναῦς, Ἱερουσαλήμ → Ἱεροσόλυμα, Δαυείδ → Δαυίδ, ἀμείνων → ἀγαθός). A grave accent in
    the lemma becomes acute. Lemmata of the lookup table are never redirected, and step 1's
-   exceptions are final. The table is built by `scripts/lemma_lookup/build_lemma_redirect.py`.
+   exceptions are final. The table is built by greCy-tools'
+   `lemma_lookup/grecy_tables/build_lemma_redirect.py`.
 
 Mode `lookup` is spaCy's plain lookup lemmatizer on `lemma_lookup` alone.
 

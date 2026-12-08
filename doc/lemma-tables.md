@@ -6,6 +6,10 @@ Greek tables of its own). `scripts/custom_functions.py` registers them for the l
 so `spacy.lookups.load_lookups("grc", ["lemma_lookup"])` works and the lemmatizer loads them
 when it is initialized. The configs load them with `spacy.LookupsDataLoader.v1`.
 
+The scripts that build and correct the tables are not part of greCy: they live in the companion
+repository greCy-tools, in `lemma_lookup/grecy_tables/`, with their input lists and change
+records, and write their results into a greCy checkout.
+
 | File | Shape | Size (Dec 2026) | Used for |
 |---|---|---|---|
 | `grc_lemma_lookup.json` | `{form: lemma}` | 1.2 million forms | Step 2, the lookup |
@@ -13,7 +17,7 @@ when it is initialized. The configs load them with `spacy.LookupsDataLoader.v1`.
 | `grc_lemma_index.json` | `{"propn": [names]}` | 30,421 names | Known names, for the name rules |
 | `grc_lemma_rules.json` | `{rule_set: [[old_suffix, new_suffix], ...]}` | 46 rule sets | Suffix rules for names |
 | `grc_lemma_rules_groups.json` | `{"propn": [[rule_set, [Feat=Val, ...]], ...]}` | 46 groups | Which rule sets apply to which case/number/gender |
-| `grc_lemma_redirect.json` | `{lemma: lemma}` | 2,180 lemmata | Step 5: fallback lemmata through the rule file (optional table; rebuild with `build_lemma_redirect.py` after rule-file changes) |
+| `grc_lemma_redirect.json` | `{lemma: lemma}` | 2,180 lemmata | Step 5: fallback lemmata through the rule file (optional table; rebuild with greCy-tools' `build_lemma_redirect.py` after rule-file changes) |
 | `grc_lexeme_norm.json` | `{form: norm}` | 3,527 | Token norms (`[initialize.lookups]`) |
 | `grc_propn_attic.tsv` | name → Attic name, with source | | Record of the Ionic → Attic name respellings |
 
@@ -22,7 +26,7 @@ when it is initialized. The configs load them with `spacy.LookupsDataLoader.v1`.
 `grc_lemma_lookup.json` maps a form to one lemma, without regard to part of speech. It is meant
 to be as complete as possible: greCy is a research aid and the treebanks are small, so the
 shipped table includes every form we can lemmatize reliably. It was built
-(`scripts/lemma_lookup/build_lemma_lookup.py`) from, in rising order of precedence:
+(greCy-tools' `lemma_lookup/grecy_tables/build_lemma_lookup.py`) from, in rising order of precedence:
 
 1. the GLAUx corpus (Keersmaekers), hand-annotated sentences preferred over machine-annotated
    ones, with lemmas respelled to the dictionary convention, plus spelling variants of each key
@@ -32,7 +36,7 @@ shipped table includes every form we can lemmatize reliably. It was built
    1, kept only if their lemma is known to LSJ, Bailly, LGPN or Logeion;
 3. the converted UD-PROIEL training data: the most frequent gold lemma of a form wins.
 
-Since then the table has been corrected by the scripts in `scripts/lemma_lookup/apply_*.py`,
+Since then the table has been corrected by greCy-tools' `lemma_lookup/grecy_tables/apply_*.py`,
 each of which applies a set of decisions to the lookup table, the exception table and the
 converted gold at once, and can be run again without harm:
 
@@ -47,12 +51,12 @@ converted gold at once, and can be run again without harm:
 
 On 8 Dec 2026 the 196 forms whose lemma was a lone lowercase letter or a letter with the numeral
 overline (β̅ → β, η → η̅, and fragments such as τω → ω, οντες → ο) were removed; they are listed in
-`scripts/lemma_lookup/removed_letter_numeral_forms.tsv`. Single letters themselves are lemmatized
+greCy-tools' `lemma_lookup/grecy_tables/removed_letter_numeral_forms.tsv`. Single letters themselves are lemmatized
 under the capital (see [lemma-policy.md](lemma-policy.md), section 9).
 
 The 287 entries for letter numerals written with the numeral sign ʹ or ͵ (αʹ, ιβʹ, ͵αρʹ, and
 variants mapped to them such as Ια → ιαʹ) were removed as well (8 Dec 2026; list in
-`scripts/lemma_lookup/removed_keraia_numerals.tsv`). A numeral now keeps its own form as lemma.
+greCy-tools' `lemma_lookup/grecy_tables/removed_keraia_numerals.tsv`). A numeral now keeps its own form as lemma.
 Recognising numerals is left to spaCy's `like_num` (spacy/lang/grc/lex_attrs.py), which covers
 bare letter numerals up to 100 but not the numeral sign.
 
@@ -65,7 +69,7 @@ reading goes into the exception table.
 `grc_lemma_exc.json` is keyed by part of speech, as in spaCy's rule lemmatizers:
 
 * `propn`: irregular names (Διός → Ζεύς) and the convention spelling of a name
-  (Πυθαγόρης → Πυθαγόρας). Built by `scripts/lemma_lookup/build_propn_rule_tables.py`, partly by
+  (Πυθαγόρης → Πυθαγόρας). Built by greCy-tools' `build_propn_rule_tables.py`, partly by
   hand, partly learned from the gold training data.
 * `noun`, `adj`, `adv`, ...: forms whose lemma depends on the predicted part of speech. These
   are checked before the lookup. At present: the forms of ἱερόν (noun → ἱερόν, adjective →
@@ -77,7 +81,7 @@ A new decision that depends on part of speech belongs here, not in the lookup ta
 ## The name tables
 
 `grc_lemma_index.json`, `grc_lemma_rules.json` and `grc_lemma_rules_groups.json` are built by
-`scripts/lemma_lookup/build_propn_rule_tables.py`:
+greCy-tools' `lemma_lookup/grecy_tables/build_propn_rule_tables.py`:
 
 * the suffix rules are learned from the PROPN tokens of the training treebanks, on strings
   without diacritics, grouped by case, number and gender (plus one group for any morphology);
@@ -91,6 +95,6 @@ The script keeps the non-name keys of the exception table when it rewrites it.
 
 ## Formatting
 
-`scripts/lemma_lookup/format_tables.py` writes the tables as plain JSON, two-space indented,
+greCy-tools' `lemma_lookup/grecy_tables/format_tables.py` writes the tables as plain JSON, two-space indented,
 one entry per line, so that changes show up as readable diffs. Use its `dumps` when writing a
 table from a script.

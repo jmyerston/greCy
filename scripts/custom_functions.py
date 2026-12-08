@@ -692,8 +692,8 @@ class AncientGreekLemmatizer(Lemmatizer):
 
     def redirect(self, lemma: str) -> str:
         """The lemma greCy-tools' rule file decides for a lemma that Morpheus, the name rules or a
-        table lemma outside the policy produced (lemma_redirect, built by
-        scripts/lemma_lookup/build_lemma_redirect.py: νέα -> ναῦς, Ἱερουσαλήμ -> Ἱεροσόλυμα,
+        table lemma outside the policy produced (lemma_redirect, built by greCy-tools'
+        lemma_lookup/grecy_tables/build_lemma_redirect.py: νέα -> ναῦς, Ἱερουσαλήμ -> Ἱεροσόλυμα,
         Δαυείδ -> Δαυίδ, ἀμείνων -> ἀγαθός); a grave accent becomes acute (never in a lemma)."""
         if _GRAVE in _ud.normalize("NFD", lemma):
             lemma = _ud.normalize("NFC", _ud.normalize("NFD", lemma).replace(_GRAVE, _ACUTE))

@@ -6,7 +6,7 @@ greCy's models are trained on UD Ancient Greek PROIEL (greCy is moving to PROIEL
 lemmas are converted to the convention of [lemma-policy.md](lemma-policy.md); the converted
 files are in `assets/UD_Ancient_Greek-PROIEL/`. Every token whose lemma was changed keeps the
 original in its MISC column (`ProielLemma=...`), so the conversion can be audited or undone.
-The conversion is done by the same `scripts/lemma_lookup/` scripts that correct the tables
+The conversion is done by the same greCy-tools scripts (`lemma_lookup/grecy_tables/`) that correct the tables
 (see [lemma-tables.md](lemma-tables.md)).
 
 ## Checking tables and gold against the policy
