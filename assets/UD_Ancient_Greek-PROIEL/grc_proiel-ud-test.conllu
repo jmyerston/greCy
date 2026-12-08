@@ -10414,7 +10414,7 @@
 
 # sent_id = 20502
 # text = μήτι δύναται τυφλὸς τυφλὸν ὁδηγεῖν;
-1	μήτι	μήτις	ADV	Du	PronType=Int	2	advmod	_	Ref=LUKE_6.39|ProielLemma=μήτι
+1	μήτι	μήτι	ADV	Du	PronType=Int	2	advmod	_	Ref=LUKE_6.39
 2	δύναται	δύναμαι	VERB	V-	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Mid	0	root	_	Ref=LUKE_6.39
 3	τυφλὸς	τυφλός	ADJ	A-	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	2	nsubj	_	Ref=LUKE_6.39
 4	τυφλὸν	τυφλός	ADJ	A-	Case=Acc|Degree=Pos|Gender=Masc|Number=Sing	5	obj	_	Ref=LUKE_6.39

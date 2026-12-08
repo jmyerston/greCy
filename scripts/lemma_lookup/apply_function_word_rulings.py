@@ -72,7 +72,6 @@ MAP = {
     "γνῷς": "γιγνώσκω",  # prec.logeion_parse
     "δίκα": "δίκη",  # xref.follow
     "δαμότις": "δημότις",  # xref.follow
-    "δημοσίᾳ": "δημόσιος",  # prec.logeion_parse
     "διχαλός": "δίχηλος",  # xref.follow
     "διόπερ": "διό",  # prec.logeion_parse
     "εἰδώς": "οἶδα",  # prec.logeion_parse
@@ -88,7 +87,6 @@ MAP = {
     "λᾶμα": "λῆμα",  # xref.follow
     "μάνυσις": "μήνυσις",  # xref.follow
     "μάτα": "μάτη",  # xref.follow
-    "μήτι": "μήτις",  # prec.lsj
     "μαλοφορέω": "μηλοφορέω",  # xref.follow
     "μελίγαρυς": "μελίγηρυς",  # xref.follow
     "μεσσόγεως": "μεσόγαιος",  # prec.logeion_parse

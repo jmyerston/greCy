@@ -53,7 +53,7 @@ the last column) and is applied to the tables and the gold standard.
 | ἰδού | ὁράω | imperative of ὁράω | 8 Dec 2026 | `prec.logeion_parse` (person_parses) |
 | ἐπειδάν | ἐπεί | Logeion's parse | 8 Dec 2026 | `prec.logeion_parse` (person_parses) |
 | ἔσοδος | εἴσοδος | Logeion's parse | 7 Dec 2026 | `prec.logeion_parse` (person_parses) |
-| σέβω | σέβομαι | LSJ's headword | 8 Dec 2026 | `prec.lsj` |
+| σέβω | σέβομαι | Logeion's parse and LSJ's headword (Bailly has σέβω) | 8 Dec 2026 | `prec.logeion_parse` |
 
 πάντοτε was first recorded under πᾶς (Logeion's parse, read on 8 Dec 2026); the later decision
 on adverbs of the same day (`adv.nominal`) keeps it as its own lemma.

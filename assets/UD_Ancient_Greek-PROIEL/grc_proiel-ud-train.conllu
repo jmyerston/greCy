@@ -94232,7 +94232,7 @@
 
 # sent_id = 14893
 # text = μήτι συλλέγουσιν ἀπὸ ἀκανθῶν σταφυλὰς ἢ ἀπὸ τριβόλων σῦκα;
-1	μήτι	μήτις	ADV	Du	PronType=Int	2	advmod	_	Ref=MATT_7.16|ProielLemma=μήτι
+1	μήτι	μήτι	ADV	Du	PronType=Int	2	advmod	_	Ref=MATT_7.16
 2	συλλέγουσιν	συλλέγω	VERB	V-	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	Ref=MATT_7.16
 3	ἀπὸ	ἀπό	ADP	R-	_	4	case	_	Ref=MATT_7.16
 4	ἀκανθῶν	ἄκανθα	NOUN	Nb	Case=Gen|Gender=Fem|Number=Plur	2	obl	_	Ref=MATT_7.16
@@ -98467,7 +98467,7 @@
 
 # sent_id = 15148
 # text = μήτι οὗτός ἐστιν ὁ υἱὸς Δαυείδ;
-1	μήτι	μήτις	ADV	Du	PronType=Int	5	advmod	_	Ref=MATT_12.23|ProielLemma=μήτι
+1	μήτι	μήτι	ADV	Du	PronType=Int	5	advmod	_	Ref=MATT_12.23
 2	οὗτός	οὗτος	ADJ	Pd	Case=Nom|Gender=Masc|Number=Sing	5	nsubj	_	Ref=MATT_12.23
 3	ἐστιν	εἰμί	AUX	V-	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	cop	_	LId=1|Ref=MATT_12.23
 4	ὁ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	5	det	_	Ref=MATT_12.23
@@ -112090,7 +112090,7 @@
 
 # sent_id = 16029
 # text = μήτι ἐγώ εἰμι, κύριε;
-1	μήτι	μήτις	ADV	Du	PronType=Int	2	advmod	_	Ref=MATT_26.22|ProielLemma=μήτι
+1	μήτι	μήτι	ADV	Du	PronType=Int	2	advmod	_	Ref=MATT_26.22
 2	ἐγώ	ἐγώ	PRON	Pp	Case=Nom|Gender=Masc|Number=Sing|Person=1|PronType=Prs	0	root	_	Ref=MATT_26.22
 3	εἰμι	εἰμί	AUX	V-	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	2	cop	_	LId=1|Ref=MATT_26.22|SpaceAfter=No
 4	,	,	PUNCT	Z	_	5	punct	_	Ref=MATT_26.22
@@ -112178,7 +112178,7 @@
 
 # sent_id = 16036
 # text = μήτι ἐγώ εἰμι, ῥαββεί;
-1	μήτι	μήτις	ADV	Du	PronType=Int	2	advmod	_	Ref=MATT_26.25|ProielLemma=μήτι
+1	μήτι	μήτι	ADV	Du	PronType=Int	2	advmod	_	Ref=MATT_26.25
 2	ἐγώ	ἐγώ	PRON	Pp	Case=Nom|Gender=Masc|Number=Sing|Person=1|PronType=Prs	0	root	_	Ref=MATT_26.25
 3	εἰμι	εἰμί	AUX	V-	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	2	cop	_	LId=1|Ref=MATT_26.25|SpaceAfter=No
 4	,	,	PUNCT	Z	_	5	punct	_	Ref=MATT_26.25
@@ -118360,7 +118360,7 @@
 2	ἔλεγεν	λέγω	VERB	V-	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	Ref=MARK_4.21
 3	αὐτοῖς	αὐτός	PRON	Pp	Case=Dat|Gender=Masc|Number=Plur|Person=3|PronType=Prs	2	iobj	_	Ref=MARK_4.21
 4	ὅτι	ὅτι	SCONJ	G-	_	6	mark	_	Ref=MARK_4.21
-5	μήτι	μήτις	ADV	Df	Polarity=Neg	6	advmod	_	Ref=MARK_4.21|ProielLemma=μήτι
+5	μήτι	μήτι	ADV	Df	Polarity=Neg	6	advmod	_	Ref=MARK_4.21
 6	ἔρχεται	ἔρχομαι	VERB	V-	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Mid	2	ccomp	_	Ref=MARK_4.21
 7	ὁ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	8	det	_	Ref=MARK_4.21
 8	λύχνος	λύχνος	NOUN	Nb	Case=Nom|Gender=Masc|Number=Sing	6	nsubj	_	Ref=MARK_4.21
@@ -126450,7 +126450,7 @@
 
 # sent_id = 7356
 # text = μήτι ἐγώ;
-1	μήτι	μήτις	ADV	Du	PronType=Int	0	root	_	Ref=MARK_14.19|ProielLemma=μήτι
+1	μήτι	μήτι	ADV	Du	PronType=Int	0	root	_	Ref=MARK_14.19
 2	ἐγώ	ἐγώ	PRON	Pp	Case=Nom|Gender=Masc|Number=Sing|Person=1|PronType=Prs	1	nsubj	_	Ref=MARK_14.19|SpaceAfter=No
 3	;	;	PUNCT	Z	_	1	punct	_	Ref=MARK_14.19
 
@@ -136794,7 +136794,7 @@
 10	δύο	δύο	NUM	Ma	_	9	nummod	_	Ref=LUKE_9.13|SpaceAfter=No
 11	,	,	PUNCT	Z	_	16	punct	_	Ref=LUKE_9.13
 12	εἰ	εἰ	SCONJ	G-	_	16	mark	_	Ref=LUKE_9.13
-13	μήτι	μήτις	ADV	Df	Polarity=Neg	16	advmod	_	Ref=LUKE_9.13|ProielLemma=μήτι
+13	μήτι	μήτι	ADV	Df	Polarity=Neg	16	advmod	_	Ref=LUKE_9.13
 14	πορευθέντες	πορεύω	VERB	V-	Aspect=Perf|Case=Nom|Gender=Masc|Number=Plur|Tense=Past|VerbForm=Part|Voice=Pass	16	advcl	_	Ref=LUKE_9.13
 15	ἡμεῖς	ἐγώ	PRON	Pp	Case=Nom|Gender=Fem,Masc|Number=Plur|Person=1|PronType=Prs	16	nsubj	_	Ref=LUKE_9.13
 16	ἀγοράσωμεν	ἀγοράζω	VERB	V-	Aspect=Perf|Mood=Sub|Number=Plur|Person=1|Tense=Past|VerbForm=Fin|Voice=Act	2	advcl	_	Ref=LUKE_9.13
@@ -156080,7 +156080,7 @@
 
 # sent_id = 22103
 # text = μήτι οὗτός ἐστιν ὁ Χριστός;
-1	μήτι	μήτις	ADV	Du	PronType=Int	5	advmod	_	Ref=JOHN_4.29|ProielLemma=μήτι
+1	μήτι	μήτι	ADV	Du	PronType=Int	5	advmod	_	Ref=JOHN_4.29
 2	οὗτός	οὗτος	ADJ	Pd	Case=Nom|Gender=Masc|Number=Sing	5	nsubj	_	Ref=JOHN_4.29
 3	ἐστιν	εἰμί	AUX	V-	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	cop	_	LId=1|Ref=JOHN_4.29
 4	ὁ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	5	det	_	Ref=JOHN_4.29
@@ -158543,7 +158543,7 @@
 
 # sent_id = 22477
 # text = μήτι ἀποκτενεῖ ἑαυτόν, ὅτι λέγει·
-1	μήτι	μήτις	ADV	Df	Polarity=Neg	2	advmod	_	Ref=JOHN_8.22|ProielLemma=μήτι
+1	μήτι	μήτι	ADV	Df	Polarity=Neg	2	advmod	_	Ref=JOHN_8.22
 2	ἀποκτενεῖ	ἀποκτείνω	VERB	V-	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin|Voice=Act	0	root	_	Ref=JOHN_8.22
 3	ἑαυτόν	ἑαυτοῦ	PRON	Pk	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs|Reflex=Yes	2	obj	_	Ref=JOHN_8.22|SpaceAfter=No
 4	,	,	PUNCT	Z	_	6	punct	_	Ref=JOHN_8.22
@@ -169288,7 +169288,7 @@
 
 # sent_id = 23205
 # text = μήτι ἐγὼ Ἰουδαῖός εἰμι;
-1	μήτι	μήτις	ADV	Df	Polarity=Neg	3	advmod	_	Ref=JOHN_18.35|ProielLemma=μήτι
+1	μήτι	μήτι	ADV	Df	Polarity=Neg	3	advmod	_	Ref=JOHN_18.35
 2	ἐγὼ	ἐγώ	PRON	Pp	Case=Nom|Gender=Masc|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	Ref=JOHN_18.35
 3	Ἰουδαῖός	Ἰουδαῖος	ADJ	A-	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	0	root	_	Ref=JOHN_18.35
 4	εἰμι	εἰμί	AUX	V-	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	3	cop	_	LId=1|Ref=JOHN_18.35|SpaceAfter=No
@@ -180461,7 +180461,7 @@
 7	,	,	PUNCT	Z	_	17	punct	_	Ref=ACTS_16.37
 8	δείραντες	δέρω	VERB	V-	Aspect=Perf|Case=Nom|Gender=Masc|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	17	advcl	_	Ref=ACTS_16.37
 9	ἡμᾶς	ἐγώ	PRON	Pp	Case=Acc|Gender=Masc|Number=Plur|Person=1|PronType=Prs	8	obj	_	Ref=ACTS_16.37
-10	δημοσίᾳ	δημόσιος	ADV	Df	Degree=Pos	8	advmod	_	Ref=ACTS_16.37|ProielLemma=δημοσίᾳ
+10	δημοσίᾳ	δημοσίᾳ	ADV	Df	Degree=Pos	8	advmod	_	Ref=ACTS_16.37
 11	ἀκατακρίτους	ἀκατάκριτος	ADJ	A-	Case=Acc|Degree=Pos|Gender=Masc|Number=Plur	17	advmod	_	Ref=ACTS_16.37|SpaceAfter=No
 12	,	,	PUNCT	Z	_	11	punct	_	Ref=ACTS_16.37
 13	ἀνθρώπους	ἄνθρωπος	NOUN	Nb	Case=Acc|Gender=Masc|Number=Plur	15	xcomp	_	Ref=ACTS_16.37
@@ -182064,7 +182064,7 @@
 3	τοῖς	ὁ	DET	S-	Case=Dat|Definite=Def|Gender=Masc,Neut|Number=Plur|PronType=Dem	4	det	_	Ref=ACTS_18.28
 4	Ἰουδαίοις	Ἰουδαῖος	ADJ	A-	Case=Dat|Degree=Pos|Gender=Masc|Number=Plur	5	iobj	_	Ref=ACTS_18.28
 5	διακατηλέγχετο	διακατελέγχομαι	VERB	V-	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Mid	0	root	_	Ref=ACTS_18.28
-6	δημοσίᾳ	δημόσιος	ADV	Df	Degree=Pos	7	advmod	_	Ref=ACTS_18.28|ProielLemma=δημοσίᾳ
+6	δημοσίᾳ	δημοσίᾳ	ADV	Df	Degree=Pos	7	advmod	_	Ref=ACTS_18.28
 7	ἐπιδεικνὺς	ἐπιδείκνυμι	VERB	V-	Case=Nom|Gender=Masc|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Act	5	advcl	_	Ref=ACTS_18.28
 8	διὰ	διά	ADP	R-	_	10	case	_	Ref=ACTS_18.28
 9	τῶν	ὁ	DET	S-	Case=Gen|Definite=Def|Number=Plur|PronType=Dem	10	det	_	Ref=ACTS_18.28
@@ -183506,7 +183506,7 @@
 10	καὶ	καί	CCONJ	C-	_	8	cc	_	Ref=ACTS_20.20
 11	διδάξαι	διδάσκω	VERB	V-	Aspect=Perf|Tense=Past|VerbForm=Inf|Voice=Act	8	conj	_	Ref=ACTS_20.20
 12	ὑμᾶς	σύ	PRON	Pp	Case=Acc|Gender=Masc|Number=Plur|Person=2|PronType=Prs	11	obj	_	Ref=ACTS_20.20
-13	δημοσίᾳ	δημόσιος	ADV	Df	Degree=Pos	11	advmod	_	Ref=ACTS_20.20|ProielLemma=δημοσίᾳ
+13	δημοσίᾳ	δημοσίᾳ	ADV	Df	Degree=Pos	11	advmod	_	Ref=ACTS_20.20
 14	καὶ	καί	CCONJ	C-	_	13	cc	_	Ref=ACTS_20.20
 15	κατʼ	κατά	ADP	R-	_	16	case	_	Ref=ACTS_20.20
 16	οἴκους	οἶκος	NOUN	Nb	Case=Acc|Gender=Masc|Number=Plur	13	conj	_	Ref=ACTS_20.20|SpaceAfter=No
@@ -201640,7 +201640,7 @@
 3	ἀλλήλους	ἀλλήλων	PRON	Pc	Case=Acc|Gender=Masc|Number=Plur|PronType=Rcp	2	obj	_	Ref=1COR_7.5|SpaceAfter=No
 4	,	,	PUNCT	Z	_	5	punct	_	Ref=1COR_7.5
 5	εἰ	εἰ	ADV	Df	_	2	advmod	_	LId=1|Ref=1COR_7.5
-6	μήτι	μήτις	ADV	Df	Polarity=Neg	5	advmod	_	Ref=1COR_7.5|ProielLemma=μήτι
+6	μήτι	μήτι	ADV	Df	Polarity=Neg	5	advmod	_	Ref=1COR_7.5
 7	ἂν	ἄν	ADV	Df	_	5	advmod	_	Ref=1COR_7.5
 8	ἐκ	ἐκ	ADP	R-	_	9	case	_	Ref=1COR_7.5
 9	συμφώνου	σύμφωνος	ADJ	A-	Case=Gen|Degree=Pos|Gender=Neut|Number=Sing	5	advmod	_	Ref=1COR_7.5
@@ -208828,7 +208828,7 @@
 1	τοῦτο	οὗτος	ADJ	Pd	Case=Acc|Gender=Neut|Number=Sing	3	obj	_	Ref=2COR_1.17
 2	οὖν	οὖν	ADV	Df	_	8	discourse	_	Ref=2COR_1.17
 3	βουλόμενος	βούλομαι	VERB	V-	Case=Nom|Gender=Masc|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Mid	8	advcl	_	Ref=2COR_1.17
-4	μήτι	μήτις	ADV	Df	Polarity=Neg	8	advmod	_	Ref=2COR_1.17|ProielLemma=μήτι
+4	μήτι	μήτι	ADV	Df	Polarity=Neg	8	advmod	_	Ref=2COR_1.17
 5	ἄρα	ἄρα	ADV	Df	_	8	discourse	_	Ref=2COR_1.17|ProielLemma=ἆρα
 6	τῇ	ὁ	DET	S-	Case=Dat|Definite=Def|Gender=Fem|Number=Sing|PronType=Dem	7	det	_	Ref=2COR_1.17
 7	ἐλαφρίᾳ	ἐλαφρία	NOUN	Nb	Case=Dat|Gender=Fem|Number=Sing	8	iobj	_	Ref=2COR_1.17
@@ -213914,7 +213914,7 @@
 
 # sent_id = 28851
 # text = μήτι ἐπλεονέκτησεν ὑμᾶς Τίτος;
-1	μήτι	μήτις	ADV	Df	Polarity=Neg	2	advmod	_	Ref=2COR_12.18|ProielLemma=μήτι
+1	μήτι	μήτι	ADV	Df	Polarity=Neg	2	advmod	_	Ref=2COR_12.18
 2	ἐπλεονέκτησεν	πλεονεκτέω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	Ref=2COR_12.18
 3	ὑμᾶς	σύ	PRON	Pp	Case=Acc|Gender=Masc|Number=Plur|Person=2|PronType=Prs	2	obj	_	Ref=2COR_12.18
 4	Τίτος	Τίτος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	2	nsubj	_	Ref=2COR_12.18|SpaceAfter=No
@@ -214140,7 +214140,7 @@
 # sent_id = 28867
 # text = εἰ μήτι ἀδόκιμοί ἐστε.
 1	εἰ	εἰ	SCONJ	G-	_	3	mark	_	Ref=2COR_13.5
-2	μήτι	μήτις	ADV	Df	Polarity=Neg	3	advmod	_	Ref=2COR_13.5|ProielLemma=μήτι
+2	μήτι	μήτι	ADV	Df	Polarity=Neg	3	advmod	_	Ref=2COR_13.5
 3	ἀδόκιμοί	ἀδόκιμος	ADJ	A-	Case=Nom|Degree=Pos|Gender=Fem,Masc|Number=Plur	0	root	_	Ref=2COR_13.5
 4	ἐστε	εἰμί	AUX	V-	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	3	cop	_	LId=1|Ref=2COR_13.5|SpaceAfter=No
 5	.	.	PUNCT	Z	_	3	punct	_	Ref=2COR_13.5
@@ -239720,7 +239720,7 @@
 
 # sent_id = 31852
 # text = μήτι ἡ πηγὴ ἐκ τῆς αὐτῆς ὀπῆς βρύει τὸ γλυκὺ καὶ τὸ πικρόν;
-1	μήτι	μήτις	ADV	Df	Polarity=Neg	8	advmod	_	Ref=JAS_3.11|ProielLemma=μήτι
+1	μήτι	μήτι	ADV	Df	Polarity=Neg	8	advmod	_	Ref=JAS_3.11
 2	ἡ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Fem|Number=Sing|PronType=Dem	3	det	_	Ref=JAS_3.11
 3	πηγὴ	πηγή	NOUN	Nb	Case=Nom|Gender=Fem|Number=Sing	8	nsubj	_	Ref=JAS_3.11
 4	ἐκ	ἐκ	ADP	R-	_	7	case	_	Ref=JAS_3.11

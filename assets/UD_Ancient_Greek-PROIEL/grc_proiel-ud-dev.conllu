@@ -15917,7 +15917,7 @@
 2	ἀπεκρίθη	ἀποκρίνω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Pass	0	root	_	Ref=ACTS_10.46
 3	Πέτρος	Πέτρος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	2	nsubj:pass	_	Ref=ACTS_10.46|SpaceAfter=No
 4	,	,	PUNCT	Z	_	8	punct	_	Ref=ACTS_10.46
-5	μήτι	μήτις	ADV	Df	Polarity=Neg	8	advmod	_	Ref=ACTS_10.47|ProielLemma=μήτι
+5	μήτι	μήτι	ADV	Df	Polarity=Neg	8	advmod	_	Ref=ACTS_10.47
 6	τὸ	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	7	det	_	Ref=ACTS_10.47
 7	ὕδωρ	ὕδωρ	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	9	obj	_	Ref=ACTS_10.47
 8	δύναται	δύναμαι	VERB	V-	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Mid	2	parataxis	_	Ref=ACTS_10.47
