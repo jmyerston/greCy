@@ -67,6 +67,14 @@ the training split of these texts; "tagger-unseen" scores only their dev/test se
 | Revelation | 11,034 | 9.9 | 98.88 | **99.23** | 93.86 | 98.94 | 99.76 |
 | Pauline letters and Hebrews | 23,432 | 12.6 | 97.91 | **99.15** | 94.77 | 99.38 | 99.84 |
 
+After the rulings on the held-out disagreements (Dec 8, greCy e30ca67: comparatives under the
+positive, Ἴων → Ἴωνες, Ἱερουσαλήμ → Ἱεροσόλυμα, Δαυείδ → Δαυίδ, ἐπείρομαι → ἐπέρομαι, χράομαι →
+χράω, gold εἶμι and μακράν fixes): Herodotus **97.45** (unseen 94.70), New Testament **98.82**
+(95.16), Matthew 99.36, Mark 99.33, Luke 99.21, John 99.68, Acts 98.98, Revelation 99.23, Paul
+99.14; all units per token 98.56. The gold and the tables now agree on these words; the
+errors left on them come from forms the held-out tables lack, where the fallback (Morpheus,
+name rules) returns a lemma the rule file would have changed (Ἱερουσαλήμ, Δαυείδ, πλέον → πλειών).
+
 Proper nouns are the weakest class (Herodotus 92.4, New Testament 86.6). Many remaining errors
 are disagreements between the converted gold and the tables rather than lemmatizer mistakes
 (e.g. Ἴωνες vs Ἴων, Ἱερουσαλήμ vs Ἱεροσόλυμα, Πειλᾶτος vs Πιλᾶτος); see
