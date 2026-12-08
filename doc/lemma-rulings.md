@@ -27,7 +27,6 @@ the last column) and is applied to the tables and the gold standard.
 | ἔργω | ἔργον | the verb "shut in" (= εἴργω), not the noun | 8 Dec 2026 | `ind.ergo` |
 | θνῄσκω | ἀποθνῄσκω | two different headwords | 8 Dec 2026 | `ind.thnesko` |
 | δούλη | δοῦλος | own entry in Bailly | 8 Dec 2026 | `ind.doule` |
-| βράχος | βάτραχος | the Byzantine noun "shallows" (Bailly) keeps its own lemma; the classical plural forms (βραχέα, βραχέων, βράχεσι: Hdt. 4.179) go under βραχύς (Bailly: "βραχέα, v. βραχύς, fin.") | 8 Dec 2026 | `ind.brachos` |
 | συβαρίζω | συβριάζω | "live like a Sybarite", Bailly's headword | 8 Dec 2026 | `ind.sybarizo` |
 | μήτι | μήτις | adverb rule (the rule alone misses it: LSJ's μήτις entry reads as an adverb entry) | 8 Dec 2026 | `ind.meti` |
 | πιπράσκω | πέρνημι | | 8 Dec 2026 | `ind.pipraskō` |
@@ -71,4 +70,5 @@ Logeion's parse), μήτι (was → μήτις) and δημοσίᾳ (was → δ�
 | πλατεῖα, πρωΐα ... | NOUN → own lemma; ADJ → the adjective (πλατύς, πρώϊος) | 7 Dec 2026 | `pos.substantivized` | `noun`, `adj` |
 | αὐτοῦ | ADV → αὐτοῦ; PRON, DET, ADJ → αὐτός | 8 Dec 2026 | `pos.autou` | `adv` |
 | μέλαν | NOUN ("ink", LSJ's own entry) → μέλαν; ADJ → μέλας | 8 Dec 2026 | `pos.melan` | `noun` |
+| βράχος (βραχέα ...) | NOUN ("shallows", Bailly's neuter noun) → βράχος; ADJ → βραχύς; never βάτραχος | 8 Dec 2026 | `pos.brachos` | `noun` |
 | τῇ, ἄλλῃ, ἀκμήν, ἀρχήν, δημοσίᾳ, μήτι | ADV → the adverb; otherwise ὁ, ἄλλος, ἀκμή, ἀρχή, δημόσιος, μήτις | 8 Dec 2026 | `adv.nominal` | `adv` |

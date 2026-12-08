@@ -29402,7 +29402,7 @@
 5	,	,	PUNCT	Z	_	3	punct	_	Ref=4.179.2
 6	ἐν	ἐν	ADP	R-	_	8	case	_	Ref=4.179.2
 7	τοῖσι	ὁ	DET	S-	Case=Dat|Definite=Def|Gender=Masc,Neut|Number=Plur|PronType=Dem	8	det	_	Ref=4.179.2
-8	βράχεσι	βραχύς	NOUN	Nb	Case=Dat|Gender=Neut|Number=Plur	9	xcomp	_	Ref=4.179.2|ProielLemma=βράχος
+8	βράχεσι	βράχος	NOUN	Nb	Case=Dat|Gender=Neut|Number=Plur	9	xcomp	_	Ref=4.179.2
 9	γενέσθαι	γίγνομαι	VERB	V-	Aspect=Perf|Tense=Past|VerbForm=Inf|Voice=Mid	0	root	_	Ref=4.179.2
 10	λίμνης	λίμνη	NOUN	Nb	Case=Gen|Gender=Fem|Number=Sing	8	nmod	_	Ref=4.179.2
 11	τῆς	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Fem|Number=Sing|PronType=Dem	12	det	_	Ref=4.179.2
@@ -29453,7 +29453,7 @@
 9	τε	τε	CCONJ	C-	_	13	cc	_	Ref=4.179.3
 10	διέκπλοον	διέκπλοος	NOUN	Nb	Case=Acc|Gender=Masc|Number=Sing	13	obj	_	Ref=4.179.3
 11	τῶν	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Plur|PronType=Dem	12	det	_	Ref=4.179.3
-12	βραχέων	βραχύς	NOUN	Nb	Case=Gen|Gender=Neut|Number=Plur	10	nmod	_	Ref=4.179.3|ProielLemma=βράχος
+12	βραχέων	βράχος	NOUN	Nb	Case=Gen|Gender=Neut|Number=Plur	10	nmod	_	Ref=4.179.3
 13	δεικνύναι	δείκνυμι	VERB	V-	Tense=Pres|VerbForm=Inf|Voice=Act	0	root	_	Ref=4.179.3
 14	τὸν	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	15	det	_	Ref=4.179.3
 15	Τρίτωνά	Τρίτων	PROPN	Ne	Case=Acc|Gender=Masc|Number=Sing	13	obj	_	Ref=4.179.3
