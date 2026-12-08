@@ -9,7 +9,7 @@ when it is initialized. The configs load them with `spacy.LookupsDataLoader.v1`.
 | File | Shape | Size (Dec 2026) | Used for |
 |---|---|---|---|
 | `grc_lemma_lookup.json` | `{form: lemma}` | 1.2 million forms | Step 2, the lookup |
-| `grc_lemma_exc.json` | `{pos: {form: [lemma]}}`, pos = lowercase UPOS | propn 708, noun 40, adj 40, adv 7 | Step 1 (non-names) and the name step |
+| `grc_lemma_exc.json` | `{pos: {form: [lemma]}}`, pos = lowercase UPOS | propn 708, noun 40, adj 40, adv 11 | Step 1 (non-names) and the name step |
 | `grc_lemma_index.json` | `{"propn": [names]}` | 30,421 names | Known names, for the name rules |
 | `grc_lemma_rules.json` | `{rule_set: [[old_suffix, new_suffix], ...]}` | 46 rule sets | Suffix rules for names |
 | `grc_lemma_rules_groups.json` | `{"propn": [[rule_set, [Feat=Val, ...]], ...]}` | 46 groups | Which rule sets apply to which case/number/gender |
@@ -57,7 +57,7 @@ reading goes into the exception table.
 * `noun`, `adj`, `adv`, ...: forms whose lemma depends on the predicted part of speech. These
   are checked before the lookup. At present: the forms of ἱερόν (noun → ἱερόν, adjective →
   ἱερός), substantivized adjectives with a dictionary entry of their own, and the adverbs
-  αὐτοῦ, τῇ, ἄλλῃ, ἀκμήν, ἀρχήν, which share their form with a case of a pronoun or noun.
+  αὐτοῦ, τῇ, ἄλλῃ, ἀκμήν, ἀρχήν, δημοσίᾳ, μήτι, which share their form with a case of a pronoun or noun.
 
 A new decision that depends on part of speech belongs here, not in the lookup table.
 

@@ -37,7 +37,7 @@ Two things never decide a headword:
 Only Logeion answers stored from Logeion itself are used. Lookups done by hand in a browser
 are not evidence. Where the person responsible for the convention has read a parse on Logeion
 themselves, it is recorded in the rule file (`person_parses`: ἔσοδος → εἴσοδος, ἐπειδάν → ἐπεί,
-πάντοτε → πᾶς, ἰδού → ὁράω, ταμεῖον stays).
+ἰδού → ὁράω, ταμεῖον stays).
 
 **Logeion's parse needs a dictionary link (trial, Dec 8).** At the level of the lemma, Logeion's
 parse is accepted only if the word's own LSJ or Bailly entry names the word it is parsed under;
@@ -97,7 +97,7 @@ or fixed case forms used as adverbs:
 | dative in -ῃ | πάντῃ, ἄλλῃ, τῇ | πᾶς, ἄλλος, ὁ |
 | genitive | αὐτοῦ "here, there" | αὐτός |
 | accusative | ἀρχήν "at all", ἀκμήν "still" | ἀρχή, ἀκμή |
-| other | μεγαλωστί, σάφα, ἐπίπαν, οὔτι | μέγας, σαφής, πᾶς, οὔτις |
+| other | μεγαλωστί, σάφα, ἐπίπαν, οὔτι, μήτι, δημοσίᾳ | μέγας, σαφής, πᾶς, οὔτις, μήτις, δημόσιος |
 
 The rule applies when the word is tagged ADV, is a headword in LSJ or Bailly, and Logeion parses
 it under a noun, adjective or pronoun. It does not apply to:
@@ -105,12 +105,11 @@ it under a noun, adjective or pronoun. It does not apply to:
 * -ως adverbs (rules a and b);
 * spelling variants that differ only in accent or form (νυν → νῦν, νυνί → νῦν);
 * adverbs whose parse is itself an adverb, particle or conjunction (ἐχθές → χθές, ἐξαπίνης →
-  ἐξαίφνης, τοιγαροῦν → τοιγάρ);
-* μήτι → μήτις and δημοσίᾳ → δημόσιος, decided earlier with the function words (section 5).
+  ἐξαίφνης, τοιγαροῦν → τοιγάρ).
 
 Several of these adverbs share their written form with a case of the word they come from
 (αὐτοῦ is also the genitive of αὐτός; ἀρχήν is also the accusative of ἀρχή; τῇ is also the
-dative of the article). For these the part of speech decides: the lookup table keeps the
+dative of the article; δημοσίᾳ is also the dative of δημόσιος). For these the part of speech decides: the lookup table keeps the
 nominal reading, and an exception for ADV gives the adverb (see
 [lemma-tables.md](lemma-tables.md)).
 
@@ -125,7 +124,8 @@ Bailly, and are not part of the noun's or pronoun's inflection.
   ὑμεῖς, ὑμῖν → σύ.
 * The indefinite pronoun is τις, the interrogative τίς; the accent of the form decides.
 * **Function words that the dictionaries file under another word follow Logeion's parse**
-  (`xref.function_logeion`): ἐπειδή → ἐπεί, διόπερ → διό, μήτι → μήτις, δημοσίᾳ → δημόσιος.
+  (`xref.function_logeion`): ἐπειδή → ἐπεί, διόπερ → διό. Adverbs such as μήτι and δημοσίᾳ
+  are not covered here but by the adverb rule (section 4c): they keep their own lemma.
   Where Logeion parses the word as itself, it keeps its own lemma: μάλιστα, μᾶλλον, μέντοι.
 * Exceptions: the reflexive ἕ keeps its own lemma (Logeion parses it as οὗ "where", which
   would merge two different words); καθάπερ → καθά, following LSJ (no stored Logeion answer).
