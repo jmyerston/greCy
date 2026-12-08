@@ -90,3 +90,10 @@ Proper nouns are the weakest class (Herodotus 92.4, New Testament 86.6). Many re
 are disagreements between the converted gold and the tables rather than lemmatizer mistakes
 (e.g. Ἴωνες vs Ἴων, Ἱερουσαλήμ vs Ἱεροσόλυμα, Πειλᾶτος vs Πιλᾶτος); see
 `metrics/heldout/UNIT.json` for the most frequent errors.
+
+With exact proper-name matching (no accent- or itacism-lenient respelling; the name form is the
+token's NORM from spaCy's grc language) and Semitic NT names under their ει headword where the
+corpus attests it (Δαυείδ, Πειλᾶτος, Ἠλείας ...; ι spellings are lookup surface forms), greCy
+fcd6043: Herodotus **98.16** (PROPN 93.2), New Testament **99.10** (PROPN 92.8), Matthew 99.56,
+Mark 99.49, Luke 99.42, John 99.73, Acts 99.10, Revelation 99.37, Paul 99.19; all units per token
+98.92 (unseen forms 95.77).
