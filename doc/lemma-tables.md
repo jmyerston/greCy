@@ -13,6 +13,7 @@ when it is initialized. The configs load them with `spacy.LookupsDataLoader.v1`.
 | `grc_lemma_index.json` | `{"propn": [names]}` | 30,421 names | Known names, for the name rules |
 | `grc_lemma_rules.json` | `{rule_set: [[old_suffix, new_suffix], ...]}` | 46 rule sets | Suffix rules for names |
 | `grc_lemma_rules_groups.json` | `{"propn": [[rule_set, [Feat=Val, ...]], ...]}` | 46 groups | Which rule sets apply to which case/number/gender |
+| `grc_lemma_redirect.json` | `{lemma: lemma}` | 2,180 lemmata | Step 5: fallback lemmata through the rule file (optional table; rebuild with `build_lemma_redirect.py` after rule-file changes) |
 | `grc_lexeme_norm.json` | `{form: norm}` | 3,527 | Token norms (`[initialize.lookups]`) |
 | `grc_propn_attic.tsv` | name → Attic name, with source | | Record of the Ionic → Attic name respellings |
 
