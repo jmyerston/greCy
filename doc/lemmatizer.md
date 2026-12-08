@@ -17,6 +17,11 @@ For each token the lemmatizer does the following, in this order.
    (ἱερῶι, τῆι, ἀποδῶι), is read with iota subscript (ἱερῷ, τῇ, ἀποδῷ). η or ω followed by a
    bare ι is always converted; α only when it carries the accent (ᾶι → ᾷ), since αι is
    otherwise a diphthong (καί).
+1. **Article, relative and dative οἱ** (DET and PRON tokens). The forms of ὁ and ὅς are told
+   apart by the tagger's features, following the PROIEL gold: forms in τ- and the unaccented
+   ὁ ἡ οἱ αἱ → ὁ (also where Herodotus uses them as relatives); the accented ὅ ἥ οἵ αἵ ἅ → ὅς
+   when tagged PronType=Rel, otherwise ὁ (οἳ μὲν … οἳ δέ); οἱ tagged as a dative pronoun → ἕ
+   ("to him"); other relative forms (οὗ, ᾧ, ἧς …) → ὅς when tagged PronType=Rel. Final.
 1. **Part-of-speech exceptions** (`lemma_exc`, not for proper nouns). If the token's form is
    listed under its predicted part of speech, that lemma is final. This is where words whose
    lemma depends on the part of speech are settled: ἱερόν as a noun → ἱερόν, as an adjective

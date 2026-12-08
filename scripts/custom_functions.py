@@ -506,6 +506,36 @@ class MorpheusModel:
 # ---------------------------------------------------------------------------------------------
 # The lemmatizer
 # ---------------------------------------------------------------------------------------------
+# Article, relative and the dative οἱ: one spelling, several lemmata, which the tagger's
+# features tell apart (the PROIEL gold convention). Forms in τ- and the unaccented ὁ ἡ οἱ αἱ are
+# the article (ὁ), also where Herodotus uses them as relatives; the accented ὅ ἥ οἵ αἵ ἅ are the
+# relative ὅς when the tagger says PronType=Rel and the article/demonstrative ὁ otherwise
+# (οἳ μὲν ... οἳ δέ); οἱ as a dative pronoun is ἕ ("to him"). Other relative forms (οὗ, ᾧ, ἧς ...)
+# become ὅς only when tagged PronType=Rel. Only DET and PRON tokens.
+_ARTICLE = frozenset("ὁ ἡ τό τοῦ τῆς τῷ τῇ τόν τήν οἱ αἱ τά τῶν τοῖς ταῖς τούς τάς τώ τοῖν ταῖν "
+                     "τοῖσι τῇσι τῆσι".split())
+_REL_OR_DEM = frozenset("ὅ ἥ οἵ αἵ ἅ".split())
+_RELATIVE = frozenset("ὅς οὗ ἧς ᾧ ᾗ ὅν ἥν ὧν οἷς αἷς οὕς ἅς οἷσι ᾗσι ᾗς".split())
+
+
+def _article_or_relative(text: str, token) -> Optional[str]:
+    if token.pos_ not in ("DET", "PRON"):
+        return None
+    f = _ud.normalize("NFC", _ud.normalize("NFD", text).replace(_GRAVE, _ACUTE)).lower()
+    if f not in _ARTICLE and f not in _REL_OR_DEM and f not in _RELATIVE:
+        return None
+    rel = "Rel" in token.morph.get("PronType")
+    if f == "οἱ" and token.pos_ == "PRON" and "Dat" in token.morph.get("Case"):
+        return "ἕ"
+    if f.startswith("τ"):
+        return "ὁ"
+    if rel:
+        return "ὅς"
+    if f in _ARTICLE or f in _REL_OR_DEM:
+        return "ὁ"
+    return None
+
+
 class AncientGreekLemmatizer(Lemmatizer):
     """Ancient Greek lemmatizer: spaCy's Lemmatizer, mode "rule", with the steps described at
     the top of this file (lookup, Morpheus, names)."""
@@ -550,6 +580,10 @@ class AncientGreekLemmatizer(Lemmatizer):
             return self.cache[cache_key]
         text = _subscript(token.text)  # papyrus spelling: ἱερῶι is looked up as ἱερῷ
         pos = token.pos_.lower()
+        art = _article_or_relative(text, token)
+        if art:
+            self.cache[cache_key] = [art]
+            return [art]
         if pos != "propn":
             # lemma_exc is keyed by part of speech, as in spaCy's rule lemmatizers: a form whose
             # lemma depends on its part of speech (ἱερόν: NOUN -> ἱερόν, ADJ -> ἱερός) is settled here
