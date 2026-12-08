@@ -91738,7 +91738,7 @@
 3	Ἰησοῦ	Ἰησοῦς	PROPN	Ne	Case=Gen|Gender=Masc|Number=Sing	2	nmod	_	Ref=MATT_1.1
 4	Χριστοῦ	Χριστός	PROPN	Ne	Case=Gen|Gender=Masc|Number=Sing	3	flat:name	_	Ref=MATT_1.1
 5	υἱοῦ	υἱός	NOUN	Nb	Case=Gen|Gender=Masc|Number=Sing	3	appos	_	Ref=MATT_1.1
-6	Δαυεὶδ	Δαυίδ	PROPN	Ne	_	5	nmod	_	Ref=MATT_1.1|ProielLemma=Δαυίδ
+6	Δαυεὶδ	Δαυείδ	PROPN	Ne	_	5	nmod	_	Ref=MATT_1.1|ProielLemma=Δαυίδ
 7	υἱοῦ	υἱός	NOUN	Nb	Case=Gen|Gender=Masc|Number=Sing	6	appos	_	Ref=MATT_1.1
 8	Ἀβραάμ	Ἀβραάμ	PROPN	Ne	_	7	nmod	_	Ref=MATT_1.1|SpaceAfter=No
 9	.	.	PUNCT	Z	_	1	punct	_	Ref=MATT_1.1
@@ -91836,14 +91836,14 @@
 89	δὲ	δέ	ADV	Df	_	90	discourse	_	Ref=MATT_1.6
 90	ἐγέννησεν	γεννάω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	2	parataxis	_	Ref=MATT_1.6
 91	τὸν	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	92	det	_	Ref=MATT_1.6
-92	Δαυεὶδ	Δαυίδ	PROPN	Ne	_	90	obj	_	Ref=MATT_1.6|ProielLemma=Δαυίδ
+92	Δαυεὶδ	Δαυείδ	PROPN	Ne	_	90	obj	_	Ref=MATT_1.6|ProielLemma=Δαυίδ
 93	τὸν	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	94	det	_	Ref=MATT_1.6
 94	βασιλέα	βασιλεύς	NOUN	Nb	Case=Acc|Gender=Masc|Number=Sing	92	appos	_	Ref=MATT_1.6|SpaceAfter=No
 95	.	.	PUNCT	Z	_	90	punct	_	Ref=MATT_1.6
 
 # sent_id = 47600+47601+47602+47603+47604+47605+47606+47607+47608+47609+47610+47611+47612+47613
 # text = Δαυεὶδ δὲ ἐγέννησεν τὸν Σολομῶνα ἐκ τῆς τοῦ Οὐρίου, Σολομὼν δὲ ἐγέννησεν τὸν Ῥοβοάμ, Ῥοβοὰμ δὲ ἐγέννησεν τὸν Ἀβιά, Ἀβιὰ δὲ ἐγέννησεν τὸν Ἀσάφ, Ἀσὰφ δὲ ἐγέννησεν τὸν Ἰωσαφάτ, Ἰωσαφὰτ δὲ ἐγέννησεν τὸν Ἰωράμ, Ἰωρὰμ δὲ ἐγέννησεν τὸν Ὀζείαν, Ὀζείας δὲ ἐγέννησεν τὸν Ἰωαθάμ, Ἰωαθὰμ δὲ ἐγέννησεν τὸν Ἀχάζ, Ἀχὰζ δὲ ἐγέννησεν τὸν Ἑζεκίαν, Ἑζεκίας δὲ ἐγέννησεν τὸν Μανασσῆ, Μανασσῆς δὲ ἐγέννησεν τὸν Ἀμώς, Ἀμὼς δὲ ἐγέννησεν τὸν Ἰωσείαν, Ἰωσείας δὲ ἐγέννησεν τὸν Ἰεχονίαν καὶ τοὺς ἀδελφοὺς αὐτοῦ ἐπὶ τῆς μετοικεσίας Βαβυλῶνος.
-1	Δαυεὶδ	Δαυίδ	PROPN	Ne	_	3	nsubj	_	Ref=MATT_1.6|ProielLemma=Δαυίδ
+1	Δαυεὶδ	Δαυείδ	PROPN	Ne	_	3	nsubj	_	Ref=MATT_1.6|ProielLemma=Δαυίδ
 2	δὲ	δέ	ADV	Df	_	3	discourse	_	Ref=MATT_1.6
 3	ἐγέννησεν	γεννάω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	Ref=MATT_1.6
 4	τὸν	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	5	det	_	Ref=MATT_1.6
@@ -91887,9 +91887,9 @@
 42	δὲ	δέ	ADV	Df	_	43	discourse	_	Ref=MATT_1.8
 43	ἐγέννησεν	γεννάω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	3	parataxis	_	Ref=MATT_1.8
 44	τὸν	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	45	det	_	Ref=MATT_1.8
-45	Ὀζείαν	Ὀζίας	PROPN	Ne	Case=Acc|Gender=Masc|Number=Sing	43	obj	_	Ref=MATT_1.8|SpaceAfter=No
+45	Ὀζείαν	Ὀζείας	PROPN	Ne	Case=Acc|Gender=Masc|Number=Sing	43	obj	_	Ref=MATT_1.8|SpaceAfter=No|ProielLemma=Ὀζίας
 46	,	,	PUNCT	Z	_	49	punct	_	Ref=MATT_1.8
-47	Ὀζείας	Ὀζίας	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	49	nsubj	_	Ref=MATT_1.9
+47	Ὀζείας	Ὀζείας	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	49	nsubj	_	Ref=MATT_1.9|ProielLemma=Ὀζίας
 48	δὲ	δέ	ADV	Df	_	49	discourse	_	Ref=MATT_1.9
 49	ἐγέννησεν	γεννάω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	3	parataxis	_	Ref=MATT_1.9
 50	τὸν	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	51	det	_	Ref=MATT_1.9
@@ -91923,9 +91923,9 @@
 78	δὲ	δέ	ADV	Df	_	79	discourse	_	Ref=MATT_1.10
 79	ἐγέννησεν	γεννάω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	3	parataxis	_	Ref=MATT_1.10
 80	τὸν	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	81	det	_	Ref=MATT_1.10
-81	Ἰωσείαν	Ἰωσίας	PROPN	Ne	Case=Acc|Gender=Masc|Number=Sing	79	obj	_	Ref=MATT_1.10|SpaceAfter=No
+81	Ἰωσείαν	Ἰωσείας	PROPN	Ne	Case=Acc|Gender=Masc|Number=Sing	79	obj	_	Ref=MATT_1.10|SpaceAfter=No|ProielLemma=Ἰωσίας
 82	,	,	PUNCT	Z	_	85	punct	_	Ref=MATT_1.10
-83	Ἰωσείας	Ἰωσίας	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	85	nsubj	_	Ref=MATT_1.11
+83	Ἰωσείας	Ἰωσείας	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	85	nsubj	_	Ref=MATT_1.11|ProielLemma=Ἰωσίας
 84	δὲ	δέ	ADV	Df	_	85	discourse	_	Ref=MATT_1.11
 85	ἐγέννησεν	γεννάω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	3	parataxis	_	Ref=MATT_1.11
 86	τὸν	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	87	det	_	Ref=MATT_1.11
@@ -91968,9 +91968,9 @@
 24	δὲ	δέ	ADV	Df	_	25	discourse	_	Ref=MATT_1.13
 25	ἐγέννησεν	γεννάω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	7	parataxis	_	Ref=MATT_1.13
 26	τὸν	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	27	det	_	Ref=MATT_1.13
-27	Ἐλιακείμ	Ἐλιακίμ	PROPN	Ne	_	25	obj	_	Ref=MATT_1.13|SpaceAfter=No
+27	Ἐλιακείμ	Ἐλιακείμ	PROPN	Ne	_	25	obj	_	Ref=MATT_1.13|SpaceAfter=No|ProielLemma=Ἐλιακίμ
 28	,	,	PUNCT	Z	_	25	punct	_	Ref=MATT_1.13
-29	Ἐλιακεὶμ	Ἐλιακίμ	PROPN	Ne	_	31	nsubj	_	Ref=MATT_1.13
+29	Ἐλιακεὶμ	Ἐλιακείμ	PROPN	Ne	_	31	nsubj	_	Ref=MATT_1.13|ProielLemma=Ἐλιακίμ
 30	δὲ	δέ	ADV	Df	_	31	discourse	_	Ref=MATT_1.13
 31	ἐγέννησεν	γεννάω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	7	parataxis	_	Ref=MATT_1.13
 32	τὸν	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	33	det	_	Ref=MATT_1.13
@@ -91986,9 +91986,9 @@
 42	δὲ	δέ	ADV	Df	_	43	discourse	_	Ref=MATT_1.14
 43	ἐγέννησεν	γεννάω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	7	parataxis	_	Ref=MATT_1.14
 44	τὸν	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	45	det	_	Ref=MATT_1.14
-45	Ἀχείμ	Ἀχίμ	PROPN	Ne	_	43	obj	_	Ref=MATT_1.14|SpaceAfter=No
+45	Ἀχείμ	Ἀχείμ	PROPN	Ne	_	43	obj	_	Ref=MATT_1.14|SpaceAfter=No|ProielLemma=Ἀχίμ
 46	,	,	PUNCT	Z	_	49	punct	_	Ref=MATT_1.14
-47	Ἀχεὶμ	Ἀχίμ	PROPN	Ne	_	49	nsubj	_	Ref=MATT_1.14
+47	Ἀχεὶμ	Ἀχείμ	PROPN	Ne	_	49	nsubj	_	Ref=MATT_1.14|ProielLemma=Ἀχίμ
 48	δὲ	δέ	ADV	Df	_	49	discourse	_	Ref=MATT_1.14
 49	ἐγέννησεν	γεννάω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	7	parataxis	_	Ref=MATT_1.14
 50	τὸν	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	51	det	_	Ref=MATT_1.14
@@ -92039,13 +92039,13 @@
 5	ἀπὸ	ἀπό	ADP	R-	_	6	case	_	Ref=MATT_1.17
 6	Ἀβραὰμ	Ἀβραάμ	PROPN	Ne	_	9	obl	_	Ref=MATT_1.17
 7	ἕως	ἕως	ADP	R-	_	8	case	_	Ref=MATT_1.17
-8	Δαυεὶδ	Δαυίδ	PROPN	Ne	_	9	obl	_	Ref=MATT_1.17|ProielLemma=Δαυίδ
+8	Δαυεὶδ	Δαυείδ	PROPN	Ne	_	9	obl	_	Ref=MATT_1.17|ProielLemma=Δαυίδ
 9	γενεαὶ	γενεά	NOUN	Nb	Case=Nom|Gender=Fem|Number=Plur	0	root	_	Ref=MATT_1.17
 10	δεκατέσσαρες	δεκατέσσαρες	NUM	Ma	Case=Nom|Gender=Fem,Masc|Number=Plur	9	nummod	_	Ref=MATT_1.17|SpaceAfter=No
 11	,	,	PUNCT	Z	_	12	punct	_	Ref=MATT_1.17
 12	καὶ	καί	CCONJ	C-	_	9	cc	_	Ref=MATT_1.17
 13	ἀπὸ	ἀπό	ADP	R-	_	14	case	_	Ref=MATT_1.17
-14	Δαυεὶδ	Δαυίδ	PROPN	Ne	_	19	obl	_	Ref=MATT_1.17|ProielLemma=Δαυίδ
+14	Δαυεὶδ	Δαυείδ	PROPN	Ne	_	19	obl	_	Ref=MATT_1.17|ProielLemma=Δαυίδ
 15	ἕως	ἕως	ADP	R-	_	17	case	_	Ref=MATT_1.17
 16	τῆς	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Fem|Number=Sing|PronType=Dem	17	det	_	Ref=MATT_1.17
 17	μετοικεσίας	μετοικεσία	NOUN	Nb	Case=Gen|Gender=Fem|Number=Sing	19	obl	_	Ref=MATT_1.17
@@ -92139,7 +92139,7 @@
 13	,	,	PUNCT	Z	_	19	punct	_	Ref=MATT_1.20
 14	Ἰωσὴφ	Ἰωσήφ	PROPN	Ne	_	19	vocative	_	Ref=MATT_1.20
 15	υἱὸς	υἱός	NOUN	Nb	Case=Nom|Gender=Masc|Number=Sing	14	appos	_	Ref=MATT_1.20
-16	Δαυείδ	Δαυίδ	PROPN	Ne	_	15	nmod	_	Ref=MATT_1.20|SpaceAfter=No|ProielLemma=Δαυίδ
+16	Δαυείδ	Δαυείδ	PROPN	Ne	_	15	nmod	_	Ref=MATT_1.20|SpaceAfter=No|ProielLemma=Δαυίδ
 17	,	,	PUNCT	Z	_	14	punct	_	Ref=MATT_1.20
 18	μὴ	μή	ADV	Df	Polarity=Neg	19	advmod	_	Ref=MATT_1.20
 19	φοβηθῇς	φοβέω	VERB	V-	Aspect=Perf|Mood=Sub|Number=Sing|Person=2|Tense=Past|VerbForm=Fin|Voice=Pass	10	parataxis	_	Ref=MATT_1.20
@@ -93571,7 +93571,7 @@
 12	ὁρίοις	ὅριον	NOUN	Nb	Case=Dat|Gender=Neut|Number=Plur	8	appos	_	Ref=MATT_4.13
 13	Ζαβουλὼν	Ζαβουλών	PROPN	Ne	_	12	nmod	_	Ref=MATT_4.13
 14	καὶ	καί	CCONJ	C-	_	13	cc	_	Ref=MATT_4.13
-15	Νεφθαλείμ	Νεφθαλίμ	PROPN	Ne	_	13	conj	_	Ref=MATT_4.13|SpaceAfter=No
+15	Νεφθαλείμ	Νεφθαλείμ	PROPN	Ne	_	13	conj	_	Ref=MATT_4.13|SpaceAfter=No|ProielLemma=Νεφθαλίμ
 16	,	,	PUNCT	Z	_	18	punct	_	Ref=MATT_4.13
 17	ἵνα	ἵνα	SCONJ	G-	_	18	mark	_	Ref=MATT_4.14
 18	πληρωθῇ	πληρόω	VERB	V-	Aspect=Perf|Mood=Sub|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Pass	6	advcl	_	Ref=MATT_4.14
@@ -93590,7 +93590,7 @@
 2	Ζαβουλὼν	Ζαβουλών	PROPN	Ne	_	1	appos	_	Ref=MATT_4.15
 3	καὶ	καί	CCONJ	C-	_	1	cc	_	Ref=MATT_4.15
 4	γῆ	γῆ	NOUN	Nb	Case=Voc|Gender=Fem|Number=Sing	1	conj	_	Ref=MATT_4.15
-5	Νεφθαλείμ	Νεφθαλίμ	PROPN	Ne	_	4	appos	_	Ref=MATT_4.15|SpaceAfter=No
+5	Νεφθαλείμ	Νεφθαλείμ	PROPN	Ne	_	4	appos	_	Ref=MATT_4.15|SpaceAfter=No|ProielLemma=Νεφθαλίμ
 6	,	,	PUNCT	Z	_	7	punct	_	Ref=MATT_4.15
 7	ὁδὸν	ὁδός	NOUN	Nb	Case=Acc|Gender=Fem|Number=Sing	1	appos	_	Ref=MATT_4.15
 8	θαλάσσης	θάλασσα	NOUN	Nb	Case=Gen|Gender=Fem|Number=Sing	7	nmod	_	Ref=MATT_4.15|SpaceAfter=No
@@ -96034,7 +96034,7 @@
 15	ἡμᾶς	ἐγώ	PRON	Pp	Case=Acc|Gender=Fem,Masc|Number=Plur|Person=1|PronType=Prs	14	obj	_	Ref=MATT_9.27|SpaceAfter=No
 16	,	,	PUNCT	Z	_	17	punct	_	Ref=MATT_9.27
 17	υἱὸς	υἱός	NOUN	Nb	Case=Nom|Gender=Masc|Number=Sing	14	vocative	_	Ref=MATT_9.27
-18	Δαυείδ	Δαυίδ	PROPN	Ne	_	17	nmod	_	Ref=MATT_9.27|SpaceAfter=No|ProielLemma=Δαυίδ
+18	Δαυείδ	Δαυείδ	PROPN	Ne	_	17	nmod	_	Ref=MATT_9.27|SpaceAfter=No|ProielLemma=Δαυίδ
 19	.	.	PUNCT	Z	_	14	punct	_	Ref=MATT_9.27
 
 # sent_id = 47807+47808
@@ -97577,7 +97577,7 @@
 16	,	,	PUNCT	Z	_	19	punct	_	Ref=MATT_11.14
 17	αὐτός	αὐτός	ADJ	Pd	Case=Nom|Gender=Masc|Number=Sing	19	nsubj	_	Ref=MATT_11.14
 18	ἐστιν	εἰμί	AUX	V-	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	19	cop	_	LId=1|Ref=MATT_11.14
-19	Ἡλείας	Ἠλίας	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	10	conj	_	Ref=MATT_11.14|ProielLemma=Ἡλίας
+19	Ἡλείας	Ἠλείας	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	10	conj	_	Ref=MATT_11.14|ProielLemma=Ἡλίας
 20	ὁ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	21	det	_	Ref=MATT_11.14
 21	μέλλων	μέλλω	VERB	V-	Case=Nom|Gender=Masc|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Act	19	appos	_	Ref=MATT_11.14
 22	ἔρχεσθαι	ἔρχομαι	VERB	V-	Tense=Pres|VerbForm=Inf|Voice=Mid	21	xcomp	_	Ref=MATT_11.14|SpaceAfter=No
@@ -97717,7 +97717,7 @@
 1	οὐαί	οὐαί	INTJ	I-	_	0	root	_	Ref=MATT_11.21
 2	σοι	σύ	PRON	Pp	Case=Dat|Gender=Fem,Masc|Number=Sing|Person=2|PronType=Prs	1	iobj	_	Ref=MATT_11.21|SpaceAfter=No
 3	,	,	PUNCT	Z	_	4	punct	_	Ref=MATT_11.21
-4	Χοραζείν	Χοραζίν	PROPN	Ne	_	1	vocative	_	Ref=MATT_11.21|SpaceAfter=No
+4	Χοραζείν	Χοραζείν	PROPN	Ne	_	1	vocative	_	Ref=MATT_11.21|SpaceAfter=No|ProielLemma=Χοραζίν
 5	,	,	PUNCT	Z	_	6	punct	_	Ref=MATT_11.21
 6	οὐαί	οὐαί	INTJ	I-	_	1	parataxis	_	Ref=MATT_11.21
 7	σοι	σύ	PRON	Pp	Case=Dat|Gender=Fem,Masc|Number=Sing|Person=2|PronType=Prs	6	iobj	_	Ref=MATT_11.21|SpaceAfter=No
@@ -98044,7 +98044,7 @@
 2	ἀνέγνωτε	ἀναγιγνώσκω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Plur|Person=2|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	Ref=MATT_12.3
 3	τί	τίς	PRON	Pi	Case=Acc|Gender=Neut|Number=Sing|PronType=Int	4	obj	_	Ref=MATT_12.3
 4	ἐποίησεν	ποιέω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	2	ccomp	_	Ref=MATT_12.3
-5	Δαυεὶδ	Δαυίδ	PROPN	Ne	_	4	nsubj	_	Ref=MATT_12.3|SpaceAfter=No|ProielLemma=Δαυίδ
+5	Δαυεὶδ	Δαυείδ	PROPN	Ne	_	4	nsubj	_	Ref=MATT_12.3|SpaceAfter=No|ProielLemma=Δαυίδ
 6	,	,	PUNCT	Z	_	8	punct	_	Ref=MATT_12.3
 7	ὅτε	ὅτε	SCONJ	G-	_	8	mark	_	Ref=MATT_12.3
 8	ἐπείνασεν	πεινάω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	4	advcl	_	Ref=MATT_12.3
@@ -98472,7 +98472,7 @@
 3	ἐστιν	εἰμί	AUX	V-	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	cop	_	LId=1|Ref=MATT_12.23
 4	ὁ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	5	det	_	Ref=MATT_12.23
 5	υἱὸς	υἱός	NOUN	Nb	Case=Nom|Gender=Masc|Number=Sing	0	root	_	Ref=MATT_12.23
-6	Δαυείδ	Δαυίδ	PROPN	Ne	_	5	nmod	_	Ref=MATT_12.23|SpaceAfter=No|ProielLemma=Δαυίδ
+6	Δαυείδ	Δαυείδ	PROPN	Ne	_	5	nmod	_	Ref=MATT_12.23|SpaceAfter=No|ProielLemma=Δαυίδ
 7	;	;	PUNCT	Z	_	5	punct	_	Ref=MATT_12.23
 
 # sent_id = 15149
@@ -101962,7 +101962,7 @@
 4	κύριε	κύριος	NOUN	Nb	Case=Voc|Gender=Masc|Number=Sing	1	vocative	_	Ref=MATT_15.22|SpaceAfter=No
 5	,	,	PUNCT	Z	_	6	punct	_	Ref=MATT_15.22
 6	υἱὸς	υἱός	NOUN	Nb	Case=Nom|Gender=Masc|Number=Sing	1	nsubj	_	Ref=MATT_15.22
-7	Δαυείδ	Δαυίδ	PROPN	Ne	_	6	nmod	_	Ref=MATT_15.22|SpaceAfter=No|ProielLemma=Δαυίδ
+7	Δαυείδ	Δαυείδ	PROPN	Ne	_	6	nmod	_	Ref=MATT_15.22|SpaceAfter=No|ProielLemma=Δαυίδ
 8	·	·	PUNCT	Z	_	1	punct	_	Ref=MATT_15.22
 
 # sent_id = 15368
@@ -102736,7 +102736,7 @@
 6	,	,	PUNCT	Z	_	7	punct	_	Ref=MATT_16.14
 7	ἄλλοι	ἄλλος	ADJ	A-	Case=Nom|Degree=Pos|Gender=Masc|Number=Plur	1	parataxis	_	Ref=MATT_16.14
 8	δὲ	δέ	ADV	Df	_	9	discourse	_	Ref=MATT_16.14
-9	Ἡλείαν	Ἠλίας	PROPN	Ne	Case=Acc|Gender=Masc|Number=Sing	7	obj	_	Ref=MATT_16.14|SpaceAfter=No|ProielLemma=Ἡλίας
+9	Ἡλείαν	Ἠλείας	PROPN	Ne	Case=Acc|Gender=Masc|Number=Sing	7	obj	_	Ref=MATT_16.14|SpaceAfter=No|ProielLemma=Ἡλίας
 10	,	,	PUNCT	Z	_	7	punct	_	Ref=MATT_16.14
 11	ἕτεροι	ἕτερος	ADJ	A-	Case=Nom|Degree=Pos|Gender=Masc|Number=Plur	1	parataxis	_	Ref=MATT_16.14
 12	δὲ	δέ	ADV	Df	_	11	discourse	_	Ref=MATT_16.14
@@ -103224,7 +103224,7 @@
 4	αὐτοῖς	αὐτός	PRON	Pp	Case=Dat|Gender=Masc|Number=Plur|Person=3|PronType=Prs	3	iobj	_	Ref=MATT_17.3
 5	Μωϋσῆς	Μωϋσῆς	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	3	nsubj:pass	_	Ref=MATT_17.3
 6	καὶ	καί	CCONJ	C-	_	5	cc	_	Ref=MATT_17.3
-7	Ἡλείας	Ἠλίας	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	5	conj	_	Ref=MATT_17.3|ProielLemma=Ἡλίας
+7	Ἡλείας	Ἠλείας	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	5	conj	_	Ref=MATT_17.3|ProielLemma=Ἡλίας
 8	συνλαλοῦντες	συλλαλέω	VERB	V-	Case=Nom|Gender=Masc|Number=Plur|Tense=Pres|VerbForm=Part|Voice=Act	3	advcl	_	Ref=MATT_17.3
 9	μετʼ	μετά	ADP	R-	_	10	case	_	Ref=MATT_17.3
 10	αὐτοῦ	αὐτός	PRON	Pp	Case=Gen|Gender=Masc|Number=Sing|Person=3|PronType=Prs	8	obl	_	Ref=MATT_17.3|SpaceAfter=No
@@ -103268,7 +103268,7 @@
 12	Μωϋσεῖ	Μωϋσῆς	PROPN	Ne	Case=Dat|Gender=Masc|Number=Sing	13	orphan	_	Ref=MATT_17.4
 13	μίαν	εἷς	NUM	Ma	Case=Acc|Gender=Fem|Number=Sing	10	orphan	_	Ref=MATT_17.4
 14	καὶ	καί	CCONJ	C-	_	10	cc	_	Ref=MATT_17.4
-15	Ἡλείᾳ	Ἠλίας	PROPN	Ne	Case=Dat|Gender=Masc|Number=Sing	16	orphan	_	Ref=MATT_17.4|ProielLemma=Ἡλίας
+15	Ἡλείᾳ	Ἠλείας	PROPN	Ne	Case=Dat|Gender=Masc|Number=Sing	16	orphan	_	Ref=MATT_17.4|ProielLemma=Ἡλίας
 16	μίαν	εἷς	NUM	Ma	Case=Acc|Gender=Fem|Number=Sing	10	orphan	_	Ref=MATT_17.4|SpaceAfter=No
 17	.	.	PUNCT	Z	_	4	punct	_	Ref=MATT_17.4
 
@@ -103415,7 +103415,7 @@
 4	γραμματεῖς	γραμματεύς	NOUN	Nb	Case=Nom|Gender=Masc|Number=Plur	5	nsubj	_	Ref=MATT_17.10
 5	λέγουσιν	λέγω	VERB	V-	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	Ref=MATT_17.10
 6	ὅτι	ὅτι	SCONJ	G-	_	8	mark	_	Ref=MATT_17.10
-7	Ἡλείαν	Ἠλίας	PROPN	Ne	Case=Acc|Gender=Masc|Number=Sing	9	nsubj	_	Ref=MATT_17.10|ProielLemma=Ἡλίας
+7	Ἡλείαν	Ἠλείας	PROPN	Ne	Case=Acc|Gender=Masc|Number=Sing	9	nsubj	_	Ref=MATT_17.10|ProielLemma=Ἡλίας
 8	δεῖ	δεῖ	VERB	V-	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	ccomp	_	Ref=MATT_17.10|ProielLemma=δεῖ
 9	ἐλθεῖν	ἔρχομαι	VERB	V-	Aspect=Perf|Tense=Past|VerbForm=Inf|Voice=Act	8	ccomp	_	Ref=MATT_17.10
 10	πρῶτον	πρῶτος	ADJ	Mo	Case=Acc|Gender=Neut|Number=Sing	9	advmod	_	Ref=MATT_17.10|SpaceAfter=No
@@ -103431,7 +103431,7 @@
 
 # sent_id = 15465
 # text = Ἡλείας μὲν ἔρχεται καὶ ἀποκαταστήσει πάντα.
-1	Ἡλείας	Ἠλίας	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	3	nsubj	_	Ref=MATT_17.11|ProielLemma=Ἡλίας
+1	Ἡλείας	Ἠλείας	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	3	nsubj	_	Ref=MATT_17.11|ProielLemma=Ἡλίας
 2	μὲν	μέν	ADV	Df	_	3	discourse	_	Ref=MATT_17.11
 3	ἔρχεται	ἔρχομαι	VERB	V-	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Mid	0	root	_	Ref=MATT_17.11
 4	καὶ	καί	CCONJ	C-	_	3	cc	_	Ref=MATT_17.11
@@ -103445,7 +103445,7 @@
 2	δὲ	δέ	ADV	Df	_	1	discourse	_	Ref=MATT_17.12
 3	ὑμῖν	σύ	PRON	Pp	Case=Dat|Gender=Fem,Masc|Number=Plur|Person=2|PronType=Prs	1	iobj	_	Ref=MATT_17.12
 4	ὅτι	ὅτι	SCONJ	G-	_	7	mark	_	Ref=MATT_17.12
-5	Ἡλείας	Ἠλίας	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	7	nsubj	_	Ref=MATT_17.12|ProielLemma=Ἡλίας
+5	Ἡλείας	Ἠλείας	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	7	nsubj	_	Ref=MATT_17.12|ProielLemma=Ἡλίας
 6	ἤδη	ἤδη	ADV	Df	_	7	advmod	_	Ref=MATT_17.12
 7	ἦλθεν	ἔρχομαι	VERB	V-	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	1	ccomp	_	Ref=MATT_17.12|SpaceAfter=No
 8	,	,	PUNCT	Z	_	9	punct	_	Ref=MATT_17.12
@@ -106234,7 +106234,7 @@
 2	ἐκπορευομένων	ἐκπορεύω	VERB	V-	Case=Gen|Gender=Masc|Number=Plur|Tense=Pres|VerbForm=Part|Voice=Mid	6	advcl	_	Ref=MATT_20.29
 3	αὐτῶν	αὐτός	PRON	Pp	Case=Gen|Gender=Masc|Number=Plur|Person=3|PronType=Prs	2	nsubj	_	Ref=MATT_20.29
 4	ἀπὸ	ἀπό	ADP	R-	_	5	case	_	Ref=MATT_20.29
-5	Ἱερειχὼ	Ἰεριχώ	PROPN	Ne	_	2	obl	_	Ref=MATT_20.29
+5	Ἱερειχὼ	Ἰερειχώ	PROPN	Ne	_	2	obl	_	Ref=MATT_20.29|ProielLemma=Ἰεριχώ
 6	ἠκολούθησεν	ἀκολουθέω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	Ref=MATT_20.29
 7	αὐτῷ	αὐτός	PRON	Pp	Case=Dat|Gender=Masc|Number=Sing|Person=3|PronType=Prs	6	iobj	_	Ref=MATT_20.29
 8	ὄχλος	ὄχλος	NOUN	Nb	Case=Nom|Gender=Masc|Number=Sing	6	nsubj	_	Ref=MATT_20.29
@@ -106264,7 +106264,7 @@
 19	ἡμᾶς	ἐγώ	PRON	Pp	Case=Acc|Gender=Fem,Masc|Number=Plur|Person=1|PronType=Prs	18	obj	_	Ref=MATT_20.30|SpaceAfter=No
 20	,	,	PUNCT	Z	_	21	punct	_	Ref=MATT_20.30
 21	υἱὲ	υἱός	NOUN	Nb	Case=Voc|Gender=Masc|Number=Sing	18	vocative	_	Ref=MATT_20.30
-22	Δαυείδ	Δαυίδ	PROPN	Ne	_	21	nmod	_	Ref=MATT_20.30|SpaceAfter=No|ProielLemma=Δαυίδ
+22	Δαυείδ	Δαυείδ	PROPN	Ne	_	21	nmod	_	Ref=MATT_20.30|SpaceAfter=No|ProielLemma=Δαυίδ
 23	.	.	PUNCT	Z	_	18	punct	_	Ref=MATT_20.30
 
 # sent_id = 15653
@@ -106295,7 +106295,7 @@
 4	ἡμᾶς	ἐγώ	PRON	Pp	Case=Acc|Gender=Fem,Masc|Number=Plur|Person=1|PronType=Prs	3	obj	_	Ref=MATT_20.31|SpaceAfter=No
 5	,	,	PUNCT	Z	_	6	punct	_	Ref=MATT_20.31
 6	υἱέ	υἱός	NOUN	Nb	Case=Voc|Gender=Masc|Number=Sing	3	vocative	_	Ref=MATT_20.31
-7	Δαυείδ	Δαυίδ	PROPN	Ne	_	6	nmod	_	Ref=MATT_20.31|SpaceAfter=No|ProielLemma=Δαυίδ
+7	Δαυείδ	Δαυείδ	PROPN	Ne	_	6	nmod	_	Ref=MATT_20.31|SpaceAfter=No|ProielLemma=Δαυίδ
 8	.	.	PUNCT	Z	_	3	punct	_	Ref=MATT_20.31
 
 # sent_id = 15656
@@ -106561,7 +106561,7 @@
 1	ὡσαννὰ	ὡσαννά	INTJ	I-	_	6	vocative	_	Ref=MATT_21.9
 2	τῷ	ὁ	DET	S-	Case=Dat|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	3	det	_	Ref=MATT_21.9
 3	υἱῷ	υἱός	NOUN	Nb	Case=Dat|Gender=Masc|Number=Sing	1	iobj	_	Ref=MATT_21.9
-4	Δαυείδ	Δαυίδ	PROPN	Ne	_	3	nmod	_	Ref=MATT_21.9|SpaceAfter=No|ProielLemma=Δαυίδ
+4	Δαυείδ	Δαυείδ	PROPN	Ne	_	3	nmod	_	Ref=MATT_21.9|SpaceAfter=No|ProielLemma=Δαυίδ
 5	,	,	PUNCT	Z	_	1	punct	_	Ref=MATT_21.9
 6	εὐλογημένος	εὐλογέω	VERB	V-	Aspect=Perf|Case=Nom|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Pass	0	root	_	Ref=MATT_21.9
 7	ὁ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	8	det	_	Ref=MATT_21.9
@@ -106726,7 +106726,7 @@
 23	ὡσαννὰ	ὡσαννά	INTJ	I-	_	28	vocative	_	Ref=MATT_21.15
 24	τῷ	ὁ	DET	S-	Case=Dat|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	25	det	_	Ref=MATT_21.15
 25	υἱῷ	υἱός	NOUN	Nb	Case=Dat|Gender=Masc|Number=Sing	23	iobj	_	Ref=MATT_21.15
-26	Δαυείδ	Δαυίδ	PROPN	Ne	_	25	nmod	_	Ref=MATT_21.15|SpaceAfter=No|ProielLemma=Δαυίδ
+26	Δαυείδ	Δαυείδ	PROPN	Ne	_	25	nmod	_	Ref=MATT_21.15|SpaceAfter=No|ProielLemma=Δαυίδ
 27	,	,	PUNCT	Z	_	23	punct	_	Ref=MATT_21.15
 28	ἠγανάκτησαν	ἀγανακτέω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	Ref=MATT_21.15
 29	καὶ	καί	CCONJ	C-	_	28	cc	_	Ref=MATT_21.16
@@ -108507,7 +108507,7 @@
 # sent_id = 15819
 # text = τοῦ Δαυείδ.
 1	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	2	det	_	Ref=MATT_22.42
-2	Δαυείδ	Δαυίδ	PROPN	Ne	_	0	root	_	Ref=MATT_22.42|SpaceAfter=No|ProielLemma=Δαυίδ
+2	Δαυείδ	Δαυείδ	PROPN	Ne	_	0	root	_	Ref=MATT_22.42|SpaceAfter=No|ProielLemma=Δαυίδ
 3	.	.	PUNCT	Z	_	2	punct	_	Ref=MATT_22.42
 
 # sent_id = 15820
@@ -108520,7 +108520,7 @@
 # text = πῶς οὖν Δαυεὶδ ἐν πνεύματι καλεῖ κύριον αὐτὸν, λέγων·
 1	πῶς	πῶς	ADV	Du	PronType=Int	6	advmod	_	Ref=MATT_22.43
 2	οὖν	οὖν	ADV	Df	_	6	discourse	_	Ref=MATT_22.43
-3	Δαυεὶδ	Δαυίδ	PROPN	Ne	_	6	nsubj	_	Ref=MATT_22.43|ProielLemma=Δαυίδ
+3	Δαυεὶδ	Δαυείδ	PROPN	Ne	_	6	nsubj	_	Ref=MATT_22.43|ProielLemma=Δαυίδ
 4	ἐν	ἐν	ADP	R-	_	5	case	_	Ref=MATT_22.43
 5	πνεύματι	πνεῦμα	NOUN	Nb	Case=Dat|Gender=Neut|Number=Sing	6	obl	_	Ref=MATT_22.43
 6	καλεῖ	καλέω	VERB	V-	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	Ref=MATT_22.43
@@ -108561,7 +108561,7 @@
 # text = εἰ οὖν Δαυεὶδ καλεῖ αὐτὸν κύριον, πῶς υἱὸς αὐτοῦ ἐστιν;
 1	εἰ	εἰ	SCONJ	G-	_	4	mark	_	Ref=MATT_22.45
 2	οὖν	οὖν	ADV	Df	_	9	discourse	_	Ref=MATT_22.45
-3	Δαυεὶδ	Δαυίδ	PROPN	Ne	_	4	nsubj	_	Ref=MATT_22.45|ProielLemma=Δαυίδ
+3	Δαυεὶδ	Δαυείδ	PROPN	Ne	_	4	nsubj	_	Ref=MATT_22.45|ProielLemma=Δαυίδ
 4	καλεῖ	καλέω	VERB	V-	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	9	advcl	_	Ref=MATT_22.45
 5	αὐτὸν	αὐτός	PRON	Pp	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	4	obj	_	Ref=MATT_22.45
 6	κύριον	κύριος	NOUN	Nb	Case=Acc|Gender=Masc|Number=Sing	4	xcomp	_	Ref=MATT_22.45|SpaceAfter=No
@@ -112464,7 +112464,7 @@
 7	εἰς	εἰς	ADP	R-	_	8	case	_	Ref=MATT_26.36
 8	χωρίον	χωρίον	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	2	obl	_	Ref=MATT_26.36
 9	λεγόμενον	λέγω	VERB	V-	Case=Acc|Gender=Neut|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Pass	8	acl	_	Ref=MATT_26.36
-10	Γεθσημανεί	Γεθσημανί	PROPN	Ne	_	9	xcomp	_	Ref=MATT_26.36|SpaceAfter=No
+10	Γεθσημανεί	Γεθσημανεί	PROPN	Ne	_	9	xcomp	_	Ref=MATT_26.36|SpaceAfter=No|ProielLemma=Γεθσημανί
 11	,	,	PUNCT	Z	_	12	punct	_	Ref=MATT_26.36
 12	καὶ	καί	CCONJ	C-	_	2	cc	_	Ref=MATT_26.36
 13	λέγει	λέγω	VERB	V-	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	conj	_	Ref=MATT_26.36
@@ -113529,7 +113529,7 @@
 4	ἀπήγαγον	ἀπάγω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	Ref=MATT_27.2
 5	καὶ	καί	CCONJ	C-	_	4	cc	_	Ref=MATT_27.2
 6	παρέδωκαν	παραδίδωμι	VERB	V-	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	4	conj	_	Ref=MATT_27.2
-7	Πειλάτῳ	Πιλᾶτος	PROPN	Ne	Case=Dat|Gender=Masc|Number=Sing	6	iobj	_	Ref=MATT_27.2
+7	Πειλάτῳ	Πειλᾶτος	PROPN	Ne	Case=Dat|Gender=Masc|Number=Sing	6	iobj	_	Ref=MATT_27.2|ProielLemma=Πιλᾶτος
 8	τῷ	ὁ	DET	S-	Case=Dat|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	9	det	_	Ref=MATT_27.2
 9	ἡγεμόνι	ἡγεμών	NOUN	Nb	Case=Dat|Gender=Masc|Number=Sing	7	appos	_	Ref=MATT_27.2|SpaceAfter=No
 10	.	.	PUNCT	Z	_	4	punct	_	Ref=MATT_27.2
@@ -113769,7 +113769,7 @@
 2	λέγει	λέγω	VERB	V-	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	Ref=MATT_27.13
 3	αὐτῷ	αὐτός	PRON	Pp	Case=Dat|Gender=Masc|Number=Sing|Person=3|PronType=Prs	2	iobj	_	Ref=MATT_27.13
 4	ὁ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	5	det	_	Ref=MATT_27.13
-5	Πειλᾶτος	Πιλᾶτος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	2	nsubj	_	Ref=MATT_27.13|SpaceAfter=No
+5	Πειλᾶτος	Πειλᾶτος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	2	nsubj	_	Ref=MATT_27.13|SpaceAfter=No|ProielLemma=Πιλᾶτος
 6	·	·	PUNCT	Z	_	2	punct	_	Ref=MATT_27.13
 
 # sent_id = 16158
@@ -113836,7 +113836,7 @@
 4	εἶπεν	λέγω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	Ref=MATT_27.17
 5	αὐτοῖς	αὐτός	PRON	Pp	Case=Dat|Gender=Masc|Number=Plur|Person=3|PronType=Prs	4	iobj	_	Ref=MATT_27.17
 6	ὁ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	7	det	_	Ref=MATT_27.17
-7	Πειλᾶτος	Πιλᾶτος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	4	nsubj	_	Ref=MATT_27.17|SpaceAfter=No
+7	Πειλᾶτος	Πειλᾶτος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	4	nsubj	_	Ref=MATT_27.17|SpaceAfter=No|ProielLemma=Πιλᾶτος
 8	·	·	PUNCT	Z	_	4	punct	_	Ref=MATT_27.17
 
 # sent_id = 16163
@@ -113965,7 +113965,7 @@
 1	λέγει	λέγω	VERB	V-	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	Ref=MATT_27.22
 2	αὐτοῖς	αὐτός	PRON	Pp	Case=Dat|Gender=Masc|Number=Plur|Person=3|PronType=Prs	1	iobj	_	Ref=MATT_27.22
 3	ὁ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	4	det	_	Ref=MATT_27.22
-4	Πειλᾶτος	Πιλᾶτος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	1	nsubj	_	Ref=MATT_27.22|SpaceAfter=No
+4	Πειλᾶτος	Πειλᾶτος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	1	nsubj	_	Ref=MATT_27.22|SpaceAfter=No|ProielLemma=Πιλᾶτος
 5	·	·	PUNCT	Z	_	1	punct	_	Ref=MATT_27.22
 
 # sent_id = 16174
@@ -114024,7 +114024,7 @@
 1	ἰδὼν	ὁράω	VERB	V-	Aspect=Perf|Case=Nom|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	15	advcl	_	Ref=MATT_27.24
 2	δὲ	δέ	ADV	Df	_	15	discourse	_	Ref=MATT_27.24
 3	ὁ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	4	det	_	Ref=MATT_27.24
-4	Πειλᾶτος	Πιλᾶτος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	15	nsubj	_	Ref=MATT_27.24
+4	Πειλᾶτος	Πειλᾶτος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	15	nsubj	_	Ref=MATT_27.24|ProielLemma=Πιλᾶτος
 5	ὅτι	ὅτι	SCONJ	G-	_	7	mark	_	Ref=MATT_27.24
 6	οὐδὲν	οὐδείς	ADJ	Px	Case=Acc|Gender=Neut|Number=Sing	7	obj	_	Ref=MATT_27.24
 7	ὠφελεῖ	ὠφελέω	VERB	V-	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	ccomp	_	Ref=MATT_27.24
@@ -114519,7 +114519,7 @@
 6	ἀκούσαντες	ἀκούω	VERB	V-	Aspect=Perf|Case=Nom|Gender=Masc|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	7	advcl	_	Ref=MATT_27.47
 7	ἔλεγον	λέγω	VERB	V-	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	Ref=MATT_27.47
 8	ὅτι	ὅτι	SCONJ	G-	_	10	mark	_	Ref=MATT_27.47
-9	Ἡλείαν	Ἠλίας	PROPN	Ne	Case=Acc|Gender=Masc|Number=Sing	10	obj	_	Ref=MATT_27.47|ProielLemma=Ἡλίας
+9	Ἡλείαν	Ἠλείας	PROPN	Ne	Case=Acc|Gender=Masc|Number=Sing	10	obj	_	Ref=MATT_27.47|ProielLemma=Ἡλίας
 10	φωνεῖ	φωνέω	VERB	V-	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	ccomp	_	Ref=MATT_27.47
 11	οὗτος	οὗτος	ADJ	Pd	Case=Nom|Gender=Masc|Number=Sing	10	nsubj	_	Ref=MATT_27.47|SpaceAfter=No
 12	.	.	PUNCT	Z	_	10	punct	_	Ref=MATT_27.47
@@ -114559,7 +114559,7 @@
 2	ἴδωμεν	ὁράω	VERB	V-	Aspect=Perf|Mood=Sub|Number=Plur|Person=1|Tense=Past|VerbForm=Fin|Voice=Act	1	parataxis	_	Ref=MATT_27.49
 3	εἰ	εἰ	SCONJ	G-	_	4	mark	_	Ref=MATT_27.49
 4	ἔρχεται	ἔρχομαι	VERB	V-	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Mid	2	ccomp	_	Ref=MATT_27.49
-5	Ἡλείας	Ἠλίας	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	4	nsubj	_	Ref=MATT_27.49|ProielLemma=Ἡλίας
+5	Ἡλείας	Ἠλείας	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	4	nsubj	_	Ref=MATT_27.49|ProielLemma=Ἡλίας
 6	σώσων	σῴζω	VERB	V-	Case=Nom|Gender=Masc|Number=Sing|Tense=Fut|VerbForm=Part|Voice=Act	4	advcl	_	Ref=MATT_27.49
 7	αὐτόν	αὐτός	PRON	Pp	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	6	obj	_	Ref=MATT_27.49|SpaceAfter=No
 8	.	.	PUNCT	Z	_	2	punct	_	Ref=MATT_27.49
@@ -114744,7 +114744,7 @@
 1	οὗτος	οὗτος	ADJ	Pd	Case=Nom|Gender=Masc|Number=Sing	5	nsubj	_	Ref=MATT_27.58
 2	προσελθὼν	προσέρχομαι	VERB	V-	Aspect=Perf|Case=Nom|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	5	advcl	_	Ref=MATT_27.58
 3	τῷ	ὁ	DET	S-	Case=Dat|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	4	det	_	Ref=MATT_27.58
-4	Πειλάτῳ	Πιλᾶτος	PROPN	Ne	Case=Dat|Gender=Masc|Number=Sing	2	iobj	_	Ref=MATT_27.58
+4	Πειλάτῳ	Πειλᾶτος	PROPN	Ne	Case=Dat|Gender=Masc|Number=Sing	2	iobj	_	Ref=MATT_27.58|ProielLemma=Πιλᾶτος
 5	ᾐτήσατο	αἰτέω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Mid	0	root	_	Ref=MATT_27.58
 6	τὸ	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	7	det	_	Ref=MATT_27.58
 7	σῶμα	σῶμα	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	5	obj	_	Ref=MATT_27.58
@@ -114756,7 +114756,7 @@
 # text = τότε ὁ Πειλᾶτος ἐκέλευσεν ἀποδοθῆναι.
 1	τότε	τότε	ADV	Df	_	4	advmod	_	Ref=MATT_27.58
 2	ὁ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	3	det	_	Ref=MATT_27.58
-3	Πειλᾶτος	Πιλᾶτος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	4	nsubj	_	Ref=MATT_27.58
+3	Πειλᾶτος	Πειλᾶτος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	4	nsubj	_	Ref=MATT_27.58|ProielLemma=Πιλᾶτος
 4	ἐκέλευσεν	κελεύω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	Ref=MATT_27.58
 5	ἀποδοθῆναι	ἀποδίδωμι	VERB	V-	Aspect=Perf|Tense=Past|VerbForm=Inf|Voice=Pass	4	ccomp	_	Ref=MATT_27.58|SpaceAfter=No
 6	.	.	PUNCT	Z	_	4	punct	_	Ref=MATT_27.58
@@ -114837,7 +114837,7 @@
 15	οἱ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Masc|Number=Plur|PronType=Dem	16	det	_	Ref=MATT_27.62
 16	Φαρισαῖοι	Φαρισαῖος	NOUN	Nb	Case=Nom|Gender=Masc|Number=Plur	13	conj	_	Ref=MATT_27.62
 17	πρὸς	πρός	ADP	R-	_	18	case	_	Ref=MATT_27.62
-18	Πειλᾶτον	Πιλᾶτος	PROPN	Ne	Case=Acc|Gender=Masc|Number=Sing	11	obl	_	Ref=MATT_27.62
+18	Πειλᾶτον	Πειλᾶτος	PROPN	Ne	Case=Acc|Gender=Masc|Number=Sing	11	obl	_	Ref=MATT_27.62|ProielLemma=Πιλᾶτος
 19	λέγοντες	λέγω	VERB	V-	Case=Nom|Gender=Masc|Number=Plur|Tense=Pres|VerbForm=Part|Voice=Act	11	advcl	_	Ref=MATT_27.63|SpaceAfter=No
 20	·	·	PUNCT	Z	_	11	punct	_	Ref=MATT_27.63
 
@@ -114906,7 +114906,7 @@
 1	ἔφη	φημί	VERB	V-	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	Ref=MATT_27.65
 2	αὐτοῖς	αὐτός	PRON	Pp	Case=Dat|Gender=Masc|Number=Plur|Person=3|PronType=Prs	1	iobj	_	Ref=MATT_27.65
 3	ὁ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	4	det	_	Ref=MATT_27.65
-4	Πειλᾶτος	Πιλᾶτος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	1	nsubj	_	Ref=MATT_27.65|SpaceAfter=No
+4	Πειλᾶτος	Πειλᾶτος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	1	nsubj	_	Ref=MATT_27.65|SpaceAfter=No|ProielLemma=Πιλᾶτος
 5	·	·	PUNCT	Z	_	1	punct	_	Ref=MATT_27.65
 
 # sent_id = 16233
@@ -116686,7 +116686,7 @@
 1	καὶ	καί	CCONJ	C-	_	3	cc	_	Ref=MARK_2.14
 2	παράγων	παράγω	VERB	V-	Case=Nom|Gender=Masc|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Act	3	advcl	_	Ref=MARK_2.14
 3	εἶδεν	ὁράω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	Ref=MARK_2.14
-4	Λευεὶν	Λευί	PROPN	Ne	Case=Acc|Gender=Masc|Number=Sing	3	obj	_	Ref=MARK_2.14
+4	Λευεὶν	Λευεί	PROPN	Ne	Case=Acc|Gender=Masc|Number=Sing	3	obj	_	Ref=MARK_2.14|ProielLemma=Λευί
 5	τὸν	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	7	det	_	Ref=MARK_2.14
 6	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	7	det	_	Ref=MARK_2.14
 7	Ἁλφαίου	Ἀλφαῖος	PROPN	Ne	Case=Gen|Gender=Masc|Number=Sing	4	nmod	_	Ref=MARK_2.14|ProielLemma=Ἁλφαῖος
@@ -117048,7 +117048,7 @@
 2	ἀνέγνωτε	ἀναγιγνώσκω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Plur|Person=2|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	Ref=MARK_2.25
 3	τί	τίς	PRON	Pi	Case=Acc|Gender=Neut|Number=Sing|PronType=Int	4	obj	_	Ref=MARK_2.25
 4	ἐποίησεν	ποιέω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	2	ccomp	_	Ref=MARK_2.25
-5	Δαυείδ	Δαυίδ	PROPN	Ne	_	4	nsubj	_	Ref=MARK_2.25|SpaceAfter=No|ProielLemma=Δαυίδ
+5	Δαυείδ	Δαυείδ	PROPN	Ne	_	4	nsubj	_	Ref=MARK_2.25|SpaceAfter=No|ProielLemma=Δαυίδ
 6	,	,	PUNCT	Z	_	9	punct	_	Ref=MARK_2.25
 7	ὅτε	ὅτε	SCONJ	G-	_	9	mark	_	Ref=MARK_2.25
 8	χρείαν	χρεία	NOUN	Nb	Case=Acc|Gender=Fem|Number=Sing	9	obj	_	Ref=MARK_2.25
@@ -120332,7 +120332,7 @@
 11	καὶ	καί	CCONJ	C-	_	7	orphan	_	Ref=MARK_8.28
 12	ἄλλοι	ἄλλος	ADJ	Px	Case=Nom|Gender=Masc|Number=Plur	7	orphan	_	Ref=MARK_8.28|SpaceAfter=No
 13	,	,	PUNCT	Z	_	14	punct	_	Ref=MARK_8.28
-14	Ἡλείαν	Ἠλίας	PROPN	Ne	Case=Acc|Gender=Masc|Number=Sing	12	orphan	_	Ref=MARK_8.28|SpaceAfter=No|ProielLemma=Ἡλίας
+14	Ἡλείαν	Ἠλείας	PROPN	Ne	Case=Acc|Gender=Masc|Number=Sing	12	orphan	_	Ref=MARK_8.28|SpaceAfter=No|ProielLemma=Ἡλίας
 15	,	,	PUNCT	Z	_	16	punct	_	Ref=MARK_8.28
 16	ἄλλοι	ἄλλος	ADJ	Px	Case=Nom|Gender=Masc|Number=Plur	7	orphan	_	Ref=MARK_8.28
 17	δὲ	δέ	ADV	Df	_	16	discourse	_	Ref=MARK_8.28
@@ -120714,7 +120714,7 @@
 1	καὶ	καί	CCONJ	C-	_	2	cc	_	Ref=MARK_9.4
 2	ὤφθη	ὁράω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Pass	0	root	_	Ref=MARK_9.4
 3	αὐτοῖς	αὐτός	PRON	Pp	Case=Dat|Gender=Masc|Number=Plur|Person=3|PronType=Prs	2	iobj	_	Ref=MARK_9.4
-4	Ἡλείας	Ἠλίας	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	2	nsubj:pass	_	Ref=MARK_9.4|ProielLemma=Ἡλίας
+4	Ἡλείας	Ἠλείας	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	2	nsubj:pass	_	Ref=MARK_9.4|ProielLemma=Ἡλίας
 5	σὺν	σύν	ADP	R-	_	6	case	_	Ref=MARK_9.4
 6	Μωϋσεῖ	Μωϋσῆς	PROPN	Ne	Case=Dat|Gender=Masc|Number=Sing	2	obl	_	Ref=MARK_9.4|SpaceAfter=No
 7	,	,	PUNCT	Z	_	8	punct	_	Ref=MARK_9.4
@@ -120757,7 +120757,7 @@
 17	Μωϋσεῖ	Μωϋσῆς	PROPN	Ne	Case=Dat|Gender=Masc|Number=Sing	18	orphan	_	Ref=MARK_9.5
 18	μίαν	εἷς	NUM	Ma	Case=Acc|Gender=Fem|Number=Sing	15	orphan	_	Ref=MARK_9.5
 19	καὶ	καί	CCONJ	C-	_	15	cc	_	Ref=MARK_9.5
-20	Ἡλείᾳ	Ἠλίας	PROPN	Ne	Case=Dat|Gender=Masc|Number=Sing	21	orphan	_	Ref=MARK_9.5|ProielLemma=Ἡλίας
+20	Ἡλείᾳ	Ἠλείας	PROPN	Ne	Case=Dat|Gender=Masc|Number=Sing	21	orphan	_	Ref=MARK_9.5|ProielLemma=Ἡλίας
 21	μίαν	εἷς	NUM	Ma	Case=Acc|Gender=Fem|Number=Sing	15	orphan	_	Ref=MARK_9.5|SpaceAfter=No
 22	.	.	PUNCT	Z	_	3	punct	_	Ref=MARK_9.5
 
@@ -120883,7 +120883,7 @@
 6	οἱ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Masc|Number=Plur|PronType=Dem	7	det	_	Ref=MARK_9.11
 7	γραμματεῖς	γραμματεύς	NOUN	Nb	Case=Nom|Gender=Masc|Number=Plur	4	conj	_	Ref=MARK_9.11
 8	ὅτι	ὅτι	SCONJ	G-	_	10	mark	_	Ref=MARK_9.11
-9	Ἡλείαν	Ἠλίας	PROPN	Ne	Case=Acc|Gender=Masc|Number=Sing	11	nsubj	_	Ref=MARK_9.11|ProielLemma=Ἡλίας
+9	Ἡλείαν	Ἠλείας	PROPN	Ne	Case=Acc|Gender=Masc|Number=Sing	11	nsubj	_	Ref=MARK_9.11|ProielLemma=Ἡλίας
 10	δεῖ	δεῖ	VERB	V-	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	ccomp	_	Ref=MARK_9.11|ProielLemma=δεῖ
 11	ἐλθεῖν	ἔρχομαι	VERB	V-	Aspect=Perf|Tense=Past|VerbForm=Inf|Voice=Act	10	ccomp	_	Ref=MARK_9.11
 12	πρῶτον	πρῶτος	ADJ	Mo	Case=Acc|Gender=Neut|Number=Sing	11	advmod	_	Ref=MARK_9.11|SpaceAfter=No
@@ -120899,7 +120899,7 @@
 
 # sent_id = 6980
 # text = Ἡλείας ἐλθὼν πρῶτον ἀποκαθιστάνει πάντα.
-1	Ἡλείας	Ἠλίας	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	4	nsubj	_	Ref=MARK_9.12|ProielLemma=Ἡλίας
+1	Ἡλείας	Ἠλείας	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	4	nsubj	_	Ref=MARK_9.12|ProielLemma=Ἡλίας
 2	ἐλθὼν	ἔρχομαι	VERB	V-	Aspect=Perf|Case=Nom|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	4	advcl	_	Ref=MARK_9.12
 3	πρῶτον	πρῶτος	ADJ	Mo	Case=Acc|Gender=Neut|Number=Sing	4	advmod	_	Ref=MARK_9.12
 4	ἀποκαθιστάνει	ἀποκαθίστημι	VERB	V-	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	Ref=MARK_9.12|ProielLemma=ἀποκαθιστάνω
@@ -120934,7 +120934,7 @@
 3	ὑμῖν	σύ	PRON	Pp	Case=Dat|Gender=Fem,Masc|Number=Plur|Person=2|PronType=Prs	2	iobj	_	Ref=MARK_9.13
 4	ὅτι	ὅτι	SCONJ	G-	_	7	mark	_	Ref=MARK_9.13
 5	καὶ	καί	CCONJ	C-	_	7	cc	_	Ref=MARK_9.13
-6	Ἡλείας	Ἠλίας	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	7	nsubj	_	Ref=MARK_9.13|ProielLemma=Ἡλίας
+6	Ἡλείας	Ἠλείας	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	7	nsubj	_	Ref=MARK_9.13|ProielLemma=Ἡλίας
 7	ἐλήλυθεν	ἔρχομαι	VERB	V-	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	2	ccomp	_	Ref=MARK_9.13|SpaceAfter=No
 8	,	,	PUNCT	Z	_	9	punct	_	Ref=MARK_9.13
 9	καὶ	καί	CCONJ	C-	_	7	cc	_	Ref=MARK_9.13
@@ -122954,7 +122954,7 @@
 1	Καὶ	καί	CCONJ	C-	_	2	cc	_	Ref=MARK_10.46
 2	ἔρχονται	ἔρχομαι	VERB	V-	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Mid	0	root	_	Ref=MARK_10.46
 3	εἰς	εἰς	ADP	R-	_	4	case	_	Ref=MARK_10.46
-4	Ἰερειχώ	Ἰεριχώ	PROPN	Ne	_	2	obl	_	Ref=MARK_10.46|SpaceAfter=No
+4	Ἰερειχώ	Ἰερειχώ	PROPN	Ne	_	2	obl	_	Ref=MARK_10.46|SpaceAfter=No|ProielLemma=Ἰεριχώ
 5	.	.	PUNCT	Z	_	2	punct	_	Ref=MARK_10.46
 
 # sent_id = 7116
@@ -122963,7 +122963,7 @@
 2	ἐκπορευομένου	ἐκπορεύω	VERB	V-	Case=Gen|Gender=Masc|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Mid	21	advcl	_	Ref=MARK_10.46
 3	αὐτοῦ	αὐτός	PRON	Pp	Case=Gen|Gender=Masc|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	Ref=MARK_10.46
 4	ἀπὸ	ἀπό	ADP	R-	_	5	case	_	Ref=MARK_10.46
-5	Ἰερειχὼ	Ἰεριχώ	PROPN	Ne	_	2	obl	_	Ref=MARK_10.46
+5	Ἰερειχὼ	Ἰερειχώ	PROPN	Ne	_	2	obl	_	Ref=MARK_10.46|ProielLemma=Ἰεριχώ
 6	καὶ	καί	CCONJ	C-	_	3	cc	_	Ref=MARK_10.46
 7	τῶν	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Plur|PronType=Dem	8	det	_	Ref=MARK_10.46
 8	μαθητῶν	μαθητής	NOUN	Nb	Case=Gen|Gender=Masc|Number=Plur	3	conj	_	Ref=MARK_10.46
@@ -123004,7 +123004,7 @@
 # sent_id = 7118
 # text = υἱὲ Δαυεὶδ Ἰησοῦ, ἐλέησόν με.
 1	υἱὲ	υἱός	NOUN	Nb	Case=Voc|Gender=Masc|Number=Sing	5	vocative	_	Ref=MARK_10.47
-2	Δαυεὶδ	Δαυίδ	PROPN	Ne	_	1	nmod	_	Ref=MARK_10.47|ProielLemma=Δαυίδ
+2	Δαυεὶδ	Δαυείδ	PROPN	Ne	_	1	nmod	_	Ref=MARK_10.47|ProielLemma=Δαυίδ
 3	Ἰησοῦ	Ἰησοῦς	PROPN	Ne	Case=Voc|Gender=Masc|Number=Sing	1	appos	_	Ref=MARK_10.47|SpaceAfter=No
 4	,	,	PUNCT	Z	_	1	punct	_	Ref=MARK_10.47
 5	ἐλέησόν	ἐλεέω	VERB	V-	Aspect=Perf|Mood=Imp|Number=Sing|Person=2|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	Ref=MARK_10.47
@@ -123030,7 +123030,7 @@
 5	ἔκραζεν	κράζω	VERB	V-	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	Ref=MARK_10.48|SpaceAfter=No
 6	,	,	PUNCT	Z	_	10	punct	_	Ref=MARK_10.48
 7	υἱὲ	υἱός	NOUN	Nb	Case=Voc|Gender=Masc|Number=Sing	10	vocative	_	Ref=MARK_10.48
-8	Δαυείδ	Δαυίδ	PROPN	Ne	_	7	nmod	_	Ref=MARK_10.48|SpaceAfter=No|ProielLemma=Δαυίδ
+8	Δαυείδ	Δαυείδ	PROPN	Ne	_	7	nmod	_	Ref=MARK_10.48|SpaceAfter=No|ProielLemma=Δαυίδ
 9	,	,	PUNCT	Z	_	7	punct	_	Ref=MARK_10.48
 10	ἐλέησόν	ἐλεέω	VERB	V-	Aspect=Perf|Mood=Imp|Number=Sing|Person=2|Tense=Past|VerbForm=Fin|Voice=Act	5	parataxis	_	Ref=MARK_10.48
 11	με	ἐγώ	PRON	Pp	Case=Acc|Gender=Masc|Number=Sing|Person=1|PronType=Prs	10	obj	_	Ref=MARK_10.48|SpaceAfter=No
@@ -123382,7 +123382,7 @@
 5	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	6	det	_	Ref=MARK_11.10
 6	πατρὸς	πατήρ	NOUN	Nb	Case=Gen|Gender=Masc|Number=Sing	4	nmod	_	Ref=MARK_11.10
 7	ἡμῶν	ἐγώ	PRON	Pp	Case=Gen|Gender=Fem,Masc|Number=Plur|Person=1|PronType=Prs	6	det	_	Ref=MARK_11.10
-8	Δαυείδ	Δαυίδ	PROPN	Ne	_	6	appos	_	Ref=MARK_11.10|SpaceAfter=No|ProielLemma=Δαυίδ
+8	Δαυείδ	Δαυείδ	PROPN	Ne	_	6	appos	_	Ref=MARK_11.10|SpaceAfter=No|ProielLemma=Δαυίδ
 9	,	,	PUNCT	Z	_	10	punct	_	Ref=MARK_11.10
 10	ὡσαννὰ	ὡσαννά	INTJ	I-	_	1	vocative	_	Ref=MARK_11.10
 11	ἐν	ἐν	ADP	R-	_	13	case	_	Ref=MARK_11.10
@@ -124915,14 +124915,14 @@
 6	ὁ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	7	det	_	Ref=MARK_12.35
 7	Χριστὸς	Χριστός	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	8	nsubj	_	Ref=MARK_12.35
 8	υἱὸς	υἱός	NOUN	Nb	Case=Nom|Gender=Masc|Number=Sing	2	ccomp	_	Ref=MARK_12.35
-9	Δαυείδ	Δαυίδ	PROPN	Ne	_	8	nmod	_	Ref=MARK_12.35|ProielLemma=Δαυίδ
+9	Δαυείδ	Δαυείδ	PROPN	Ne	_	8	nmod	_	Ref=MARK_12.35|ProielLemma=Δαυίδ
 10	ἐστιν	εἰμί	AUX	V-	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	8	cop	_	LId=1|Ref=MARK_12.35|SpaceAfter=No
 11	;	;	PUNCT	Z	_	2	punct	_	Ref=MARK_12.35
 
 # sent_id = 7260
 # text = αὐτὸς Δαυεὶδ εἶπεν ἐν τῷ πνεύματι τῷ ἁγίῳ·
 1	αὐτὸς	αὐτός	DET	Pd	Case=Nom|Gender=Masc|Number=Sing	2	det	_	Ref=MARK_12.36
-2	Δαυεὶδ	Δαυίδ	PROPN	Ne	_	3	nsubj	_	Ref=MARK_12.36|ProielLemma=Δαυίδ
+2	Δαυεὶδ	Δαυείδ	PROPN	Ne	_	3	nsubj	_	Ref=MARK_12.36|ProielLemma=Δαυίδ
 3	εἶπεν	λέγω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	Ref=MARK_12.36
 4	ἐν	ἐν	ADP	R-	_	6	case	_	Ref=MARK_12.36
 5	τῷ	ὁ	DET	S-	Case=Dat|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	6	det	_	Ref=MARK_12.36
@@ -124962,7 +124962,7 @@
 # sent_id = 7263
 # text = αὐτὸς Δαυεὶδ λέγει αὐτὸν κύριον, καὶ πόθεν αὐτοῦ ἐστιν υἱός;
 1	αὐτὸς	αὐτός	DET	Pd	Case=Nom|Gender=Masc|Number=Sing	2	det	_	Ref=MARK_12.37
-2	Δαυεὶδ	Δαυίδ	PROPN	Ne	_	3	nsubj	_	Ref=MARK_12.37|ProielLemma=Δαυίδ
+2	Δαυεὶδ	Δαυείδ	PROPN	Ne	_	3	nsubj	_	Ref=MARK_12.37|ProielLemma=Δαυίδ
 3	λέγει	λέγω	VERB	V-	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	Ref=MARK_12.37
 4	αὐτὸν	αὐτός	PRON	Pp	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	3	obj	_	Ref=MARK_12.37
 5	κύριον	κύριος	NOUN	Nb	Case=Acc|Gender=Masc|Number=Sing	3	xcomp	_	Ref=MARK_12.37|SpaceAfter=No
@@ -126763,7 +126763,7 @@
 5	οὗ	ὅς	PRON	Pr	Case=Gen|Gender=Neut|Number=Sing|PronType=Rel	7	det	_	Ref=MARK_14.32
 6	τὸ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	7	det	_	Ref=MARK_14.32
 7	ὄνομα	ὄνομα	NOUN	Nb	Case=Nom|Gender=Neut|Number=Sing	8	nsubj	_	Ref=MARK_14.32
-8	Γεθσημανεί	Γεθσημανί	PROPN	Ne	_	4	nmod	_	Ref=MARK_14.32|SpaceAfter=No
+8	Γεθσημανεί	Γεθσημανεί	PROPN	Ne	_	4	nmod	_	Ref=MARK_14.32|SpaceAfter=No|ProielLemma=Γεθσημανί
 9	,	,	PUNCT	Z	_	10	punct	_	Ref=MARK_14.32
 10	καὶ	καί	CCONJ	C-	_	2	cc	_	Ref=MARK_14.32
 11	λέγει	λέγω	VERB	V-	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	conj	_	Ref=MARK_14.32
@@ -127758,7 +127758,7 @@
 22	ἀπήνεγκαν	ἀποφέρω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	Ref=MARK_15.1
 23	καὶ	καί	CCONJ	C-	_	22	cc	_	Ref=MARK_15.1
 24	παρέδωκαν	παραδίδωμι	VERB	V-	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	22	conj	_	Ref=MARK_15.1
-25	Πειλάτῳ	Πιλᾶτος	PROPN	Ne	Case=Dat|Gender=Masc|Number=Sing	24	iobj	_	Ref=MARK_15.1|SpaceAfter=No
+25	Πειλάτῳ	Πειλᾶτος	PROPN	Ne	Case=Dat|Gender=Masc|Number=Sing	24	iobj	_	Ref=MARK_15.1|SpaceAfter=No|ProielLemma=Πιλᾶτος
 26	.	.	PUNCT	Z	_	22	punct	_	Ref=MARK_15.1
 
 # sent_id = 7452
@@ -127767,7 +127767,7 @@
 2	ἐπηρώτησεν	ἐπερωτάω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	Ref=MARK_15.2
 3	αὐτὸν	αὐτός	PRON	Pp	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	2	obj	_	Ref=MARK_15.2
 4	ὁ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	5	det	_	Ref=MARK_15.2
-5	Πειλᾶτος	Πιλᾶτος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	2	nsubj	_	Ref=MARK_15.2|SpaceAfter=No
+5	Πειλᾶτος	Πειλᾶτος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	2	nsubj	_	Ref=MARK_15.2|SpaceAfter=No|ProielLemma=Πιλᾶτος
 6	·	·	PUNCT	Z	_	2	punct	_	Ref=MARK_15.2
 
 # sent_id = 7453
@@ -127809,7 +127809,7 @@
 # text = ὁ δὲ Πειλᾶτος πάλιν ἐπηρώτα αὐτὸν·
 1	ὁ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	3	det	_	Ref=MARK_15.4
 2	δὲ	δέ	ADV	Df	_	5	discourse	_	Ref=MARK_15.4
-3	Πειλᾶτος	Πιλᾶτος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	5	nsubj	_	Ref=MARK_15.4
+3	Πειλᾶτος	Πειλᾶτος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	5	nsubj	_	Ref=MARK_15.4|ProielLemma=Πιλᾶτος
 4	πάλιν	πάλιν	ADV	Df	_	5	advmod	_	Ref=MARK_15.4
 5	ἐπηρώτα	ἐπερωτάω	VERB	V-	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	Ref=MARK_15.4
 6	αὐτὸν	αὐτός	PRON	Pp	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	5	obj	_	Ref=MARK_15.4|SpaceAfter=No
@@ -127842,7 +127842,7 @@
 8	ὥστε	ὥστε	SCONJ	G-	_	9	mark	_	Ref=MARK_15.5
 9	θαυμάζειν	θαυμάζω	VERB	V-	Tense=Pres|VerbForm=Inf|Voice=Act	6	advcl	_	Ref=MARK_15.5
 10	τὸν	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	11	det	_	Ref=MARK_15.5
-11	Πειλᾶτον	Πιλᾶτος	PROPN	Ne	Case=Acc|Gender=Masc|Number=Sing	9	nsubj	_	Ref=MARK_15.5|SpaceAfter=No
+11	Πειλᾶτον	Πειλᾶτος	PROPN	Ne	Case=Acc|Gender=Masc|Number=Sing	9	nsubj	_	Ref=MARK_15.5|SpaceAfter=No|ProielLemma=Πιλᾶτος
 12	.	.	PUNCT	Z	_	6	punct	_	Ref=MARK_15.5
 
 # sent_id = 7461
@@ -127895,7 +127895,7 @@
 # text = ὁ δὲ Πειλᾶτος ἀπεκρίθη αὐτοῖς λέγων·
 1	ὁ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	3	det	_	Ref=MARK_15.9
 2	δὲ	δέ	ADV	Df	_	4	discourse	_	Ref=MARK_15.9
-3	Πειλᾶτος	Πιλᾶτος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	4	nsubj:pass	_	Ref=MARK_15.9
+3	Πειλᾶτος	Πειλᾶτος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	4	nsubj:pass	_	Ref=MARK_15.9|ProielLemma=Πιλᾶτος
 4	ἀπεκρίθη	ἀποκρίνω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Pass	0	root	_	Ref=MARK_15.9
 5	αὐτοῖς	αὐτός	PRON	Pp	Case=Dat|Gender=Masc|Number=Plur|Person=3|PronType=Prs	4	iobj	_	Ref=MARK_15.9
 6	λέγων	λέγω	VERB	V-	Case=Nom|Gender=Masc|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Act	4	advcl	_	Ref=MARK_15.9|SpaceAfter=No
@@ -127945,7 +127945,7 @@
 # text = ὁ δὲ Πειλᾶτος πάλιν ἀποκριθεὶς ἔλεγεν αὐτοῖς·
 1	ὁ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	3	det	_	Ref=MARK_15.12
 2	δὲ	δέ	ADV	Df	_	6	discourse	_	Ref=MARK_15.12
-3	Πειλᾶτος	Πιλᾶτος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	6	nsubj	_	Ref=MARK_15.12
+3	Πειλᾶτος	Πειλᾶτος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	6	nsubj	_	Ref=MARK_15.12|ProielLemma=Πιλᾶτος
 4	πάλιν	πάλιν	ADV	Df	_	5	advmod	_	Ref=MARK_15.12
 5	ἀποκριθεὶς	ἀποκρίνω	VERB	V-	Aspect=Perf|Case=Nom|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Pass	6	advcl	_	Ref=MARK_15.12
 6	ἔλεγεν	λέγω	VERB	V-	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	Ref=MARK_15.12
@@ -127984,7 +127984,7 @@
 # text = ὁ δὲ Πειλᾶτος ἔλεγεν αὐτοῖς·
 1	ὁ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	3	det	_	Ref=MARK_15.14
 2	δὲ	δέ	ADV	Df	_	4	discourse	_	Ref=MARK_15.14
-3	Πειλᾶτος	Πιλᾶτος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	4	nsubj	_	Ref=MARK_15.14
+3	Πειλᾶτος	Πειλᾶτος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	4	nsubj	_	Ref=MARK_15.14|ProielLemma=Πιλᾶτος
 4	ἔλεγεν	λέγω	VERB	V-	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	Ref=MARK_15.14
 5	αὐτοῖς	αὐτός	PRON	Pp	Case=Dat|Gender=Masc|Number=Plur|Person=3|PronType=Prs	4	iobj	_	Ref=MARK_15.14|SpaceAfter=No
 6	·	·	PUNCT	Z	_	4	punct	_	Ref=MARK_15.14
@@ -128015,7 +128015,7 @@
 # text = ὁ δὲ Πειλᾶτος βουλόμενος ποιῆσαι τὸ ἱκανὸν τῷ ὄχλῳ ἀπέλυσεν αὐτοῖς τὸν Βαραββᾶν, καὶ παρέδωκεν τὸν Ἰησοῦν φραγελλώσας ἵνα σταυρωθῇ.
 1	ὁ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	3	det	_	Ref=MARK_15.15
 2	δὲ	δέ	ADV	Df	_	10	discourse	_	Ref=MARK_15.15
-3	Πειλᾶτος	Πιλᾶτος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	10	nsubj	_	Ref=MARK_15.15
+3	Πειλᾶτος	Πειλᾶτος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	10	nsubj	_	Ref=MARK_15.15|ProielLemma=Πιλᾶτος
 4	βουλόμενος	βούλομαι	VERB	V-	Case=Nom|Gender=Masc|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Mid	10	advcl	_	Ref=MARK_15.15
 5	ποιῆσαι	ποιέω	VERB	V-	Aspect=Perf|Tense=Past|VerbForm=Inf|Voice=Act	4	xcomp	_	Ref=MARK_15.15
 6	τὸ	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	7	det	_	Ref=MARK_15.15
@@ -128432,7 +128432,7 @@
 # sent_id = 47388+47389
 # text = ἴδε Ἡλείαν φωνεῖ.
 1	ἴδε	ὁράω	VERB	V-	Aspect=Perf|Mood=Imp|Number=Sing|Person=2|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	Ref=MARK_15.35
-2	Ἡλείαν	Ἠλίας	PROPN	Ne	Case=Acc|Gender=Masc|Number=Sing	3	obj	_	Ref=MARK_15.35|ProielLemma=Ἡλίας
+2	Ἡλείαν	Ἠλείας	PROPN	Ne	Case=Acc|Gender=Masc|Number=Sing	3	obj	_	Ref=MARK_15.35|ProielLemma=Ἡλίας
 3	φωνεῖ	φωνέω	VERB	V-	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	parataxis	_	Ref=MARK_15.35|SpaceAfter=No
 4	.	.	PUNCT	Z	_	3	punct	_	Ref=MARK_15.35
 
@@ -128459,7 +128459,7 @@
 2	ἴδωμεν	ὁράω	VERB	V-	Aspect=Perf|Mood=Sub|Number=Plur|Person=1|Tense=Past|VerbForm=Fin|Voice=Act	1	parataxis	_	Ref=MARK_15.36
 3	εἰ	εἰ	SCONJ	G-	_	4	mark	_	Ref=MARK_15.36
 4	ἔρχεται	ἔρχομαι	VERB	V-	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Mid	2	ccomp	_	Ref=MARK_15.36
-5	Ἡλείας	Ἠλίας	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	4	nsubj	_	Ref=MARK_15.36|ProielLemma=Ἡλίας
+5	Ἡλείας	Ἠλείας	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	4	nsubj	_	Ref=MARK_15.36|ProielLemma=Ἡλίας
 6	καθελεῖν	καθαιρέω	VERB	V-	Aspect=Perf|Tense=Past|VerbForm=Inf|Voice=Act	4	advcl	_	Ref=MARK_15.36
 7	αὐτόν	αὐτός	PRON	Pp	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	6	obj	_	Ref=MARK_15.36|SpaceAfter=No
 8	.	.	PUNCT	Z	_	2	punct	_	Ref=MARK_15.36
@@ -128606,7 +128606,7 @@
 33	εἰσῆλθεν	εἰσέρχομαι	VERB	V-	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	Ref=MARK_15.43
 34	πρὸς	πρός	ADP	R-	_	36	case	_	Ref=MARK_15.43
 35	τὸν	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	36	det	_	Ref=MARK_15.43
-36	Πειλᾶτον	Πιλᾶτος	PROPN	Ne	Case=Acc|Gender=Masc|Number=Sing	33	obl	_	Ref=MARK_15.43
+36	Πειλᾶτον	Πειλᾶτος	PROPN	Ne	Case=Acc|Gender=Masc|Number=Sing	33	obl	_	Ref=MARK_15.43|ProielLemma=Πιλᾶτος
 37	καὶ	καί	CCONJ	C-	_	33	cc	_	Ref=MARK_15.43
 38	ᾐτήσατο	αἰτέω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Mid	33	conj	_	Ref=MARK_15.43
 39	τὸ	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	40	det	_	Ref=MARK_15.43
@@ -128619,7 +128619,7 @@
 # text = ὁ δὲ Πειλᾶτος ἐθαύμαζεν εἰ ἤδη τέθνηκεν, καὶ προσκαλεσάμενος τὸν κεντυρίωνα ἐπηρώτησεν αὐτὸν εἰ πάλαι ἀπέθανεν·
 1	ὁ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	3	det	_	Ref=MARK_15.44
 2	δὲ	δέ	ADV	Df	_	4	discourse	_	Ref=MARK_15.44
-3	Πειλᾶτος	Πιλᾶτος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	4	nsubj	_	Ref=MARK_15.44
+3	Πειλᾶτος	Πειλᾶτος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	4	nsubj	_	Ref=MARK_15.44|ProielLemma=Πιλᾶτος
 4	ἐθαύμαζεν	θαυμάζω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	Ref=MARK_15.44
 5	εἰ	εἰ	SCONJ	G-	_	7	mark	_	Ref=MARK_15.44
 6	ἤδη	ἤδη	ADV	Df	_	7	advmod	_	Ref=MARK_15.44
@@ -129458,7 +129458,7 @@
 7	πνεύματι	πνεῦμα	NOUN	Nb	Case=Dat|Gender=Neut|Number=Sing	3	obl	_	Ref=LUKE_1.17
 8	καὶ	καί	CCONJ	C-	_	7	cc	_	Ref=LUKE_1.17
 9	δυνάμει	δύναμις	NOUN	Nb	Case=Dat|Gender=Fem|Number=Sing	7	conj	_	Ref=LUKE_1.17
-10	Ἡλεία	Ἠλίας	PROPN	Ne	Case=Gen|Gender=Masc|Number=Sing	7	nmod	_	Ref=LUKE_1.17|SpaceAfter=No|ProielLemma=Ἡλίας
+10	Ἡλεία	Ἠλείας	PROPN	Ne	Case=Gen|Gender=Masc|Number=Sing	7	nmod	_	Ref=LUKE_1.17|SpaceAfter=No|ProielLemma=Ἡλίας
 11	,	,	PUNCT	Z	_	12	punct	_	Ref=LUKE_1.17
 12	ἐπιστρέψαι	ἐπιστρέφω	VERB	V-	Aspect=Perf|Tense=Past|VerbForm=Inf|Voice=Act	3	advcl	_	Ref=LUKE_1.17
 13	καρδίας	καρδία	NOUN	Nb	Case=Acc|Gender=Fem|Number=Plur	12	obj	_	Ref=LUKE_1.17
@@ -129718,7 +129718,7 @@
 27	Ἰωσὴφ	Ἰωσήφ	PROPN	Ne	_	24	nmod	_	Ref=LUKE_1.27
 28	ἐξ	ἐκ	ADP	R-	_	29	case	_	Ref=LUKE_1.27
 29	οἴκου	οἶκος	NOUN	Nb	Case=Gen|Gender=Masc|Number=Sing	24	nmod	_	Ref=LUKE_1.27
-30	Δαυείδ	Δαυίδ	PROPN	Ne	_	29	nmod	_	Ref=LUKE_1.27|SpaceAfter=No|ProielLemma=Δαυίδ
+30	Δαυείδ	Δαυείδ	PROPN	Ne	_	29	nmod	_	Ref=LUKE_1.27|SpaceAfter=No|ProielLemma=Δαυίδ
 31	,	,	PUNCT	Z	_	32	punct	_	Ref=LUKE_1.27
 32	καὶ	καί	CCONJ	C-	_	7	cc	_	Ref=LUKE_1.27
 33	τὸ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	34	det	_	Ref=LUKE_1.27
@@ -129833,7 +129833,7 @@
 14	θεὸς	θεός	NOUN	Nb	Case=Nom|Gender=Masc|Number=Sing	12	appos	_	Ref=LUKE_1.32
 15	τὸν	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	16	det	_	Ref=LUKE_1.32
 16	θρόνον	θρόνος	NOUN	Nb	Case=Acc|Gender=Masc|Number=Sing	10	obj	_	Ref=LUKE_1.32
-17	Δαυεὶδ	Δαυίδ	PROPN	Ne	_	16	nmod	_	Ref=LUKE_1.32|ProielLemma=Δαυίδ
+17	Δαυεὶδ	Δαυείδ	PROPN	Ne	_	16	nmod	_	Ref=LUKE_1.32|ProielLemma=Δαυίδ
 18	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	19	det	_	Ref=LUKE_1.32
 19	πατρὸς	πατήρ	NOUN	Nb	Case=Gen|Gender=Masc|Number=Sing	17	appos	_	Ref=LUKE_1.32
 20	αὐτοῦ	αὐτός	PRON	Pp	Case=Gen|Gender=Masc|Number=Sing|Person=3|PronType=Prs	19	det	_	Ref=LUKE_1.32|SpaceAfter=No
@@ -130556,7 +130556,7 @@
 21	ἡμῖν	ἐγώ	PRON	Pp	Case=Dat|Gender=Fem,Masc|Number=Plur|Person=1|PronType=Prs	18	obl	_	Ref=LUKE_1.69
 22	ἐν	ἐν	ADP	R-	_	23	case	_	Ref=LUKE_1.69
 23	οἴκῳ	οἶκος	NOUN	Nb	Case=Dat|Gender=Masc|Number=Sing	18	obl	_	Ref=LUKE_1.69
-24	Δαυεὶδ	Δαυίδ	PROPN	Ne	_	23	nmod	_	Ref=LUKE_1.69|ProielLemma=Δαυίδ
+24	Δαυεὶδ	Δαυείδ	PROPN	Ne	_	23	nmod	_	Ref=LUKE_1.69|ProielLemma=Δαυίδ
 25	παιδὸς	παῖς	NOUN	Nb	Case=Gen|Gender=Masc|Number=Sing	24	appos	_	Ref=LUKE_1.69
 26	αὐτοῦ	αὐτός	PRON	Pp	Case=Gen|Gender=Masc|Number=Sing|Person=3|PronType=Prs	25	det	_	Ref=LUKE_1.69|SpaceAfter=No
 27	,	,	PUNCT	Z	_	29	punct	_	Ref=LUKE_1.69
@@ -130782,7 +130782,7 @@
 13	Ἰουδαίαν	Ἰουδαία	PROPN	Ne	Case=Acc|Gender=Fem|Number=Sing	1	obl	_	Ref=LUKE_2.4
 14	εἰς	εἰς	ADP	R-	_	15	case	_	Ref=LUKE_2.4
 15	πόλιν	πόλις	NOUN	Nb	Case=Acc|Gender=Fem|Number=Sing	13	appos	_	Ref=LUKE_2.4
-16	Δαυεὶδ	Δαυίδ	PROPN	Ne	_	15	nmod	_	Ref=LUKE_2.4|ProielLemma=Δαυίδ
+16	Δαυεὶδ	Δαυείδ	PROPN	Ne	_	15	nmod	_	Ref=LUKE_2.4|ProielLemma=Δαυίδ
 17	ἥτις	ὅστις	PRON	Pr	Case=Nom|Gender=Fem|Number=Sing|PronType=Rel	18	nsubj:pass	_	Ref=LUKE_2.4
 18	καλεῖται	καλέω	VERB	V-	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Pass	15	acl	_	Ref=LUKE_2.4
 19	Βηθλέεμ	Βηθλεέμ	PROPN	Ne	_	18	xcomp	_	Ref=LUKE_2.4|SpaceAfter=No|ProielLemma=Βηθλέεμ
@@ -130795,7 +130795,7 @@
 26	οἴκου	οἶκος	NOUN	Nb	Case=Gen|Gender=Masc|Number=Sing	1	advcl	_	Ref=LUKE_2.4
 27	καὶ	καί	CCONJ	C-	_	26	cc	_	Ref=LUKE_2.4
 28	πατριᾶς	πατριά	NOUN	Nb	Case=Gen|Gender=Fem|Number=Sing	26	conj	_	Ref=LUKE_2.4
-29	Δαυείδ	Δαυίδ	PROPN	Ne	_	26	nmod	_	Ref=LUKE_2.4|SpaceAfter=No|ProielLemma=Δαυίδ
+29	Δαυείδ	Δαυείδ	PROPN	Ne	_	26	nmod	_	Ref=LUKE_2.4|SpaceAfter=No|ProielLemma=Δαυίδ
 30	,	,	PUNCT	Z	_	31	punct	_	Ref=LUKE_2.4
 31	ἀπογράψασθαι	ἀπογράφω	VERB	V-	Aspect=Perf|Tense=Past|VerbForm=Inf|Voice=Mid	1	advcl	_	Ref=LUKE_2.5
 32	σὺν	σύν	ADP	R-	_	33	case	_	Ref=LUKE_2.5
@@ -130932,7 +130932,7 @@
 21	κύριος	κύριος	NOUN	Nb	Case=Nom|Gender=Masc|Number=Sing	20	appos	_	Ref=LUKE_2.11
 22	ἐν	ἐν	ADP	R-	_	23	case	_	Ref=LUKE_2.11
 23	πόλει	πόλις	NOUN	Nb	Case=Dat|Gender=Fem|Number=Sing	14	obl	_	Ref=LUKE_2.11
-24	Δαυείδ	Δαυίδ	PROPN	Ne	_	23	nmod	_	Ref=LUKE_2.11|SpaceAfter=No|ProielLemma=Δαυίδ
+24	Δαυείδ	Δαυείδ	PROPN	Ne	_	23	nmod	_	Ref=LUKE_2.11|SpaceAfter=No|ProielLemma=Δαυίδ
 25	·	·	PUNCT	Z	_	3	punct	_	Ref=LUKE_2.11
 
 # sent_id = 48345+48346
@@ -131811,7 +131811,7 @@
 9	,	,	PUNCT	Z	_	6	punct	_	Ref=LUKE_3.1
 10	ἡγεμονεύοντος	ἡγεμονεύω	VERB	V-	Case=Gen|Gender=Masc|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Act	46	advcl	_	Ref=LUKE_3.1
 11	Ποντίου	Πόντιος	PROPN	Ne	Case=Gen|Gender=Masc|Number=Sing	10	nsubj	_	Ref=LUKE_3.1
-12	Πειλάτου	Πιλᾶτος	PROPN	Ne	Case=Gen|Gender=Masc|Number=Sing	11	flat:name	_	Ref=LUKE_3.1
+12	Πειλάτου	Πειλᾶτος	PROPN	Ne	Case=Gen|Gender=Masc|Number=Sing	11	flat:name	_	Ref=LUKE_3.1|ProielLemma=Πιλᾶτος
 13	τῆς	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Fem|Number=Sing|PronType=Dem	14	det	_	Ref=LUKE_3.1
 14	Ἰουδαίας	Ἰουδαία	PROPN	Ne	Case=Gen|Gender=Fem|Number=Sing	10	iobj	_	Ref=LUKE_3.1|SpaceAfter=No
 15	,	,	PUNCT	Z	_	16	punct	_	Ref=LUKE_3.1
@@ -132398,13 +132398,13 @@
 15	,	,	PUNCT	Z	_	16	punct	_	Ref=LUKE_3.23
 16	Ἰωσὴφ	Ἰωσήφ	PROPN	Ne	_	11	nmod	_	Ref=LUKE_3.23
 17	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	18	det	_	Ref=LUKE_3.23
-18	Ἡλεὶ	Ἡλί	PROPN	Ne	_	16	nmod	_	Ref=LUKE_3.23|ProielLemma=Ἡλεί
+18	Ἡλεὶ	Ἡλεί	PROPN	Ne	_	16	nmod	_	Ref=LUKE_3.23
 19	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	20	det	_	Ref=LUKE_3.24
 20	Μαθθὰθ	Μαθθάθ	PROPN	Ne	_	18	nmod	_	Ref=LUKE_3.24
 21	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	22	det	_	Ref=LUKE_3.24
-22	Λευεὶ	Λευί	PROPN	Ne	_	20	nmod	_	Ref=LUKE_3.24
+22	Λευεὶ	Λευεί	PROPN	Ne	_	20	nmod	_	Ref=LUKE_3.24|ProielLemma=Λευί
 23	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	24	det	_	Ref=LUKE_3.24
-24	Μελχεὶ	Μελχί	PROPN	Ne	_	22	nmod	_	Ref=LUKE_3.24|ProielLemma=Μελχεί
+24	Μελχεὶ	Μελχεί	PROPN	Ne	_	22	nmod	_	Ref=LUKE_3.24
 25	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	26	det	_	Ref=LUKE_3.24
 26	Ἰανναὶ	Ἰανναί	PROPN	Ne	_	24	nmod	_	Ref=LUKE_3.24
 27	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	28	det	_	Ref=LUKE_3.24
@@ -132416,7 +132416,7 @@
 33	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	34	det	_	Ref=LUKE_3.25
 34	Ναοὺμ	Ναοῦμ	PROPN	Ne	_	32	nmod	_	Ref=LUKE_3.25|ProielLemma=Ναούμ
 35	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	36	det	_	Ref=LUKE_3.25
-36	Ἐσλεὶ	Ἐσλί	PROPN	Ne	_	34	nmod	_	Ref=LUKE_3.25|ProielLemma=Ἐσλεί
+36	Ἐσλεὶ	Ἐσλεί	PROPN	Ne	_	34	nmod	_	Ref=LUKE_3.25
 37	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	38	det	_	Ref=LUKE_3.25
 38	Ναγγαὶ	Ναγγαί	PROPN	Ne	_	36	nmod	_	Ref=LUKE_3.25
 39	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	40	det	_	Ref=LUKE_3.26
@@ -132424,7 +132424,7 @@
 41	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	42	det	_	Ref=LUKE_3.26
 42	Ματταθίου	Ματταθίας	PROPN	Ne	Case=Gen|Gender=Masc|Number=Sing	40	nmod	_	Ref=LUKE_3.26
 43	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	44	det	_	Ref=LUKE_3.26
-44	Σεμεεὶν	Σεμεΐν	PROPN	Ne	_	42	nmod	_	Ref=LUKE_3.26|ProielLemma=Σεμεείν
+44	Σεμεεὶν	Σεμεείν	PROPN	Ne	_	42	nmod	_	Ref=LUKE_3.26
 45	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	46	det	_	Ref=LUKE_3.26
 46	Ἰωσὴχ	Ἰωσήχ	PROPN	Ne	_	44	nmod	_	Ref=LUKE_3.26
 47	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	48	det	_	Ref=LUKE_3.26
@@ -132438,11 +132438,11 @@
 55	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	56	det	_	Ref=LUKE_3.27
 56	Σαλαθιὴλ	Σαλαθιήλ	PROPN	Ne	_	54	nmod	_	Ref=LUKE_3.27
 57	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	58	det	_	Ref=LUKE_3.27
-58	Νηρεὶ	Νηρί	PROPN	Ne	_	56	nmod	_	Ref=LUKE_3.27|ProielLemma=Νηρεί
+58	Νηρεὶ	Νηρεί	PROPN	Ne	_	56	nmod	_	Ref=LUKE_3.27
 59	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	60	det	_	Ref=LUKE_3.28
-60	Μελχεὶ	Μελχί	PROPN	Ne	_	58	nmod	_	Ref=LUKE_3.28|ProielLemma=Μελχεί
+60	Μελχεὶ	Μελχεί	PROPN	Ne	_	58	nmod	_	Ref=LUKE_3.28
 61	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	62	det	_	Ref=LUKE_3.28
-62	Ἀδδεὶ	Ἀδδί	PROPN	Ne	_	60	nmod	_	Ref=LUKE_3.28|ProielLemma=Ἀδδεί
+62	Ἀδδεὶ	Ἀδδεί	PROPN	Ne	_	60	nmod	_	Ref=LUKE_3.28
 63	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	64	det	_	Ref=LUKE_3.28
 64	Κωσὰμ	Κωσάμ	PROPN	Ne	_	62	nmod	_	Ref=LUKE_3.28
 65	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	66	det	_	Ref=LUKE_3.28
@@ -132454,11 +132454,11 @@
 71	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	72	det	_	Ref=LUKE_3.29
 72	Ἐλιέζερ	Ἐλιέζερ	PROPN	Ne	_	70	nmod	_	Ref=LUKE_3.29
 73	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	74	det	_	Ref=LUKE_3.29
-74	Ἰωρεὶμ	Ἰωρίμ	PROPN	Ne	_	72	nmod	_	Ref=LUKE_3.29|ProielLemma=Ἰωρείμ
+74	Ἰωρεὶμ	Ἰωρείμ	PROPN	Ne	_	72	nmod	_	Ref=LUKE_3.29
 75	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	76	det	_	Ref=LUKE_3.29
 76	Μαθθὰθ	Μαθθάθ	PROPN	Ne	_	74	nmod	_	Ref=LUKE_3.29
 77	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	78	det	_	Ref=LUKE_3.29
-78	Λευεὶ	Λευί	PROPN	Ne	_	76	nmod	_	Ref=LUKE_3.29
+78	Λευεὶ	Λευεί	PROPN	Ne	_	76	nmod	_	Ref=LUKE_3.29|ProielLemma=Λευί
 79	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	80	det	_	Ref=LUKE_3.30
 80	Συμεὼν	Συμεών	PROPN	Ne	_	78	nmod	_	Ref=LUKE_3.30
 81	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	82	det	_	Ref=LUKE_3.30
@@ -132468,7 +132468,7 @@
 85	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	86	det	_	Ref=LUKE_3.30
 86	Ἰωνὰμ	Ἰωνάμ	PROPN	Ne	_	84	nmod	_	Ref=LUKE_3.30
 87	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	88	det	_	Ref=LUKE_3.30
-88	Ἐλιακεὶμ	Ἐλιακίμ	PROPN	Ne	_	86	nmod	_	Ref=LUKE_3.30|ProielLemma=Ἐλιακείμ
+88	Ἐλιακεὶμ	Ἐλιακείμ	PROPN	Ne	_	86	nmod	_	Ref=LUKE_3.30
 89	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	90	det	_	Ref=LUKE_3.31
 90	Μελεὰ	Μελεά	PROPN	Ne	_	88	nmod	_	Ref=LUKE_3.31
 91	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	92	det	_	Ref=LUKE_3.31
@@ -132478,7 +132478,7 @@
 95	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	96	det	_	Ref=LUKE_3.31
 96	Ναθὰμ	Ναθάμ	PROPN	Ne	_	94	nmod	_	Ref=LUKE_3.31
 97	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	98	det	_	Ref=LUKE_3.31
-98	Δαυεὶδ	Δαυίδ	PROPN	Ne	_	96	nmod	_	Ref=LUKE_3.31|ProielLemma=Δαυίδ
+98	Δαυεὶδ	Δαυείδ	PROPN	Ne	_	96	nmod	_	Ref=LUKE_3.31|ProielLemma=Δαυίδ
 99	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	100	det	_	Ref=LUKE_3.32
 100	Ἰεσσαὶ	Ἰεσσαί	PROPN	Ne	_	98	nmod	_	Ref=LUKE_3.32
 101	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	102	det	_	Ref=LUKE_3.32
@@ -132492,9 +132492,9 @@
 109	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	110	det	_	Ref=LUKE_3.33
 110	Ἀμιναδὰβ	Ἀμιναδάβ	PROPN	Ne	_	108	nmod	_	Ref=LUKE_3.33
 111	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	112	det	_	Ref=LUKE_3.33
-112	Ἀδμεὶν	Ἀδμίν	PROPN	Ne	_	110	nmod	_	Ref=LUKE_3.33|ProielLemma=Ἀδμείν
+112	Ἀδμεὶν	Ἀδμείν	PROPN	Ne	_	110	nmod	_	Ref=LUKE_3.33
 113	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	114	det	_	Ref=LUKE_3.33
-114	Ἀρνεὶ	Ἀρνί	PROPN	Ne	_	112	nmod	_	Ref=LUKE_3.33|ProielLemma=Ἀρνεί
+114	Ἀρνεὶ	Ἀρνεί	PROPN	Ne	_	112	nmod	_	Ref=LUKE_3.33
 115	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	116	det	_	Ref=LUKE_3.33
 116	Ἐσρὼμ	Ἑσρώμ	PROPN	Ne	_	114	nmod	_	Ref=LUKE_3.33
 117	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	118	det	_	Ref=LUKE_3.33
@@ -133123,7 +133123,7 @@
 10	ἐν	ἐν	ADP	R-	_	12	case	_	Ref=LUKE_4.25
 11	ταῖς	ὁ	DET	S-	Case=Dat|Definite=Def|Gender=Fem|Number=Plur|PronType=Dem	12	det	_	Ref=LUKE_4.25
 12	ἡμέραις	ἡμέρα	NOUN	Nb	Case=Dat|Gender=Fem|Number=Plur	9	obl	_	Ref=LUKE_4.25
-13	Ἡλείου	Ἠλίας	PROPN	Ne	Case=Gen|Gender=Masc|Number=Sing	12	nmod	_	Ref=LUKE_4.25|ProielLemma=Ἡλίας
+13	Ἡλείου	Ἠλείας	PROPN	Ne	Case=Gen|Gender=Masc|Number=Sing	12	nmod	_	Ref=LUKE_4.25|ProielLemma=Ἡλίας
 14	ἐν	ἐν	ADP	R-	_	16	case	_	Ref=LUKE_4.25
 15	τῷ	ὁ	DET	S-	Case=Dat|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	16	det	_	Ref=LUKE_4.25
 16	Ἰσραήλ	Ἰσραήλ	PROPN	Ne	_	9	obl	_	Ref=LUKE_4.25|SpaceAfter=No
@@ -133153,7 +133153,7 @@
 40	οὐδεμίαν	οὐδείς	ADJ	Px	Case=Acc|Gender=Fem|Number=Sing	42	obl	_	Ref=LUKE_4.26
 41	αὐτῶν	αὐτός	PRON	Pp	Case=Gen|Gender=Fem|Number=Plur|Person=3|PronType=Prs	40	nmod	_	Ref=LUKE_4.26
 42	ἐπέμφθη	πέμπω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Pass	9	conj	_	Ref=LUKE_4.26
-43	Ἡλείας	Ἠλίας	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	42	nsubj:pass	_	Ref=LUKE_4.26|ProielLemma=Ἡλίας
+43	Ἡλείας	Ἠλείας	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	42	nsubj:pass	_	Ref=LUKE_4.26|ProielLemma=Ἡλίας
 44	εἰ	εἰ	ADV	Df	_	40	amod	_	LId=1|Ref=LUKE_4.26
 45	μὴ	μή	ADV	Df	Polarity=Neg	44	advmod	_	Ref=LUKE_4.26
 46	εἰς	εἰς	ADP	R-	_	47	case	_	Ref=LUKE_4.26
@@ -136063,7 +136063,7 @@
 4	ἀνὴρ	ἀνήρ	NOUN	Nb	Case=Nom|Gender=Masc|Number=Sing	3	nsubj	_	Ref=LUKE_8.41
 5	ᾧ	ὅς	PRON	Pr	Case=Dat|Gender=Masc|Number=Sing|PronType=Rel	7	iobj	_	Ref=LUKE_8.41
 6	ὄνομα	ὄνομα	NOUN	Nb	Case=Nom|Gender=Neut|Number=Sing	7	nsubj	_	Ref=LUKE_8.41
-7	Ἰάειρος	Ἰάϊρος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	4	nmod	_	Ref=LUKE_8.41|SpaceAfter=No
+7	Ἰάειρος	Ἰάειρος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	4	nmod	_	Ref=LUKE_8.41|SpaceAfter=No|ProielLemma=Ἰάϊρος
 8	,	,	PUNCT	Z	_	9	punct	_	Ref=LUKE_8.41
 9	καὶ	καί	CCONJ	C-	_	3	cc	_	Ref=LUKE_8.41
 10	αὐτὸς	αὐτός	PRON	Pp	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	14	nsubj	_	Ref=LUKE_8.41
@@ -136610,7 +136610,7 @@
 24	τινων	τις	ADJ	Px	Case=Gen|Gender=Masc|Number=Plur	14	conj	_	Ref=LUKE_9.8|ProielLemma=τίς
 25	δὲ	δέ	ADV	Df	_	24	discourse	_	Ref=LUKE_9.8
 26	ὅτι	ὅτι	SCONJ	G-	_	28	mark	_	Ref=LUKE_9.8
-27	Ἡλείας	Ἠλίας	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	28	nsubj:pass	_	Ref=LUKE_9.8|ProielLemma=Ἡλίας
+27	Ἡλείας	Ἠλείας	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	28	nsubj:pass	_	Ref=LUKE_9.8|ProielLemma=Ἡλίας
 28	ἐφάνη	φαίνω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Pass	24	orphan	_	Ref=LUKE_9.8|SpaceAfter=No
 29	,	,	PUNCT	Z	_	30	punct	_	Ref=LUKE_9.8
 30	ἄλλων	ἄλλος	ADJ	A-	Case=Gen|Degree=Pos|Gender=Masc|Number=Plur	14	conj	_	Ref=LUKE_9.8
@@ -136941,7 +136941,7 @@
 4	,	,	PUNCT	Z	_	5	punct	_	Ref=LUKE_9.19
 5	ἄλλοι	ἄλλος	ADJ	Px	Case=Nom|Gender=Masc|Number=Plur	1	conj	_	Ref=LUKE_9.19
 6	δὲ	δέ	ADV	Df	_	5	discourse	_	Ref=LUKE_9.19
-7	Ἡλείαν	Ἠλίας	PROPN	Ne	Case=Acc|Gender=Masc|Number=Sing	5	orphan	_	Ref=LUKE_9.19|SpaceAfter=No|ProielLemma=Ἡλίας
+7	Ἡλείαν	Ἠλείας	PROPN	Ne	Case=Acc|Gender=Masc|Number=Sing	5	orphan	_	Ref=LUKE_9.19|SpaceAfter=No|ProielLemma=Ἡλίας
 8	,	,	PUNCT	Z	_	9	punct	_	Ref=LUKE_9.19
 9	ἄλλοι	ἄλλος	ADJ	Px	Case=Nom|Gender=Masc|Number=Plur	1	conj	_	Ref=LUKE_9.19
 10	δὲ	δέ	ADV	Df	_	9	discourse	_	Ref=LUKE_9.19
@@ -137228,7 +137228,7 @@
 9	ἦσαν	εἰμί	AUX	V-	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	10	cop	_	LId=1|Ref=LUKE_9.30
 10	Μωϋσῆς	Μωϋσῆς	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	3	appos	_	Ref=LUKE_9.30
 11	καὶ	καί	CCONJ	C-	_	10	cc	_	Ref=LUKE_9.30
-12	Ἡλείας	Ἠλίας	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	10	conj	_	Ref=LUKE_9.30|SpaceAfter=No|ProielLemma=Ἡλίας
+12	Ἡλείας	Ἠλείας	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	10	conj	_	Ref=LUKE_9.30|SpaceAfter=No|ProielLemma=Ἡλίας
 13	,	,	PUNCT	Z	_	10	punct	_	Ref=LUKE_9.30
 14	οἳ	ὅς	PRON	Pr	Case=Nom|Gender=Masc|Number=Plur|PronType=Rel	18	nsubj	_	Ref=LUKE_9.31
 15	ὀφθέντες	ὁράω	VERB	V-	Aspect=Perf|Case=Nom|Gender=Masc|Number=Plur|Tense=Past|VerbForm=Part|Voice=Pass	18	advcl	_	Ref=LUKE_9.31
@@ -137314,7 +137314,7 @@
 33	Μωϋσεῖ	Μωϋσῆς	PROPN	Ne	Case=Dat|Gender=Masc|Number=Sing	32	orphan	_	Ref=LUKE_9.33
 34	καὶ	καί	CCONJ	C-	_	29	cc	_	Ref=LUKE_9.33
 35	μίαν	εἷς	NUM	Ma	Case=Acc|Gender=Fem|Number=Sing	29	orphan	_	Ref=LUKE_9.33
-36	Ἡλείᾳ	Ἠλίας	PROPN	Ne	Case=Dat|Gender=Masc|Number=Sing	35	orphan	_	Ref=LUKE_9.33|SpaceAfter=No|ProielLemma=Ἡλίας
+36	Ἡλείᾳ	Ἠλείας	PROPN	Ne	Case=Dat|Gender=Masc|Number=Sing	35	orphan	_	Ref=LUKE_9.33|SpaceAfter=No|ProielLemma=Ἡλίας
 37	,	,	PUNCT	Z	_	18	punct	_	Ref=LUKE_9.33
 38	μὴ	μή	ADV	Df	Polarity=Neg	39	advmod	_	Ref=LUKE_9.33
 39	εἰδὼς	οἶδα	VERB	V-	Aspect=Perf|Case=Nom|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	9	advcl	_	Ref=LUKE_9.33
@@ -138390,7 +138390,7 @@
 1	Οὐαί	οὐαί	INTJ	I-	_	0	root	_	Ref=LUKE_10.13
 2	σοι	σύ	PRON	Pp	Case=Dat|Gender=Fem,Masc|Number=Sing|Person=2|PronType=Prs	1	iobj	_	Ref=LUKE_10.13|SpaceAfter=No
 3	,	,	PUNCT	Z	_	4	punct	_	Ref=LUKE_10.13
-4	Χοραζείν	Χοραζίν	PROPN	Ne	_	1	vocative	_	Ref=LUKE_10.13|SpaceAfter=No
+4	Χοραζείν	Χοραζείν	PROPN	Ne	_	1	vocative	_	Ref=LUKE_10.13|SpaceAfter=No|ProielLemma=Χοραζίν
 5	,	,	PUNCT	Z	_	6	punct	_	Ref=LUKE_10.13
 6	οὐαί	οὐαί	INTJ	I-	_	1	vocative	_	Ref=LUKE_10.13
 7	σοι	σύ	PRON	Pp	Case=Dat|Gender=Fem,Masc|Number=Sing|Person=2|PronType=Prs	6	iobj	_	Ref=LUKE_10.13
@@ -138901,7 +138901,7 @@
 4	ἀπὸ	ἀπό	ADP	R-	_	5	case	_	Ref=LUKE_10.30
 5	Ἱερουσαλὴμ	Ἱεροσόλυμα	PROPN	Ne	_	3	obl	_	Ref=LUKE_10.30
 6	εἰς	εἰς	ADP	R-	_	7	case	_	Ref=LUKE_10.30
-7	Ἱερειχώ	Ἰεριχώ	PROPN	Ne	_	3	obl	_	Ref=LUKE_10.30|SpaceAfter=No
+7	Ἱερειχώ	Ἰερειχώ	PROPN	Ne	_	3	obl	_	Ref=LUKE_10.30|SpaceAfter=No|ProielLemma=Ἰεριχώ
 8	,	,	PUNCT	Z	_	9	punct	_	Ref=LUKE_10.30
 9	καὶ	καί	CCONJ	C-	_	3	cc	_	Ref=LUKE_10.30
 10	λῃσταῖς	λῃστής	NOUN	Nb	Case=Dat|Gender=Masc|Number=Plur	11	iobj	_	Ref=LUKE_10.30
@@ -142108,7 +142108,7 @@
 13	ὧν	ὅς	PRON	Pr	Case=Gen|Gender=Masc|Number=Plur|PronType=Rel	15	det	_	Ref=LUKE_13.1
 14	τὸ	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	15	det	_	Ref=LUKE_13.1
 15	αἷμα	αἷμα	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	17	obj	_	Ref=LUKE_13.1
-16	Πειλᾶτος	Πιλᾶτος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	17	nsubj	_	Ref=LUKE_13.1
+16	Πειλᾶτος	Πειλᾶτος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	17	nsubj	_	Ref=LUKE_13.1|ProielLemma=Πιλᾶτος
 17	ἔμιξεν	μείγνυμι	VERB	V-	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	12	acl	_	Ref=LUKE_13.1
 18	μετὰ	μετά	ADP	R-	_	20	case	_	Ref=LUKE_13.1
 19	τῶν	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Plur|PronType=Dem	20	det	_	Ref=LUKE_13.1
@@ -145571,7 +145571,7 @@
 5	ἐγγίζειν	ἐγγίζω	VERB	V-	Tense=Pres|VerbForm=Inf|Voice=Act	1	advcl	_	Ref=LUKE_18.35
 6	αὐτὸν	αὐτός	PRON	Pp	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	5	nsubj	_	Ref=LUKE_18.35
 7	εἰς	εἰς	ADP	R-	_	8	case	_	Ref=LUKE_18.35
-8	Ἱερειχὼ	Ἰεριχώ	PROPN	Ne	_	5	obl	_	Ref=LUKE_18.35
+8	Ἱερειχὼ	Ἰερειχώ	PROPN	Ne	_	5	obl	_	Ref=LUKE_18.35|ProielLemma=Ἰεριχώ
 9	τυφλός	τυφλός	ADJ	A-	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	11	nsubj	_	Ref=LUKE_18.35
 10	τις	τις	DET	Px	Case=Nom|Gender=Masc|Number=Sing	9	det	_	Ref=LUKE_18.35|ProielLemma=τίς
 11	ἐκάθητο	κάθημαι	VERB	V-	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Mid	1	ccomp	_	Ref=LUKE_18.35
@@ -145616,7 +145616,7 @@
 # text = Ἰησοῦ υἱὲ Δαυείδ, ἐλέησόν με.
 1	Ἰησοῦ	Ἰησοῦς	PROPN	Ne	Case=Voc|Gender=Masc|Number=Sing	5	vocative	_	Ref=LUKE_18.38
 2	υἱὲ	υἱός	NOUN	Nb	Case=Voc|Gender=Masc|Number=Sing	1	appos	_	Ref=LUKE_18.38
-3	Δαυείδ	Δαυίδ	PROPN	Ne	_	2	nmod	_	Ref=LUKE_18.38|SpaceAfter=No|ProielLemma=Δαυίδ
+3	Δαυείδ	Δαυείδ	PROPN	Ne	_	2	nmod	_	Ref=LUKE_18.38|SpaceAfter=No|ProielLemma=Δαυίδ
 4	,	,	PUNCT	Z	_	1	punct	_	Ref=LUKE_18.38
 5	ἐλέησόν	ἐλεέω	VERB	V-	Aspect=Perf|Mood=Imp|Number=Sing|Person=2|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	Ref=LUKE_18.38
 6	με	ἐγώ	PRON	Pp	Case=Acc|Gender=Fem,Masc|Number=Sing|Person=1|PronType=Prs	5	obj	_	Ref=LUKE_18.38|SpaceAfter=No
@@ -145645,7 +145645,7 @@
 # sent_id = 21396
 # text = υἱὲ Δαυείδ, ἐλέησόν με.
 1	υἱὲ	υἱός	NOUN	Nb	Case=Voc|Gender=Masc|Number=Sing	4	vocative	_	Ref=LUKE_18.39
-2	Δαυείδ	Δαυίδ	PROPN	Ne	_	1	nmod	_	Ref=LUKE_18.39|SpaceAfter=No|ProielLemma=Δαυίδ
+2	Δαυείδ	Δαυείδ	PROPN	Ne	_	1	nmod	_	Ref=LUKE_18.39|SpaceAfter=No|ProielLemma=Δαυίδ
 3	,	,	PUNCT	Z	_	1	punct	_	Ref=LUKE_18.39
 4	ἐλέησόν	ἐλεέω	VERB	V-	Aspect=Perf|Mood=Imp|Number=Sing|Person=2|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	Ref=LUKE_18.39
 5	με	ἐγώ	PRON	Pp	Case=Acc|Gender=Fem,Masc|Number=Sing|Person=1|PronType=Prs	4	obj	_	Ref=LUKE_18.39|SpaceAfter=No
@@ -145752,7 +145752,7 @@
 2	εἰσελθὼν	εἰσέρχομαι	VERB	V-	Aspect=Perf|Case=Nom|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	3	advcl	_	Ref=LUKE_19.1
 3	διήρχετο	διέρχομαι	VERB	V-	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Mid	0	root	_	Ref=LUKE_19.1
 4	τὴν	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Fem|Number=Sing|PronType=Dem	5	det	_	Ref=LUKE_19.1
-5	Ἱερειχώ	Ἰεριχώ	PROPN	Ne	_	3	obj	_	Ref=LUKE_19.1|SpaceAfter=No
+5	Ἱερειχώ	Ἰερειχώ	PROPN	Ne	_	3	obj	_	Ref=LUKE_19.1|SpaceAfter=No|ProielLemma=Ἰεριχώ
 6	.	.	PUNCT	Z	_	3	punct	_	Ref=LUKE_19.1
 
 # sent_id = 48548+48549
@@ -147773,12 +147773,12 @@
 3	τὸν	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	4	det	_	Ref=LUKE_20.41
 4	Χριστὸν	Χριστός	PROPN	Ne	Case=Acc|Gender=Masc|Number=Sing	7	nsubj	_	Ref=LUKE_20.41
 5	εἶναι	εἰμί	AUX	V-	Tense=Pres|VerbForm=Inf|Voice=Act	7	cop	_	LId=1|Ref=LUKE_20.41
-6	Δαυεὶδ	Δαυίδ	PROPN	Ne	_	7	nmod	_	Ref=LUKE_20.41|ProielLemma=Δαυίδ
+6	Δαυεὶδ	Δαυείδ	PROPN	Ne	_	7	nmod	_	Ref=LUKE_20.41|ProielLemma=Δαυίδ
 7	υἱόν	υἱός	NOUN	Nb	Case=Acc|Gender=Masc|Number=Sing	2	ccomp	_	Ref=LUKE_20.41|SpaceAfter=No
 8	,	,	PUNCT	Z	_	12	punct	_	Ref=LUKE_20.41
 9	αὐτὸς	αὐτός	DET	Pd	Case=Nom|Gender=Masc|Number=Sing	11	det	_	Ref=LUKE_20.42
 10	γὰρ	γάρ	ADV	Df	_	12	discourse	_	Ref=LUKE_20.42
-11	Δαυεὶδ	Δαυίδ	PROPN	Ne	_	12	nsubj	_	Ref=LUKE_20.42|ProielLemma=Δαυίδ
+11	Δαυεὶδ	Δαυείδ	PROPN	Ne	_	12	nsubj	_	Ref=LUKE_20.42|ProielLemma=Δαυίδ
 12	λέγει	λέγω	VERB	V-	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	parataxis	_	Ref=LUKE_20.42
 13	ἐν	ἐν	ADP	R-	_	14	case	_	Ref=LUKE_20.42
 14	βίβλῳ	βύβλος	NOUN	Nb	Case=Dat|Gender=Fem|Number=Sing	12	obl	_	Ref=LUKE_20.42|ProielLemma=βίβλος
@@ -147815,7 +147815,7 @@
 
 # sent_id = 21555
 # text = Δαυεὶδ οὖν κύριον αὐτὸν καλεῖ, καὶ πῶς αὐτοῦ υἱός ἐστιν;
-1	Δαυεὶδ	Δαυίδ	PROPN	Ne	_	5	nsubj	_	Ref=LUKE_20.44|ProielLemma=Δαυίδ
+1	Δαυεὶδ	Δαυείδ	PROPN	Ne	_	5	nsubj	_	Ref=LUKE_20.44|ProielLemma=Δαυίδ
 2	οὖν	οὖν	ADV	Df	_	5	discourse	_	Ref=LUKE_20.44
 3	κύριον	κύριος	NOUN	Nb	Case=Acc|Gender=Masc|Number=Sing	5	xcomp	_	Ref=LUKE_20.44
 4	αὐτὸν	αὐτός	PRON	Pp	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	5	obj	_	Ref=LUKE_20.44
@@ -150326,7 +150326,7 @@
 8	αὐτὸν	αὐτός	PRON	Pp	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	7	obj	_	Ref=LUKE_23.1
 9	ἐπὶ	ἐπί	ADP	R-	_	11	case	_	Ref=LUKE_23.1
 10	τὸν	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	11	det	_	Ref=LUKE_23.1
-11	Πειλᾶτον	Πιλᾶτος	PROPN	Ne	Case=Acc|Gender=Masc|Number=Sing	7	obl	_	Ref=LUKE_23.1|SpaceAfter=No
+11	Πειλᾶτον	Πειλᾶτος	PROPN	Ne	Case=Acc|Gender=Masc|Number=Sing	7	obl	_	Ref=LUKE_23.1|SpaceAfter=No|ProielLemma=Πιλᾶτος
 12	.	.	PUNCT	Z	_	7	punct	_	Ref=LUKE_23.1
 
 # sent_id = 21726
@@ -150364,7 +150364,7 @@
 # text = ὁ δὲ Πειλᾶτος ἠρώτησεν αὐτὸν λέγων·
 1	ὁ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	3	det	_	Ref=LUKE_23.3
 2	δὲ	δέ	ADV	Df	_	4	discourse	_	Ref=LUKE_23.3
-3	Πειλᾶτος	Πιλᾶτος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	4	nsubj	_	Ref=LUKE_23.3
+3	Πειλᾶτος	Πειλᾶτος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	4	nsubj	_	Ref=LUKE_23.3|ProielLemma=Πιλᾶτος
 4	ἠρώτησεν	ἐρωτάω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	Ref=LUKE_23.3
 5	αὐτὸν	αὐτός	PRON	Pp	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	4	obj	_	Ref=LUKE_23.3
 6	λέγων	λέγω	VERB	V-	Case=Nom|Gender=Masc|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Act	4	advcl	_	Ref=LUKE_23.3|SpaceAfter=No
@@ -150399,7 +150399,7 @@
 # text = ὁ δὲ Πειλᾶτος εἶπεν πρὸς τοὺς ἀρχιερεῖς καὶ τοὺς ὄχλους·
 1	ὁ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	3	det	_	Ref=LUKE_23.4
 2	δὲ	δέ	ADV	Df	_	4	discourse	_	Ref=LUKE_23.4
-3	Πειλᾶτος	Πιλᾶτος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	4	nsubj	_	Ref=LUKE_23.4
+3	Πειλᾶτος	Πειλᾶτος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	4	nsubj	_	Ref=LUKE_23.4|ProielLemma=Πιλᾶτος
 4	εἶπεν	λέγω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	Ref=LUKE_23.4
 5	πρὸς	πρός	ADP	R-	_	7	case	_	Ref=LUKE_23.4
 6	τοὺς	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Masc|Number=Plur|PronType=Dem	7	det	_	Ref=LUKE_23.4
@@ -150447,7 +150447,7 @@
 
 # sent_id = 21735
 # text = Πειλᾶτος δὲ ἀκούσας ἐπηρώτησεν εἰ ὁ ἄνθρωπος Γαλιλαῖός ἐστιν, καὶ ἐπιγνοὺς ὅτι ἐκ τῆς ἐξουσίας Ἡρῴδου ἐστίν, ἀνέπεμψεν αὐτὸν πρὸς Ἡρῴδην, ὄντα καὶ αὐτὸν ἐν Ἱεροσολύμοις ἐν ταύταις ταῖς ἡμέραις.
-1	Πειλᾶτος	Πιλᾶτος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	4	nsubj	_	Ref=LUKE_23.6
+1	Πειλᾶτος	Πειλᾶτος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	4	nsubj	_	Ref=LUKE_23.6|ProielLemma=Πιλᾶτος
 2	δὲ	δέ	ADV	Df	_	4	discourse	_	Ref=LUKE_23.6
 3	ἀκούσας	ἀκούω	VERB	V-	Aspect=Perf|Case=Nom|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	4	advcl	_	Ref=LUKE_23.6
 4	ἐπηρώτησεν	ἐπερωτάω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	Ref=LUKE_23.6
@@ -150573,7 +150573,7 @@
 16	ἀνέπεμψεν	ἀναπέμπω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	Ref=LUKE_23.11
 17	αὐτὸν	αὐτός	PRON	Pp	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	16	obj	_	Ref=LUKE_23.11
 18	τῷ	ὁ	DET	S-	Case=Dat|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	19	det	_	Ref=LUKE_23.11
-19	Πειλάτῳ	Πιλᾶτος	PROPN	Ne	Case=Dat|Gender=Masc|Number=Sing	16	obl	_	Ref=LUKE_23.11|SpaceAfter=No
+19	Πειλάτῳ	Πειλᾶτος	PROPN	Ne	Case=Dat|Gender=Masc|Number=Sing	16	obl	_	Ref=LUKE_23.11|SpaceAfter=No|ProielLemma=Πιλᾶτος
 20	.	.	PUNCT	Z	_	16	punct	_	Ref=LUKE_23.11
 
 # sent_id = 21742
@@ -150586,7 +150586,7 @@
 6	Ἡρώδης	Ἡρῴδης	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	1	nsubj	_	Ref=LUKE_23.12
 7	καὶ	καί	CCONJ	C-	_	6	cc	_	Ref=LUKE_23.12
 8	ὁ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	9	det	_	Ref=LUKE_23.12
-9	Πειλᾶτος	Πιλᾶτος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	6	conj	_	Ref=LUKE_23.12
+9	Πειλᾶτος	Πειλᾶτος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	6	conj	_	Ref=LUKE_23.12|ProielLemma=Πιλᾶτος
 10	ἐν	ἐν	ADP	R-	_	13	case	_	Ref=LUKE_23.12
 11	αὐτῇ	αὐτός	PRON	Pp	Case=Dat|Gender=Fem|Number=Sing|Person=3|PronType=Prs	13	det	_	Ref=LUKE_23.12
 12	τῇ	ὁ	DET	S-	Case=Dat|Definite=Def|Gender=Fem|Number=Sing|PronType=Dem	13	det	_	Ref=LUKE_23.12
@@ -150608,7 +150608,7 @@
 
 # sent_id = 21744
 # text = Πειλᾶτος δὲ συνκαλεσάμενος τοὺς ἀρχιερεῖς καὶ τοὺς ἄρχοντας καὶ τὸν λαὸν εἶπεν πρὸς αὐτούς·
-1	Πειλᾶτος	Πιλᾶτος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	12	nsubj	_	Ref=LUKE_23.13
+1	Πειλᾶτος	Πειλᾶτος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	12	nsubj	_	Ref=LUKE_23.13|ProielLemma=Πιλᾶτος
 2	δὲ	δέ	ADV	Df	_	12	discourse	_	Ref=LUKE_23.13
 3	συνκαλεσάμενος	συγκαλέω	VERB	V-	Aspect=Perf|Case=Nom|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Mid	12	advcl	_	Ref=LUKE_23.13
 4	τοὺς	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Masc|Number=Plur|PronType=Dem	5	det	_	Ref=LUKE_23.13
@@ -150732,7 +150732,7 @@
 1	πάλιν	πάλιν	ADV	Df	_	5	advmod	_	Ref=LUKE_23.20
 2	δὲ	δέ	ADV	Df	_	5	discourse	_	Ref=LUKE_23.20
 3	ὁ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	4	det	_	Ref=LUKE_23.20
-4	Πειλᾶτος	Πιλᾶτος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	5	nsubj	_	Ref=LUKE_23.20
+4	Πειλᾶτος	Πειλᾶτος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	5	nsubj	_	Ref=LUKE_23.20|ProielLemma=Πιλᾶτος
 5	προσεφώνησεν	προσφωνέω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	Ref=LUKE_23.20|SpaceAfter=No
 6	,	,	PUNCT	Z	_	7	punct	_	Ref=LUKE_23.20
 7	θέλων	ἐθέλω	VERB	V-	Case=Nom|Gender=Masc|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Act	5	advcl	_	Ref=LUKE_23.20
@@ -150815,7 +150815,7 @@
 # sent_id = 21760
 # text = καὶ Πειλᾶτος ἐπέκρινεν γενέσθαι τὸ αἴτημα αὐτῶν·
 1	καὶ	καί	CCONJ	C-	_	3	cc	_	Ref=LUKE_23.24
-2	Πειλᾶτος	Πιλᾶτος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	3	nsubj	_	Ref=LUKE_23.24
+2	Πειλᾶτος	Πειλᾶτος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	3	nsubj	_	Ref=LUKE_23.24|ProielLemma=Πιλᾶτος
 3	ἐπέκρινεν	ἐπικρίνω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	Ref=LUKE_23.24
 4	γενέσθαι	γίγνομαι	VERB	V-	Aspect=Perf|Tense=Past|VerbForm=Inf|Voice=Mid	3	ccomp	_	Ref=LUKE_23.24
 5	τὸ	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	6	det	_	Ref=LUKE_23.24
@@ -151457,7 +151457,7 @@
 38	οὗτος	οὗτος	ADJ	Pd	Case=Nom|Gender=Masc|Number=Sing	42	nsubj	_	Ref=LUKE_23.52
 39	προσελθὼν	προσέρχομαι	VERB	V-	Aspect=Perf|Case=Nom|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	42	advcl	_	Ref=LUKE_23.52
 40	τῷ	ὁ	DET	S-	Case=Dat|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	41	det	_	Ref=LUKE_23.52
-41	Πειλάτῳ	Πιλᾶτος	PROPN	Ne	Case=Dat|Gender=Masc|Number=Sing	39	iobj	_	Ref=LUKE_23.52
+41	Πειλάτῳ	Πειλᾶτος	PROPN	Ne	Case=Dat|Gender=Masc|Number=Sing	39	iobj	_	Ref=LUKE_23.52|ProielLemma=Πιλᾶτος
 42	ᾐτήσατο	αἰτέω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Mid	1	parataxis	_	Ref=LUKE_23.52
 43	τὸ	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	44	det	_	Ref=LUKE_23.52
 44	σῶμα	σῶμα	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	42	obj	_	Ref=LUKE_23.52
@@ -153005,7 +153005,7 @@
 
 # sent_id = 21892
 # text = Ἡλείας εἶ;
-1	Ἡλείας	Ἠλίας	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	0	root	_	Ref=JOHN_1.21|ProielLemma=Ἡλίας
+1	Ἡλείας	Ἠλείας	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	0	root	_	Ref=JOHN_1.21|ProielLemma=Ἡλίας
 2	εἶ	εἰμί	AUX	V-	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	1	cop	_	LId=1|Ref=JOHN_1.21|SpaceAfter=No
 3	;	;	PUNCT	Z	_	1	punct	_	Ref=JOHN_1.21
 
@@ -153132,7 +153132,7 @@
 9	ὁ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	10	det	_	Ref=JOHN_1.25
 10	Χριστὸς	Χριστός	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	3	advcl	_	Ref=JOHN_1.25
 11	οὐδὲ	οὐδέ	CCONJ	C-	_	10	cc	_	Ref=JOHN_1.25
-12	Ἡλείας	Ἠλίας	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	10	conj	_	Ref=JOHN_1.25|ProielLemma=Ἡλίας
+12	Ἡλείας	Ἠλείας	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	10	conj	_	Ref=JOHN_1.25|ProielLemma=Ἡλίας
 13	οὐδὲ	οὐδέ	CCONJ	C-	_	10	cc	_	Ref=JOHN_1.25
 14	ὁ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	15	det	_	Ref=JOHN_1.25
 15	προφήτης	προφήτης	NOUN	Nb	Case=Nom|Gender=Masc|Number=Sing	10	conj	_	Ref=JOHN_1.25|SpaceAfter=No
@@ -155041,7 +155041,7 @@
 7	Αἰνὼν	Αἰνών	PROPN	Ne	_	5	obl	_	Ref=JOHN_3.23
 8	ἐγγὺς	ἐγγύς	ADV	Df	Degree=Pos	7	appos	_	Ref=JOHN_3.23
 9	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	10	det	_	Ref=JOHN_3.23
-10	Σαλείμ	Σαλίμ	PROPN	Ne	_	8	iobj	_	Ref=JOHN_3.23|SpaceAfter=No|ProielLemma=Σαλείμ
+10	Σαλείμ	Σαλείμ	PROPN	Ne	_	8	iobj	_	Ref=JOHN_3.23|SpaceAfter=No
 11	,	,	PUNCT	Z	_	15	punct	_	Ref=JOHN_3.23
 12	ὅτι	ὅτι	SCONJ	G-	_	15	mark	_	Ref=JOHN_3.23
 13	ὕδατα	ὕδωρ	NOUN	Nb	Case=Nom|Gender=Neut|Number=Plur	15	nsubj	_	Ref=JOHN_3.23
@@ -157739,7 +157739,7 @@
 6	ἐκ	ἐκ	ADP	R-	_	8	case	_	Ref=JOHN_7.42
 7	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	8	det	_	Ref=JOHN_7.42
 8	σπέρματος	σπέρμα	NOUN	Nb	Case=Gen|Gender=Neut|Number=Sing	21	obl	_	Ref=JOHN_7.42
-9	Δαυεὶδ	Δαυίδ	PROPN	Ne	_	8	nmod	_	Ref=JOHN_7.42|ProielLemma=Δαυίδ
+9	Δαυεὶδ	Δαυείδ	PROPN	Ne	_	8	nmod	_	Ref=JOHN_7.42|ProielLemma=Δαυίδ
 10	καὶ	καί	CCONJ	C-	_	8	cc	_	Ref=JOHN_7.42
 11	ἀπὸ	ἀπό	ADP	R-	_	12	case	_	Ref=JOHN_7.42
 12	Βηθλεὲμ	Βηθλεέμ	PROPN	Ne	_	8	conj	_	Ref=JOHN_7.42|ProielLemma=Βηθλέεμ
@@ -157747,7 +157747,7 @@
 14	κώμης	κώμη	NOUN	Nb	Case=Gen|Gender=Fem|Number=Sing	12	appos	_	Ref=JOHN_7.42
 15	ὅπου	ὅπου	ADV	Dq	PronType=Rel	14	acl	_	Ref=JOHN_7.42
 16	ἦν	εἰμί	AUX	V-	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	15	cop	_	LId=1|Ref=JOHN_7.42
-17	Δαυείδ	Δαυίδ	PROPN	Ne	_	15	nsubj	_	Ref=JOHN_7.42|SpaceAfter=No|ProielLemma=Δαυίδ
+17	Δαυείδ	Δαυείδ	PROPN	Ne	_	15	nsubj	_	Ref=JOHN_7.42|SpaceAfter=No|ProielLemma=Δαυίδ
 18	,	,	PUNCT	Z	_	8	punct	_	Ref=JOHN_7.42
 19	ὁ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	20	det	_	Ref=JOHN_7.42
 20	Χριστὸς	Χριστός	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	21	nsubj	_	Ref=JOHN_7.42
@@ -169128,7 +169128,7 @@
 1	ἐξῆλθεν	ἐξέρχομαι	VERB	V-	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	Ref=JOHN_18.29
 2	οὖν	οὖν	ADV	Df	_	1	discourse	_	Ref=JOHN_18.29
 3	ὁ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	4	det	_	Ref=JOHN_18.29
-4	Πειλᾶτος	Πιλᾶτος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	1	nsubj	_	Ref=JOHN_18.29
+4	Πειλᾶτος	Πειλᾶτος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	1	nsubj	_	Ref=JOHN_18.29|ProielLemma=Πιλᾶτος
 5	ἔξω	ἔξω	ADV	Df	_	1	advmod	_	Ref=JOHN_18.29
 6	πρὸς	πρός	ADP	R-	_	7	case	_	Ref=JOHN_18.29
 7	αὐτοὺς	αὐτός	PRON	Pp	Case=Acc|Gender=Masc|Number=Plur|Person=3|PronType=Prs	1	obl	_	Ref=JOHN_18.29
@@ -169176,7 +169176,7 @@
 2	οὖν	οὖν	ADV	Df	_	1	discourse	_	Ref=JOHN_18.31
 3	αὐτοῖς	αὐτός	PRON	Pp	Case=Dat|Gender=Masc|Number=Plur|Person=3|PronType=Prs	1	iobj	_	Ref=JOHN_18.31
 4	ὁ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	5	det	_	Ref=JOHN_18.31
-5	Πειλᾶτος	Πιλᾶτος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	1	nsubj	_	Ref=JOHN_18.31|SpaceAfter=No
+5	Πειλᾶτος	Πειλᾶτος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	1	nsubj	_	Ref=JOHN_18.31|SpaceAfter=No|ProielLemma=Πιλᾶτος
 6	·	·	PUNCT	Z	_	1	punct	_	Ref=JOHN_18.31
 
 # sent_id = 23196
@@ -169237,7 +169237,7 @@
 5	πραιτώριον	πραιτώριον	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	1	obl	_	Ref=JOHN_18.33
 6	πάλιν	πάλιν	ADV	Df	_	1	advmod	_	Ref=JOHN_18.33
 7	ὁ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	8	det	_	Ref=JOHN_18.33
-8	Πειλᾶτος	Πιλᾶτος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	1	nsubj	_	Ref=JOHN_18.33
+8	Πειλᾶτος	Πειλᾶτος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	1	nsubj	_	Ref=JOHN_18.33|ProielLemma=Πιλᾶτος
 9	καὶ	καί	CCONJ	C-	_	1	cc	_	Ref=JOHN_18.33
 10	ἐφώνησεν	φωνέω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	1	conj	_	Ref=JOHN_18.33
 11	τὸν	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	12	det	_	Ref=JOHN_18.33
@@ -169283,7 +169283,7 @@
 # text = ἀπεκρίθη ὁ Πειλᾶτος·
 1	ἀπεκρίθη	ἀποκρίνω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Pass	0	root	_	Ref=JOHN_18.35
 2	ὁ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	3	det	_	Ref=JOHN_18.35
-3	Πειλᾶτος	Πιλᾶτος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	1	nsubj:pass	_	Ref=JOHN_18.35|SpaceAfter=No
+3	Πειλᾶτος	Πειλᾶτος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	1	nsubj:pass	_	Ref=JOHN_18.35|SpaceAfter=No|ProielLemma=Πιλᾶτος
 4	·	·	PUNCT	Z	_	1	punct	_	Ref=JOHN_18.35
 
 # sent_id = 23205
@@ -169380,7 +169380,7 @@
 2	οὖν	οὖν	ADV	Df	_	1	discourse	_	Ref=JOHN_18.37
 3	αὐτῷ	αὐτός	PRON	Pp	Case=Dat|Gender=Masc|Number=Sing|Person=3|PronType=Prs	1	iobj	_	Ref=JOHN_18.37
 4	ὁ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	5	det	_	Ref=JOHN_18.37
-5	Πειλᾶτος	Πιλᾶτος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	1	nsubj	_	Ref=JOHN_18.37|SpaceAfter=No
+5	Πειλᾶτος	Πειλᾶτος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	1	nsubj	_	Ref=JOHN_18.37|SpaceAfter=No|ProielLemma=Πιλᾶτος
 6	·	·	PUNCT	Z	_	1	punct	_	Ref=JOHN_18.37
 
 # sent_id = 23213
@@ -169447,7 +169447,7 @@
 1	λέγει	λέγω	VERB	V-	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	Ref=JOHN_18.38
 2	αὐτῷ	αὐτός	PRON	Pp	Case=Dat|Gender=Masc|Number=Sing|Person=3|PronType=Prs	1	iobj	_	Ref=JOHN_18.38
 3	ὁ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	4	det	_	Ref=JOHN_18.38
-4	Πειλᾶτος	Πιλᾶτος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	1	nsubj	_	Ref=JOHN_18.38|SpaceAfter=No
+4	Πειλᾶτος	Πειλᾶτος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	1	nsubj	_	Ref=JOHN_18.38|SpaceAfter=No|ProielLemma=Πιλᾶτος
 5	·	·	PUNCT	Z	_	1	punct	_	Ref=JOHN_18.38
 
 # sent_id = 23219
@@ -169543,7 +169543,7 @@
 2	οὖν	οὖν	ADV	Df	_	3	discourse	_	Ref=JOHN_19.1
 3	ἔλαβεν	λαμβάνω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	Ref=JOHN_19.1
 4	ὁ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	5	det	_	Ref=JOHN_19.1
-5	Πειλᾶτος	Πιλᾶτος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	3	nsubj	_	Ref=JOHN_19.1
+5	Πειλᾶτος	Πειλᾶτος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	3	nsubj	_	Ref=JOHN_19.1|ProielLemma=Πιλᾶτος
 6	τὸν	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	7	det	_	Ref=JOHN_19.1
 7	Ἰησοῦν	Ἰησοῦς	PROPN	Ne	Case=Acc|Gender=Masc|Number=Sing	3	obj	_	Ref=JOHN_19.1
 8	καὶ	καί	CCONJ	C-	_	3	cc	_	Ref=JOHN_19.1
@@ -169601,7 +169601,7 @@
 1	Ἐξῆλθεν	ἐξέρχομαι	VERB	V-	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	Ref=JOHN_19.4
 2	πάλιν	πάλιν	ADV	Df	_	1	advmod	_	Ref=JOHN_19.4
 3	ὁ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	4	det	_	Ref=JOHN_19.4
-4	Πειλᾶτος	Πιλᾶτος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	1	nsubj	_	Ref=JOHN_19.4
+4	Πειλᾶτος	Πειλᾶτος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	1	nsubj	_	Ref=JOHN_19.4|ProielLemma=Πιλᾶτος
 5	ἔξω	ἔξω	ADV	Df	_	1	advmod	_	Ref=JOHN_19.4
 6	καὶ	καί	CCONJ	C-	_	1	cc	_	Ref=JOHN_19.4
 7	λέγει	λέγω	VERB	V-	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	conj	_	Ref=JOHN_19.4
@@ -169682,7 +169682,7 @@
 1	λέγει	λέγω	VERB	V-	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	Ref=JOHN_19.6
 2	αὐτοῖς	αὐτός	PRON	Pp	Case=Dat|Gender=Masc|Number=Plur|Person=3|PronType=Prs	1	iobj	_	Ref=JOHN_19.6
 3	ὁ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	4	det	_	Ref=JOHN_19.6
-4	Πειλᾶτος	Πιλᾶτος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	1	nsubj	_	Ref=JOHN_19.6|SpaceAfter=No
+4	Πειλᾶτος	Πειλᾶτος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	1	nsubj	_	Ref=JOHN_19.6|SpaceAfter=No|ProielLemma=Πιλᾶτος
 5	·	·	PUNCT	Z	_	1	punct	_	Ref=JOHN_19.6
 
 # sent_id = 48761+48762
@@ -169735,7 +169735,7 @@
 2	οὖν	οὖν	ADV	Df	_	3	discourse	_	Ref=JOHN_19.8
 3	ἤκουσεν	ἀκούω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	11	advcl	_	Ref=JOHN_19.8
 4	ὁ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	5	det	_	Ref=JOHN_19.8
-5	Πειλᾶτος	Πιλᾶτος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	3	nsubj	_	Ref=JOHN_19.8
+5	Πειλᾶτος	Πειλᾶτος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	3	nsubj	_	Ref=JOHN_19.8|ProielLemma=Πιλᾶτος
 6	τοῦτον	οὗτος	DET	Pd	Case=Acc|Gender=Masc|Number=Sing	8	det	_	Ref=JOHN_19.8
 7	τὸν	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	8	det	_	Ref=JOHN_19.8
 8	λόγον	λόγος	NOUN	Nb	Case=Acc|Gender=Masc|Number=Sing	3	obj	_	Ref=JOHN_19.8|SpaceAfter=No
@@ -169778,7 +169778,7 @@
 1	λέγει	λέγω	VERB	V-	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	Ref=JOHN_19.10
 2	αὐτῷ	αὐτός	PRON	Pp	Case=Dat|Gender=Masc|Number=Sing|Person=3|PronType=Prs	1	iobj	_	Ref=JOHN_19.10
 3	ὁ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	4	det	_	Ref=JOHN_19.10
-4	Πειλᾶτος	Πιλᾶτος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	1	nsubj	_	Ref=JOHN_19.10|SpaceAfter=No
+4	Πειλᾶτος	Πειλᾶτος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	1	nsubj	_	Ref=JOHN_19.10|SpaceAfter=No|ProielLemma=Πιλᾶτος
 5	·	·	PUNCT	Z	_	1	punct	_	Ref=JOHN_19.10
 
 # sent_id = 23246
@@ -169844,7 +169844,7 @@
 1	ἐκ	ἐκ	ADP	R-	_	2	case	_	Ref=JOHN_19.12
 2	τούτου	οὗτος	ADJ	Pd	Case=Gen|Gender=Neut|Number=Sing	5	obl	_	Ref=JOHN_19.12
 3	ὁ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	4	det	_	Ref=JOHN_19.12
-4	Πειλᾶτος	Πιλᾶτος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	5	nsubj	_	Ref=JOHN_19.12
+4	Πειλᾶτος	Πειλᾶτος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	5	nsubj	_	Ref=JOHN_19.12|ProielLemma=Πιλᾶτος
 5	ἐζήτει	ζητέω	VERB	V-	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	Ref=JOHN_19.12
 6	ἀπολῦσαι	ἀπολύω	VERB	V-	Aspect=Perf|Tense=Past|VerbForm=Inf|Voice=Act	5	xcomp	_	Ref=JOHN_19.12
 7	αὐτόν	αὐτός	PRON	Pp	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	6	obj	_	Ref=JOHN_19.12|SpaceAfter=No
@@ -169888,7 +169888,7 @@
 # text = ὁ οὖν Πειλᾶτος ἀκούσας τῶν λόγων τούτων ἤγαγεν ἔξω τὸν Ἰησοῦν, καὶ ἐκάθισεν ἐπὶ βήματος εἰς τόπον λεγόμενον Λιθόστρωτον, Ἑβραϊστὶ δὲ Γαββαθᾶ.
 1	ὁ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	3	det	_	Ref=JOHN_19.13
 2	οὖν	οὖν	ADV	Df	_	8	discourse	_	Ref=JOHN_19.13
-3	Πειλᾶτος	Πιλᾶτος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	8	nsubj	_	Ref=JOHN_19.13
+3	Πειλᾶτος	Πειλᾶτος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	8	nsubj	_	Ref=JOHN_19.13|ProielLemma=Πιλᾶτος
 4	ἀκούσας	ἀκούω	VERB	V-	Aspect=Perf|Case=Nom|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	8	advcl	_	Ref=JOHN_19.13
 5	τῶν	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Plur|PronType=Dem	6	det	_	Ref=JOHN_19.13
 6	λόγων	λόγος	NOUN	Nb	Case=Gen|Gender=Masc|Number=Plur	4	iobj	_	Ref=JOHN_19.13
@@ -169963,7 +169963,7 @@
 1	λέγει	λέγω	VERB	V-	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	Ref=JOHN_19.15
 2	αὐτοῖς	αὐτός	PRON	Pp	Case=Dat|Gender=Masc|Number=Plur|Person=3|PronType=Prs	1	iobj	_	Ref=JOHN_19.15
 3	ὁ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	4	det	_	Ref=JOHN_19.15
-4	Πειλᾶτος	Πιλᾶτος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	1	nsubj	_	Ref=JOHN_19.15|SpaceAfter=No
+4	Πειλᾶτος	Πειλᾶτος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	1	nsubj	_	Ref=JOHN_19.15|SpaceAfter=No|ProielLemma=Πιλᾶτος
 5	·	·	PUNCT	Z	_	1	punct	_	Ref=JOHN_19.15
 
 # sent_id = 23262
@@ -170052,7 +170052,7 @@
 3	καὶ	καί	CCONJ	C-	_	1	cc	_	Ref=JOHN_19.19
 4	τίτλον	τίτλος	NOUN	Nb	Case=Acc|Gender=Masc|Number=Sing	1	obj	_	Ref=JOHN_19.19
 5	ὁ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	6	det	_	Ref=JOHN_19.19
-6	Πειλᾶτος	Πιλᾶτος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	1	nsubj	_	Ref=JOHN_19.19
+6	Πειλᾶτος	Πειλᾶτος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	1	nsubj	_	Ref=JOHN_19.19|ProielLemma=Πιλᾶτος
 7	καὶ	καί	CCONJ	C-	_	1	cc	_	Ref=JOHN_19.19
 8	ἔθηκεν	τίθημι	VERB	V-	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	1	conj	_	Ref=JOHN_19.19
 9	ἐπὶ	ἐπί	ADP	R-	_	11	case	_	Ref=JOHN_19.19
@@ -170116,7 +170116,7 @@
 1	ἔλεγον	λέγω	VERB	V-	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	Ref=JOHN_19.21
 2	οὖν	οὖν	ADV	Df	_	1	discourse	_	Ref=JOHN_19.21
 3	τῷ	ὁ	DET	S-	Case=Dat|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	4	det	_	Ref=JOHN_19.21
-4	Πειλάτῳ	Πιλᾶτος	PROPN	Ne	Case=Dat|Gender=Masc|Number=Sing	1	iobj	_	Ref=JOHN_19.21
+4	Πειλάτῳ	Πειλᾶτος	PROPN	Ne	Case=Dat|Gender=Masc|Number=Sing	1	iobj	_	Ref=JOHN_19.21|ProielLemma=Πιλᾶτος
 5	οἱ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Masc|Number=Plur|PronType=Dem	6	det	_	Ref=JOHN_19.21
 6	ἀρχιερεῖς	ἀρχιερεύς	NOUN	Nb	Case=Nom|Gender=Masc|Number=Plur	1	nsubj	_	Ref=JOHN_19.21
 7	τῶν	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Plur|PronType=Dem	8	det	_	Ref=JOHN_19.21
@@ -170151,7 +170151,7 @@
 # text = ἀπεκρίθη ὁ Πειλᾶτος·
 1	ἀπεκρίθη	ἀποκρίνω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Pass	0	root	_	Ref=JOHN_19.22
 2	ὁ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	3	det	_	Ref=JOHN_19.22
-3	Πειλᾶτος	Πιλᾶτος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	1	nsubj:pass	_	Ref=JOHN_19.22|SpaceAfter=No
+3	Πειλᾶτος	Πειλᾶτος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	1	nsubj:pass	_	Ref=JOHN_19.22|SpaceAfter=No|ProielLemma=Πιλᾶτος
 4	·	·	PUNCT	Z	_	1	punct	_	Ref=JOHN_19.22
 
 # sent_id = 23276
@@ -170458,7 +170458,7 @@
 29	,	,	PUNCT	Z	_	23	punct	_	Ref=JOHN_19.31
 30	ἠρώτησαν	ἐρωτάω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	Ref=JOHN_19.31
 31	τὸν	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	32	det	_	Ref=JOHN_19.31
-32	Πειλᾶτον	Πιλᾶτος	PROPN	Ne	Case=Acc|Gender=Masc|Number=Sing	30	obj	_	Ref=JOHN_19.31
+32	Πειλᾶτον	Πειλᾶτος	PROPN	Ne	Case=Acc|Gender=Masc|Number=Sing	30	obj	_	Ref=JOHN_19.31|ProielLemma=Πιλᾶτος
 33	ἵνα	ἵνα	SCONJ	G-	_	34	mark	_	Ref=JOHN_19.31
 34	κατεαγῶσιν	κατάγνυμι	VERB	V-	Aspect=Perf|Mood=Sub|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Pass	30	ccomp	_	Ref=JOHN_19.31
 35	αὐτῶν	αὐτός	PRON	Pp	Case=Gen|Gender=Masc|Number=Plur|Person=3|PronType=Prs	37	det	_	Ref=JOHN_19.31
@@ -170598,7 +170598,7 @@
 3	ταῦτα	οὗτος	ADJ	Pd	Case=Acc|Gender=Neut|Number=Plur	4	obl	_	Ref=JOHN_19.38
 4	ἠρώτησεν	ἐρωτάω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	Ref=JOHN_19.38
 5	τὸν	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	6	det	_	Ref=JOHN_19.38
-6	Πειλᾶτον	Πιλᾶτος	PROPN	Ne	Case=Acc|Gender=Masc|Number=Sing	4	obj	_	Ref=JOHN_19.38
+6	Πειλᾶτον	Πειλᾶτος	PROPN	Ne	Case=Acc|Gender=Masc|Number=Sing	4	obj	_	Ref=JOHN_19.38|ProielLemma=Πιλᾶτος
 7	Ἰωσὴφ	Ἰωσήφ	PROPN	Ne	_	4	nsubj	_	Ref=JOHN_19.38
 8	ὁ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	10	det	_	Ref=JOHN_19.38
 9	ἀπὸ	ἀπό	ADP	R-	_	10	case	_	Ref=JOHN_19.38
@@ -170629,7 +170629,7 @@
 1	καὶ	καί	CCONJ	C-	_	2	cc	_	Ref=JOHN_19.38
 2	ἐπέτρεψεν	ἐπιτρέπω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	Ref=JOHN_19.38
 3	ὁ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	4	det	_	Ref=JOHN_19.38
-4	Πειλᾶτος	Πιλᾶτος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	2	nsubj	_	Ref=JOHN_19.38|SpaceAfter=No
+4	Πειλᾶτος	Πειλᾶτος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	2	nsubj	_	Ref=JOHN_19.38|SpaceAfter=No|ProielLemma=Πιλᾶτος
 5	.	.	PUNCT	Z	_	2	punct	_	Ref=JOHN_19.38
 
 # sent_id = 23306
@@ -172832,7 +172832,7 @@
 36	ἅγιον	ἅγιος	ADJ	A-	Case=Nom|Degree=Pos|Gender=Neut|Number=Sing	34	nmod	_	Ref=ACTS_1.16
 37	διὰ	διά	ADP	R-	_	38	case	_	Ref=ACTS_1.16
 38	στόματος	στόμα	NOUN	Nb	Case=Gen|Gender=Neut|Number=Sing	32	obl	_	Ref=ACTS_1.16
-39	Δαυεὶδ	Δαυίδ	PROPN	Ne	_	38	nmod	_	Ref=ACTS_1.16|ProielLemma=Δαυίδ
+39	Δαυεὶδ	Δαυείδ	PROPN	Ne	_	38	nmod	_	Ref=ACTS_1.16|ProielLemma=Δαυίδ
 40	περὶ	περί	ADP	R-	_	41	case	_	Ref=ACTS_1.16
 41	Ἰούδα	Ἰούδας	PROPN	Ne	Case=Gen|Gender=Masc|Number=Sing	32	obl	_	Ref=ACTS_1.16
 42	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc,Neut|Number=Sing|PronType=Dem	43	det	_	Ref=ACTS_1.16
@@ -173596,7 +173596,7 @@
 
 # sent_id = 25019+74668
 # text = Δαυεὶδ γὰρ λέγει εἰς αὐτόν, προορώμην τὸν κύριον μου ἐνώπιόν μου διαπαντός, ὅτι ἐκ δεξιῶν μού ἐστιν ἵνα μὴ σαλευθῶ.
-1	Δαυεὶδ	Δαυίδ	PROPN	Ne	_	3	nsubj	_	Ref=ACTS_2.25|ProielLemma=Δαυίδ
+1	Δαυεὶδ	Δαυείδ	PROPN	Ne	_	3	nsubj	_	Ref=ACTS_2.25|ProielLemma=Δαυίδ
 2	γὰρ	γάρ	ADV	Df	_	3	discourse	_	Ref=ACTS_2.25
 3	λέγει	λέγω	VERB	V-	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	Ref=ACTS_2.25
 4	εἰς	εἰς	ADP	R-	_	5	case	_	Ref=ACTS_2.25
@@ -173695,7 +173695,7 @@
 10	περὶ	περί	ADP	R-	_	13	case	_	Ref=ACTS_2.29
 11	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	13	det	_	Ref=ACTS_2.29
 12	πατριάρχου	πατριάρχης	NOUN	Nb	Case=Gen|Gender=Masc|Number=Sing	13	nmod	_	Ref=ACTS_2.29
-13	Δαυείδ	Δαυίδ	PROPN	Ne	_	5	obl	_	Ref=ACTS_2.29|SpaceAfter=No|ProielLemma=Δαυίδ
+13	Δαυείδ	Δαυείδ	PROPN	Ne	_	5	obl	_	Ref=ACTS_2.29|SpaceAfter=No|ProielLemma=Δαυίδ
 14	,	,	PUNCT	Z	_	17	punct	_	Ref=ACTS_2.29
 15	ὅτι	ὅτι	SCONJ	G-	_	17	mark	_	Ref=ACTS_2.29
 16	καὶ	καί	CCONJ	C-	_	17	cc	_	Ref=ACTS_2.29
@@ -173809,7 +173809,7 @@
 # text = οὐ γὰρ Δαυεὶδ ἀνέβη εἰς τοὺς οὐρανούς, λέγει δὲ αὐτός, εἶπεν κύριος τῷ κυρίῳ μου, κάθου ἐκ δεξιῶν μου ἕως ἂν θῶ τοὺς ἐχθρούς σου ὑποπόδιον τῶν ποδῶν σου.
 1	οὐ	οὐ	ADV	Df	Polarity=Neg	4	advmod	_	Ref=ACTS_2.34
 2	γὰρ	γάρ	ADV	Df	_	4	discourse	_	Ref=ACTS_2.34
-3	Δαυεὶδ	Δαυίδ	PROPN	Ne	_	4	nsubj	_	Ref=ACTS_2.34|ProielLemma=Δαυίδ
+3	Δαυεὶδ	Δαυείδ	PROPN	Ne	_	4	nsubj	_	Ref=ACTS_2.34|ProielLemma=Δαυίδ
 4	ἀνέβη	ἀναβαίνω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	Ref=ACTS_2.34
 5	εἰς	εἰς	ADP	R-	_	7	case	_	Ref=ACTS_2.34
 6	τοὺς	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Masc|Number=Plur|PronType=Dem	7	det	_	Ref=ACTS_2.34
@@ -174464,7 +174464,7 @@
 30	ἠρνήσασθε	ἀρνέομαι	VERB	V-	Aspect=Perf|Mood=Ind|Number=Plur|Person=2|Tense=Past|VerbForm=Fin|Voice=Mid	28	conj	_	Ref=ACTS_3.13
 31	κατὰ	κατά	ADP	R-	_	32	case	_	Ref=ACTS_3.13
 32	πρόσωπον	πρόσωπον	NOUN	Nb	Case=Acc|Gender=Neut|Number=Sing	30	obl	_	Ref=ACTS_3.13
-33	Πειλάτου	Πιλᾶτος	PROPN	Ne	Case=Gen|Gender=Masc|Number=Sing	32	nmod	_	Ref=ACTS_3.13|SpaceAfter=No
+33	Πειλάτου	Πειλᾶτος	PROPN	Ne	Case=Gen|Gender=Masc|Number=Sing	32	nmod	_	Ref=ACTS_3.13|SpaceAfter=No|ProielLemma=Πιλᾶτος
 34	,	,	PUNCT	Z	_	35	punct	_	Ref=ACTS_3.13
 35	κρίναντος	κρίνω	VERB	V-	Aspect=Perf|Case=Gen|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	30	advcl	_	Ref=ACTS_3.13
 36	ἐκείνου	ἐκεῖνος	ADJ	Pd	Case=Gen|Gender=Masc|Number=Sing	35	nsubj	_	Ref=ACTS_3.13
@@ -175313,7 +175313,7 @@
 37	πνεύματος	πνεῦμα	NOUN	Nb	Case=Gen|Gender=Neut|Number=Sing	43	obl	_	Ref=ACTS_4.25
 38	ἁγίου	ἅγιος	ADJ	A-	Case=Gen|Degree=Pos|Gender=Masc,Neut|Number=Sing	37	amod	_	Ref=ACTS_4.25
 39	στόματος	στόμα	NOUN	Nb	Case=Gen|Gender=Neut|Number=Sing	37	conj	_	Ref=ACTS_4.25
-40	Δαυεὶδ	Δαυίδ	PROPN	Ne	_	39	nmod	_	Ref=ACTS_4.25|ProielLemma=Δαυίδ
+40	Δαυεὶδ	Δαυείδ	PROPN	Ne	_	39	nmod	_	Ref=ACTS_4.25|ProielLemma=Δαυίδ
 41	παιδός	παῖς	NOUN	Nb	Case=Gen|Gender=Masc|Number=Sing	40	appos	_	Ref=ACTS_4.25
 42	σου	σύ	PRON	Pp	Case=Gen|Gender=Masc|Number=Sing|Person=2|PronType=Prs	41	det	_	Ref=ACTS_4.25
 43	εἰπών	λέγω	VERB	V-	Aspect=Perf|Case=Nom|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	17	conj	_	Ref=ACTS_4.25|SpaceAfter=No
@@ -175375,7 +175375,7 @@
 20	τε	τε	CCONJ	C-	_	19	cc	_	Ref=ACTS_4.27
 21	καὶ	καί	CCONJ	C-	_	19	cc	_	Ref=ACTS_4.27
 22	Πόντιος	Πόντιος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	19	conj	_	Ref=ACTS_4.27
-23	Πειλᾶτος	Πιλᾶτος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	22	flat:name	_	Ref=ACTS_4.27
+23	Πειλᾶτος	Πειλᾶτος	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	22	flat:name	_	Ref=ACTS_4.27|ProielLemma=Πιλᾶτος
 24	σὺν	σύν	ADP	R-	_	25	case	_	Ref=ACTS_4.27
 25	ἔθνεσιν	ἔθνος	NOUN	Nb	Case=Dat|Gender=Neut|Number=Plur	1	obl	_	Ref=ACTS_4.27
 26	καὶ	καί	CCONJ	C-	_	25	cc	_	Ref=ACTS_4.27
@@ -177443,12 +177443,12 @@
 11	τὸν	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	12	det	_	Ref=ACTS_13.21
 12	Σαοὺλ	Σαῦλος	PROPN	Ne	_	7	obj	_	Ref=ACTS_13.21
 13	υἱὸν	υἱός	NOUN	Nb	Case=Acc|Gender=Masc|Number=Sing	12	appos	_	Ref=ACTS_13.21
-14	Κείς	Κίς	PROPN	Ne	_	13	nmod	_	Ref=ACTS_13.21|SpaceAfter=No
+14	Κείς	Κείς	PROPN	Ne	_	13	nmod	_	Ref=ACTS_13.21|SpaceAfter=No|ProielLemma=Κίς
 15	,	,	PUNCT	Z	_	16	punct	_	Ref=ACTS_13.21
 16	ἄνδρα	ἀνήρ	NOUN	Nb	Case=Acc|Gender=Masc|Number=Sing	12	appos	_	Ref=ACTS_13.21
 17	ἐκ	ἐκ	ADP	R-	_	18	case	_	Ref=ACTS_13.21
 18	φυλῆς	φυλή	NOUN	Nb	Case=Gen|Gender=Fem|Number=Sing	16	nmod	_	Ref=ACTS_13.21
-19	Βενιαμείν	Βενιαμίν	PROPN	Ne	_	18	nmod	_	Ref=ACTS_13.21|SpaceAfter=No|ProielLemma=Βενιαμείν
+19	Βενιαμείν	Βενιαμείν	PROPN	Ne	_	18	nmod	_	Ref=ACTS_13.21|SpaceAfter=No
 20	,	,	PUNCT	Z	_	21	punct	_	Ref=ACTS_13.21
 21	ἔτη	ἔτος	NOUN	Nb	Case=Acc|Gender=Neut|Number=Plur	7	obl	_	Ref=ACTS_13.21
 22	τεσσεράκοντα	τεσσαράκοντα	NUM	Ma	_	21	nummod	_	Ref=ACTS_13.21|SpaceAfter=No|ProielLemma=τεσσεράκοντα
@@ -177461,7 +177461,7 @@
 3	αὐτὸν	αὐτός	PRON	Pp	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	2	obj	_	Ref=ACTS_13.22
 4	ἤγειρεν	ἐγείρω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	Ref=ACTS_13.22
 5	τὸν	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	6	det	_	Ref=ACTS_13.22
-6	Δαυεὶδ	Δαυίδ	PROPN	Ne	_	4	obj	_	Ref=ACTS_13.22|ProielLemma=Δαυίδ
+6	Δαυεὶδ	Δαυείδ	PROPN	Ne	_	4	obj	_	Ref=ACTS_13.22|ProielLemma=Δαυίδ
 7	αὐτοῖς	αὐτός	PRON	Pp	Case=Dat|Gender=Masc|Number=Plur|Person=3|PronType=Prs	4	obl	_	Ref=ACTS_13.22
 8	εἰς	εἰς	ADP	R-	_	9	case	_	Ref=ACTS_13.22
 9	βασιλέα	βασιλεύς	NOUN	Nb	Case=Acc|Gender=Masc|Number=Sing	4	obl	_	Ref=ACTS_13.22|SpaceAfter=No
@@ -177472,7 +177472,7 @@
 14	μαρτυρήσας	μαρτυρέω	VERB	V-	Aspect=Perf|Case=Nom|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	13	advcl	_	Ref=ACTS_13.22|SpaceAfter=No
 15	,	,	PUNCT	Z	_	16	punct	_	Ref=ACTS_13.22
 16	εὗρον	εὑρίσκω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin|Voice=Act	4	parataxis	_	Ref=ACTS_13.22
-17	Δαυεὶδ	Δαυίδ	PROPN	Ne	_	16	obj	_	Ref=ACTS_13.22|ProielLemma=Δαυίδ
+17	Δαυεὶδ	Δαυείδ	PROPN	Ne	_	16	obj	_	Ref=ACTS_13.22|ProielLemma=Δαυίδ
 18	τὸν	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	20	det	_	Ref=ACTS_13.22
 19	τοῦ	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	20	det	_	Ref=ACTS_13.22
 20	Ἰεσσαί	Ἰεσσαί	PROPN	Ne	_	17	flat:name	_	Ref=ACTS_13.22|SpaceAfter=No
@@ -177622,7 +177622,7 @@
 28	θανάτου	θάνατος	NOUN	Nb	Case=Gen|Gender=Masc|Number=Sing	27	nmod	_	Ref=ACTS_13.28
 29	εὑρόντες	εὑρίσκω	VERB	V-	Aspect=Perf|Case=Nom|Gender=Masc|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	30	advcl	_	Ref=ACTS_13.28
 30	ᾐτήσαντο	αἰτέω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Mid	23	conj	_	Ref=ACTS_13.28
-31	Πειλᾶτον	Πιλᾶτος	PROPN	Ne	Case=Acc|Gender=Masc|Number=Sing	30	obj	_	Ref=ACTS_13.28
+31	Πειλᾶτον	Πειλᾶτος	PROPN	Ne	Case=Acc|Gender=Masc|Number=Sing	30	obj	_	Ref=ACTS_13.28|ProielLemma=Πιλᾶτος
 32	ἀναιρεθῆναι	ἀναιρέω	VERB	V-	Aspect=Perf|Tense=Past|VerbForm=Inf|Voice=Pass	30	xcomp	_	Ref=ACTS_13.28
 33	αὐτόν	αὐτός	PRON	Pp	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	32	obj	_	Ref=ACTS_13.28|SpaceAfter=No
 34	·	·	PUNCT	Z	_	23	punct	_	Ref=ACTS_13.28
@@ -177751,7 +177751,7 @@
 17	ὑμῖν	σύ	PRON	Pp	Case=Dat|Gender=Masc|Number=Plur|Person=2|PronType=Prs	16	iobj	_	Ref=ACTS_13.34
 18	τὰ	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Neut|Number=Plur|PronType=Dem	19	det	_	Ref=ACTS_13.34
 19	ὅσια	ὅσιος	ADJ	A-	Case=Acc|Degree=Pos|Gender=Neut|Number=Plur	16	obj	_	Ref=ACTS_13.34
-20	Δαυεὶδ	Δαυίδ	PROPN	Ne	_	19	nmod	_	Ref=ACTS_13.34|ProielLemma=Δαυίδ
+20	Δαυεὶδ	Δαυείδ	PROPN	Ne	_	19	nmod	_	Ref=ACTS_13.34|ProielLemma=Δαυίδ
 21	τὰ	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Neut|Number=Plur|PronType=Dem	22	det	_	Ref=ACTS_13.34
 22	πιστά	πιστός	ADJ	A-	Case=Acc|Degree=Pos|Gender=Neut|Number=Plur	19	nmod	_	Ref=ACTS_13.34|SpaceAfter=No
 23	.	.	PUNCT	Z	_	16	punct	_	Ref=ACTS_13.34
@@ -177775,7 +177775,7 @@
 
 # sent_id = 49030+49031
 # text = Δαυεὶδ μὲν γὰρ ἰδίᾳ γενεᾷ ὑπηρετήσας τῇ τοῦ θεοῦ βουλῇ ἐκοιμήθη καὶ προσετέθη πρὸς τοὺς πατέρας αὐτοῦ καὶ εἶδεν διαφθοράν, ὃν δὲ ὁ θεὸς ἤγειρεν οὐκ εἶδεν διαφθοράν.
-1	Δαυεὶδ	Δαυίδ	PROPN	Ne	_	11	nsubj	_	Ref=ACTS_13.36|ProielLemma=Δαυίδ
+1	Δαυεὶδ	Δαυείδ	PROPN	Ne	_	11	nsubj	_	Ref=ACTS_13.36|ProielLemma=Δαυίδ
 2	μὲν	μέν	ADV	Df	_	11	discourse	_	Ref=ACTS_13.36
 3	γὰρ	γάρ	ADV	Df	_	11	discourse	_	Ref=ACTS_13.36
 4	ἰδίᾳ	ἴδιος	ADJ	A-	Case=Dat|Degree=Pos|Gender=Fem|Number=Sing	5	amod	_	Ref=ACTS_13.36
@@ -179113,7 +179113,7 @@
 16	ἀνοικοδομήσω	ἀνοικοδομέω	VERB	V-	Mood=Ind|Number=Sing|Person=1|Tense=Fut|VerbForm=Fin|Voice=Act	14	conj	_	Ref=ACTS_15.16
 17	τὴν	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Fem|Number=Sing|PronType=Dem	18	det	_	Ref=ACTS_15.16
 18	σκηνὴν	σκηνή	NOUN	Nb	Case=Acc|Gender=Fem|Number=Sing	16	obj	_	Ref=ACTS_15.16
-19	Δαυεὶδ	Δαυίδ	PROPN	Ne	_	18	nmod	_	Ref=ACTS_15.16|ProielLemma=Δαυίδ
+19	Δαυεὶδ	Δαυείδ	PROPN	Ne	_	18	nmod	_	Ref=ACTS_15.16|ProielLemma=Δαυίδ
 20	τὴν	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Fem|Number=Sing|PronType=Dem	21	det	_	Ref=ACTS_15.16
 21	πεπτωκυῖαν	πίπτω	VERB	V-	Aspect=Perf|Case=Acc|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	18	nmod	_	Ref=ACTS_15.16|SpaceAfter=No
 22	,	,	PUNCT	Z	_	23	punct	_	Ref=ACTS_15.16
@@ -191050,7 +191050,7 @@
 20	,	,	PUNCT	Z	_	24	punct	_	Ref=ROM_4.5
 21	καθάπερ	καθά	ADV	Dq	PronType=Rel	24	advmod	_	Ref=ROM_4.6|ProielLemma=καθάπερ
 22	καὶ	καί	ADV	Df	_	23	advmod	_	LId=1|Ref=ROM_4.6
-23	Δαυεὶδ	Δαυίδ	PROPN	Ne	_	24	nsubj	_	Ref=ROM_4.6|ProielLemma=Δαυίδ
+23	Δαυεὶδ	Δαυείδ	PROPN	Ne	_	24	nsubj	_	Ref=ROM_4.6|ProielLemma=Δαυίδ
 24	λέγει	λέγω	VERB	V-	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	14	advcl	_	Ref=ROM_4.6
 25	τὸν	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	26	det	_	Ref=ROM_4.6
 26	μακαρισμὸν	μακαρισμός	NOUN	Nb	Case=Acc|Gender=Masc|Number=Sing	24	obj	_	Ref=ROM_4.6
@@ -195266,7 +195266,7 @@
 9	Ἀβραάμ	Ἀβραάμ	PROPN	Ne	_	8	nmod	_	Ref=ROM_11.1|SpaceAfter=No
 10	,	,	PUNCT	Z	_	11	punct	_	Ref=ROM_11.1
 11	φυλῆς	φυλή	NOUN	Nb	Case=Gen|Gender=Fem|Number=Sing	4	appos	_	Ref=ROM_11.1
-12	Βενιαμείν	Βενιαμίν	PROPN	Ne	_	11	nmod	_	Ref=ROM_11.1|SpaceAfter=No|ProielLemma=Βενιαμείν
+12	Βενιαμείν	Βενιαμείν	PROPN	Ne	_	11	nmod	_	Ref=ROM_11.1|SpaceAfter=No
 13	.	.	PUNCT	Z	_	4	punct	_	Ref=ROM_11.1
 
 # sent_id = 26346
@@ -195288,7 +195288,7 @@
 2	οὐκ	οὐ	ADV	Df	Polarity=Neg	3	advmod	_	Ref=ROM_11.2
 3	οἴδατε	οἶδα	VERB	V-	Aspect=Perf|Mood=Ind|Number=Plur|Person=2|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	Ref=ROM_11.2
 4	ἐν	ἐν	ADP	R-	_	5	case	_	Ref=ROM_11.2
-5	Ἠλείᾳ	Ἠλίας	PROPN	Ne	Case=Dat|Gender=Masc|Number=Sing	7	obl	_	Ref=ROM_11.2|ProielLemma=Ἡλίας
+5	Ἠλείᾳ	Ἠλείας	PROPN	Ne	Case=Dat|Gender=Masc|Number=Sing	7	obl	_	Ref=ROM_11.2|ProielLemma=Ἡλίας
 6	τί	τίς	PRON	Pi	Case=Acc|Gender=Neut|Number=Sing|PronType=Int	7	obj	_	Ref=ROM_11.2
 7	λέγει	λέγω	VERB	V-	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	ccomp	_	Ref=ROM_11.2
 8	ἡ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Fem|Number=Sing|PronType=Dem	9	det	_	Ref=ROM_11.2
@@ -195446,7 +195446,7 @@
 # sent_id = 26356
 # text = καὶ Δαυεὶδ λέγει·
 1	καὶ	καί	CCONJ	C-	_	3	cc	_	Ref=ROM_11.9
-2	Δαυεὶδ	Δαυίδ	PROPN	Ne	_	3	nsubj	_	Ref=ROM_11.9|ProielLemma=Δαυίδ
+2	Δαυεὶδ	Δαυείδ	PROPN	Ne	_	3	nsubj	_	Ref=ROM_11.9|ProielLemma=Δαυίδ
 3	λέγει	λέγω	VERB	V-	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	Ref=ROM_11.9|SpaceAfter=No
 4	·	·	PUNCT	Z	_	3	punct	_	Ref=ROM_11.9
 
@@ -229286,7 +229286,7 @@
 12	μαρτυρήσαντος	μαρτυρέω	VERB	V-	Aspect=Perf|Case=Gen|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	10	nmod	_	Ref=1TIM_6.13
 13	ἐπὶ	ἐπί	ADP	R-	_	14	case	_	Ref=1TIM_6.13
 14	Ποντίου	Πόντιος	PROPN	Ne	Case=Gen|Gender=Masc|Number=Sing	12	obl	_	Ref=1TIM_6.13
-15	Πειλάτου	Πιλᾶτος	PROPN	Ne	Case=Gen|Gender=Masc|Number=Sing	14	flat:name	_	Ref=1TIM_6.13
+15	Πειλάτου	Πειλᾶτος	PROPN	Ne	Case=Gen|Gender=Masc|Number=Sing	14	flat:name	_	Ref=1TIM_6.13|ProielLemma=Πιλᾶτος
 16	τὴν	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Fem|Number=Sing|PronType=Dem	18	det	_	Ref=1TIM_6.13
 17	καλὴν	καλός	ADJ	A-	Case=Acc|Degree=Pos|Gender=Fem|Number=Sing	18	amod	_	Ref=1TIM_6.13
 18	ὁμολογίαν	ὁμολογία	NOUN	Nb	Case=Acc|Gender=Fem|Number=Sing	12	obj	_	Ref=1TIM_6.13|SpaceAfter=No
@@ -229964,7 +229964,7 @@
 7	,	,	PUNCT	Z	_	4	punct	_	Ref=2TIM_2.8
 8	ἐκ	ἐκ	ADP	R-	_	9	case	_	Ref=2TIM_2.8
 9	σπέρματος	σπέρμα	NOUN	Nb	Case=Gen|Gender=Neut|Number=Sing	2	nmod	_	Ref=2TIM_2.8
-10	Δαυείδ	Δαυίδ	PROPN	Ne	_	9	nmod	_	Ref=2TIM_2.8|SpaceAfter=No|ProielLemma=Δαυίδ
+10	Δαυείδ	Δαυείδ	PROPN	Ne	_	9	nmod	_	Ref=2TIM_2.8|SpaceAfter=No|ProielLemma=Δαυίδ
 11	,	,	PUNCT	Z	_	9	punct	_	Ref=2TIM_2.8
 12	κατὰ	κατά	ADP	R-	_	14	case	_	Ref=2TIM_2.8
 13	τὸ	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	14	det	_	Ref=2TIM_2.8
@@ -233735,7 +233735,7 @@
 23	σήμερον	σήμερον	ADV	Df	_	21	appos	_	Ref=HEB_4.7|SpaceAfter=No
 24	,	,	PUNCT	Z	_	27	punct	_	Ref=HEB_4.7
 25	ἐν	ἐν	ADP	R-	_	26	case	_	Ref=HEB_4.7
-26	Δαυεὶδ	Δαυίδ	PROPN	Ne	_	27	obl	_	Ref=HEB_4.7|ProielLemma=Δαυίδ
+26	Δαυεὶδ	Δαυείδ	PROPN	Ne	_	27	obl	_	Ref=HEB_4.7|ProielLemma=Δαυίδ
 27	λέγων	λέγω	VERB	V-	Case=Nom|Gender=Masc|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Act	20	advcl	_	Ref=HEB_4.7
 28	μετὰ	μετά	ADP	R-	_	30	case	_	Ref=HEB_4.7
 29	τοσοῦτον	τοσοῦτος	DET	Pd	Case=Acc|Gender=Masc|Number=Sing	30	det	_	Ref=HEB_4.7
@@ -234745,7 +234745,7 @@
 4	ἐκ	ἐκ	ADP	R-	_	6	case	_	Ref=HEB_7.5
 5	τῶν	ὁ	DET	S-	Case=Gen|Definite=Def|Gender=Masc|Number=Plur|PronType=Dem	6	det	_	Ref=HEB_7.5
 6	υἱῶν	υἱός	NOUN	Nb	Case=Gen|Gender=Masc|Number=Plur	10	nmod	_	Ref=HEB_7.5
-7	Λευεὶ	Λευί	PROPN	Ne	_	6	nmod	_	Ref=HEB_7.5
+7	Λευεὶ	Λευεί	PROPN	Ne	_	6	nmod	_	Ref=HEB_7.5|ProielLemma=Λευί
 8	τὴν	ὁ	DET	S-	Case=Acc|Definite=Def|Gender=Fem|Number=Sing|PronType=Dem	9	det	_	Ref=HEB_7.5
 9	ἱερατείαν	ἱερατεία	NOUN	Nb	Case=Acc|Gender=Fem|Number=Sing	10	obj	_	Ref=HEB_7.5
 10	λαμβάνοντες	λαμβάνω	VERB	V-	Case=Nom|Gender=Masc|Number=Plur|Tense=Pres|VerbForm=Part|Voice=Act	12	nsubj	_	Ref=HEB_7.5
@@ -234832,7 +234832,7 @@
 6	διὰ	διά	ADP	R-	_	7	case	_	Ref=HEB_7.9
 7	Ἀβραὰμ	Ἀβραάμ	PROPN	Ne	_	13	obl	_	Ref=HEB_7.9
 8	καὶ	καί	ADV	Df	_	9	advmod	_	LId=1|Ref=HEB_7.9
-9	Λευεὶς	Λευί	PROPN	Ne	_	13	nsubj:pass	_	Ref=HEB_7.9|ProielLemma=Λευείς
+9	Λευεὶς	Λευείς	PROPN	Ne	_	13	nsubj:pass	_	Ref=HEB_7.9
 10	ὁ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	12	det	_	Ref=HEB_7.9
 11	δεκάτας	δέκατος	NUM	Ma	Case=Acc|Gender=Fem|Number=Plur	12	obj	_	Ref=HEB_7.9
 12	λαμβάνων	λαμβάνω	VERB	V-	Case=Nom|Gender=Masc|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Act	9	appos	_	Ref=HEB_7.9
@@ -237544,7 +237544,7 @@
 1	πίστει	πίστις	NOUN	Nb	Case=Dat|Gender=Fem|Number=Sing	5	obl	_	Ref=HEB_11.30
 2	τὰ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Neut|Number=Plur|PronType=Dem	3	det	_	Ref=HEB_11.30
 3	τείχη	τεῖχος	NOUN	Nb	Case=Nom|Gender=Neut|Number=Plur	5	nsubj	_	Ref=HEB_11.30
-4	Ἱερειχὼ	Ἰεριχώ	PROPN	Ne	_	3	nmod	_	Ref=HEB_11.30
+4	Ἱερειχὼ	Ἰερειχώ	PROPN	Ne	_	3	nmod	_	Ref=HEB_11.30|ProielLemma=Ἰεριχώ
 5	ἔπεσαν	πίπτω	VERB	V-	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	Ref=HEB_11.30
 6	κυκλωθέντα	κυκλόω	VERB	V-	Aspect=Perf|Case=Nom|Gender=Neut|Number=Plur|Tense=Past|VerbForm=Part|Voice=Pass	5	advcl	_	Ref=HEB_11.30
 7	ἐπὶ	ἐπί	ADP	R-	_	9	case	_	Ref=HEB_11.30
@@ -237595,7 +237595,7 @@
 13	,	,	PUNCT	Z	_	14	punct	_	Ref=HEB_11.32
 14	Ἰεφθάε	Ἰεφθάε	PROPN	Ne	_	8	conj	_	Ref=HEB_11.32|SpaceAfter=No
 15	,	,	PUNCT	Z	_	16	punct	_	Ref=HEB_11.32
-16	Δαυείδ	Δαυίδ	PROPN	Ne	_	8	conj	_	Ref=HEB_11.32|ProielLemma=Δαυίδ
+16	Δαυείδ	Δαυείδ	PROPN	Ne	_	8	conj	_	Ref=HEB_11.32|ProielLemma=Δαυίδ
 17	τε	τε	CCONJ	C-	_	8	cc	_	Ref=HEB_11.32
 18	καὶ	καί	CCONJ	C-	_	8	cc	_	Ref=HEB_11.32
 19	Σαμουὴλ	Σαμουήλ	PROPN	Ne	_	8	conj	_	Ref=HEB_11.32
@@ -240723,7 +240723,7 @@
 
 # sent_id = 31921
 # text = Ἠλείας ἄνθρωπος ἦν ὁμοιοπαθὴς ἡμῖν, καὶ προσευχῇ προσηύξατο τοῦ μὴ βρέξαι, καὶ οὐκ ἔβρεξεν ἐπὶ τῆς γῆς ἐνιαυτοὺς τρεῖς καὶ μῆνας ἕξ·
-1	Ἠλείας	Ἠλίας	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	2	nsubj	_	Ref=JAS_5.17|ProielLemma=Ἡλίας
+1	Ἠλείας	Ἠλείας	PROPN	Ne	Case=Nom|Gender=Masc|Number=Sing	2	nsubj	_	Ref=JAS_5.17|ProielLemma=Ἡλίας
 2	ἄνθρωπος	ἄνθρωπος	NOUN	Nb	Case=Nom|Gender=Masc|Number=Sing	0	root	_	Ref=JAS_5.17
 3	ἦν	εἰμί	AUX	V-	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	2	cop	_	LId=1|Ref=JAS_5.17
 4	ὁμοιοπαθὴς	ὁμοιοπαθής	ADJ	A-	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	2	advmod	_	Ref=JAS_5.17
@@ -242535,7 +242535,7 @@
 25	,	,	PUNCT	Z	_	30	punct	_	Ref=REV_7.6
 26	ἐκ	ἐκ	ADP	R-	_	27	case	_	Ref=REV_7.6
 27	φυλῆς	φυλή	NOUN	Nb	Case=Gen|Gender=Fem|Number=Sing	30	nmod	_	Ref=REV_7.6
-28	Νεφθαλεὶμ	Νεφθαλίμ	PROPN	Ne	_	27	nmod	_	Ref=REV_7.6
+28	Νεφθαλεὶμ	Νεφθαλείμ	PROPN	Ne	_	27	nmod	_	Ref=REV_7.6|ProielLemma=Νεφθαλίμ
 29	δώδεκα	δώδεκα	NUM	Ma	_	30	nummod	_	Ref=REV_7.6
 30	χιλιάδες	χιλιάς	NOUN	Nb	Case=Nom|Gender=Fem|Number=Plur	6	conj	_	Ref=REV_7.6|SpaceAfter=No
 31	,	,	PUNCT	Z	_	36	punct	_	Ref=REV_7.6
@@ -242553,7 +242553,7 @@
 43	,	,	PUNCT	Z	_	48	punct	_	Ref=REV_7.7
 44	ἐκ	ἐκ	ADP	R-	_	45	case	_	Ref=REV_7.7
 45	φυλῆς	φυλή	NOUN	Nb	Case=Gen|Gender=Fem|Number=Sing	48	nmod	_	Ref=REV_7.7
-46	Λευεὶ	Λευί	PROPN	Ne	_	45	nmod	_	Ref=REV_7.7
+46	Λευεὶ	Λευεί	PROPN	Ne	_	45	nmod	_	Ref=REV_7.7|ProielLemma=Λευί
 47	δώδεκα	δώδεκα	NUM	Ma	_	48	nummod	_	Ref=REV_7.7
 48	χιλιάδες	χιλιάς	NOUN	Nb	Case=Nom|Gender=Fem|Number=Plur	6	conj	_	Ref=REV_7.7|SpaceAfter=No
 49	,	,	PUNCT	Z	_	54	punct	_	Ref=REV_7.7
@@ -242577,7 +242577,7 @@
 67	,	,	PUNCT	Z	_	73	punct	_	Ref=REV_7.8
 68	ἐκ	ἐκ	ADP	R-	_	69	case	_	Ref=REV_7.8
 69	φυλῆς	φυλή	NOUN	Nb	Case=Gen|Gender=Fem|Number=Sing	72	nmod	_	Ref=REV_7.8
-70	Βενιαμεὶν	Βενιαμίν	PROPN	Ne	_	69	nmod	_	Ref=REV_7.8|ProielLemma=Βενιαμείν
+70	Βενιαμεὶν	Βενιαμείν	PROPN	Ne	_	69	nmod	_	Ref=REV_7.8
 71	δώδεκα	δώδεκα	NUM	Ma	_	72	nummod	_	Ref=REV_7.8
 72	χιλιάδες	χιλιάς	NOUN	Nb	Case=Nom|Gender=Fem|Number=Plur	73	nsubj:pass	_	Ref=REV_7.8
 73	ἐσφραγισμένοι	σφραγίζω	VERB	V-	Aspect=Perf|Case=Nom|Gender=Masc|Number=Plur|Tense=Past|VerbForm=Part|Voice=Pass	6	conj	_	Ref=REV_7.8|SpaceAfter=No
@@ -251349,7 +251349,7 @@
 5	καὶ	καί	CCONJ	C-	_	4	cc	_	Ref=REV_22.16
 6	τὸ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	7	det	_	Ref=REV_22.16
 7	γένος	γένος	NOUN	Nb	Case=Nom|Gender=Neut|Number=Sing	4	conj	_	Ref=REV_22.16
-8	Δαυείδ	Δαυίδ	PROPN	Ne	_	7	nmod	_	Ref=REV_22.16|SpaceAfter=No|ProielLemma=Δαυίδ
+8	Δαυείδ	Δαυείδ	PROPN	Ne	_	7	nmod	_	Ref=REV_22.16|SpaceAfter=No|ProielLemma=Δαυίδ
 9	,	,	PUNCT	Z	_	11	punct	_	Ref=REV_22.16
 10	ὁ	ὁ	DET	S-	Case=Nom|Definite=Def|Gender=Masc|Number=Sing|PronType=Dem	11	det	_	Ref=REV_22.16
 11	ἀστὴρ	ἀστήρ	NOUN	Nb	Case=Nom|Gender=Masc|Number=Sing	4	parataxis	_	Ref=REV_22.16

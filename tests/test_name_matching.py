@@ -1,5 +1,5 @@
-"""Exact name matching in the proper-noun step (Dec 8) and the Nestle-Aland ι spelling of
-Semitic NT names.
+"""Exact name matching in the proper-noun step (Dec 8) and the ει headwords of Semitic NT
+names.
 
 A known name is never respelled by accent, breathing, diaeresis or itacism alone: only an
 ending changed by a suffix rule is matched against the index without diacritics, because
@@ -18,8 +18,8 @@ from spacy.tokens import Doc
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
 import custom_functions as cf  # noqa: E402
 
-INDEX = ["Ἰωάθαμ", "Θάμαρ", "Φίλιππος", "Καϊάφας", "Πυθία", "Βενιαμίν", "Πιλᾶτος"]
-RULES = {"gen": [["ου", "οσ"], ["ασ", "α"], ["η", "α"], ["η", "οσ"]]}
+INDEX = ["Ἰωάθαμ", "Θάμαρ", "Φίλιππος", "Καϊάφας", "Πυθία", "Βενιαμίν", "Πιλᾶτος", "Μαλήνη", "Ὀνήσιλος"]
+RULES = {"gen": [["ου", "οσ"], ["ασ", "α"], ["η", "α"], ["η", "οσ"], ["η", "η"]]}
 
 
 @pytest.fixture(scope="module")
@@ -57,6 +57,19 @@ def test_ending_change_moves_accent(names, vocab):
     assert names.lemmatize(t, "Φιλίππου") == "Φίλιππος"
 
 
+def test_dative_iota_subscript(names, vocab):
+    # the rule η -> η changes only the iota subscript: allowed, the stem is spelled as in the form
+    t = tok(vocab, "Μαλήνῃ", "Case=Dat|Gender=Fem|Number=Sing")
+    assert names.lemmatize(t, "Μαλήνῃ") == "Μαλήνη"
+
+
+@pytest.mark.skipif(spacy.blank("grc")("ἄνθρωπός")[0].norm_ != "ἄνθρωπος",
+                    reason="needs spaCy's grc NORM with enclitic accents (spaCy 3f783940f)")
+def test_enclitic_second_accent(names, vocab):
+    # the form comes from token.norm_ (spaCy grc lex_attrs), capital restored
+    assert names.lemmatize(tok(vocab, "Ὀνήσιλός"), "Ὀνήσιλός") == "Ὀνήσιλος"
+
+
 def test_exact_known_name_kept(names, vocab):
     assert names.lemmatize(tok(vocab, "Βενιαμίν", ""), "Βενιαμίν") == "Βενιαμίν"
 
@@ -75,9 +88,10 @@ def shipped():
 
 
 @pytest.mark.parametrize("form,lemma", [
-    ("Βενιαμείν", "Βενιαμίν"), ("Βενιαμίν", "Βενιαμίν"), ("Ἐλιακείμ", "Ἐλιακίμ"),
-    ("Πειλάτος", "Πιλᾶτος"), ("Λευείς", "Λευί"), ("Ἀντείπας", "Ἀντίπας"),
+    ("Βενιαμίν", "Βενιαμείν"), ("Βενιαμείν", "Βενιαμείν"), ("Ἐλιακίμ", "Ἐλιακείμ"),
+    ("Πιλᾶτος", "Πειλᾶτος"), ("Πειλᾶτος", "Πειλᾶτος"), ("Λευί", "Λευεί"), ("Ἀντίπας", "Ἀντείπας"),
 ])
-def test_nestle_aland_iota(shipped, form, lemma):
+def test_nt_names_ei(shipped, form, lemma):
+    # Semitic NT names: ει headword where attested; the ι spelling is a surface form (Dec 8)
     doc = Doc(shipped.vocab, words=[form], pos=["PROPN"], morphs=["Case=Nom|Gender=Masc|Number=Sing"])
     assert shipped.get_pipe("lemmatizer")(doc)[0].lemma_ == lemma

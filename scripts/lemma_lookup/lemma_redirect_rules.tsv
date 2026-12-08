@@ -10,7 +10,7 @@ lemma	redirect	rule
 Βαβύλών	Βαβύλων	names.pleiades
 Βασιληΐδης	Βασιλείδης	xref.follow
 Βαῖαι	Βαΐαι	xref.follow
-Βενιαμείν	Βενιαμίν	ind.nt_itacism.beniamein
+Βενιαμίν	Βενιαμείν	ind.nt_names_ei.beniamein
 Βηθλέεμα	Βηθλεέμ	xref.follow
 Βηθλεέμη	Βηθλεέμ	xref.follow
 Βλέμυες	Βλέμμυες	xref.follow
@@ -20,6 +20,7 @@ lemma	redirect	rule
 Βυλλίς	Βύλλις	xref.follow
 Γέλη	Γέλα	xref.follow
 Γέται	Γέτης	prec.bailly
+Γεθσημανί	Γεθσημανεί	ind.nt_names_ei.gethsemanei
 Γελῶος	Γελῷος	xref.follow
 Γεραίστιος	Γεράστιος	xref.follow
 Γινδᾶνες	Γίνδανες	xref.follow
@@ -51,7 +52,7 @@ lemma	redirect	rule
 Δαμώ	Δημώ	xref.follow
 Δασκύλιον	Δασκύλειον	prec.bailly
 Δατάμας	Δαμάτας	xref.follow
-Δαυείδ	Δαυίδ	ind.daueid
+Δαυίδ	Δαυείδ	ind.daueid
 Δεκελειεύς	Δεκελεύς	xref.follow
 Δελματία	Δαλματία	xref.follow
 Δελφύνη	Δελφίνη	xref.follow
@@ -97,6 +98,7 @@ lemma	redirect	rule
 Θώρηξ	Θώραξ	xref.follow
 Κάνναι	Κάννα	xref.follow
 Κέθηγός	Κέθηγος	prec.bailly
+Κίς	Κείς	ind.nt_names_ei.keis
 Κίττος	Κίσσος	xref.follow
 Καιδίκιος	Καιδέκιος	xref.follow
 Καλαυρία	Καλαύρεια	prec.lsj
@@ -145,7 +147,8 @@ lemma	redirect	rule
 Λατογενής	Λητογενής	xref.follow
 Λαυμέδων	Λαομέδων	xref.follow
 Λεοννάτος	Λεόννατος	xref.follow
-Λευείς	Λευί	ind.nt_itacism.leyeis
+Λευί	Λευεί	ind.nt_names_ei.leyei
+Λευίς	Λευείς	ind.nt_names_ei.leyeis
 Λευτυχίδης	Λεωτυχίδης	xref.follow
 Ληθώ	Λητώ	prec.lsj
 Ληρισαῖος	Λαρισαῖος	xref.follow
@@ -169,7 +172,7 @@ lemma	redirect	rule
 Μελίη	Μελία	xref.follow
 Μελαμποδία	Μελαμπόδεια	prec.bailly
 Μελιτίδης	Μελητίδης	xref.follow
-Μελχεί	Μελχί	ind.nt_itacism.melchei
+Μελχί	Μελχεί	ind.nt_names_ei.melchei
 Μεσσάνα	Μεσσήνη	xref.follow
 Μεσσήνιος	Μεσήνιος	xref.follow
 Μεσσηνία	Μεσηνία	xref.follow
@@ -183,8 +186,9 @@ lemma	redirect	rule
 Μούνυχος	Μούνιχος	xref.follow
 Μυλασσεύς	Μυλασεύς	xref.follow
 Μύλασα	Μυλάσα	xref.follow
+Νεφθαλίμ	Νεφθαλείμ	ind.nt_names_ei.nephthaleim
 Νηΐς	Ναΐς	xref.follow
-Νηρεί	Νηρί	ind.nt_itacism.nerei
+Νηρί	Νηρεί	ind.nt_names_ei.nerei
 Νικάνδρη	Νικάνδρα	xref.follow
 Ξανθικός	Ξανδικός	xref.follow
 Οὐλυμπόθεν	Ὀλυμπόθεν	xref.follow
@@ -209,6 +213,7 @@ lemma	redirect	rule
 Πηλήϊος	Πήλειος	xref.follow
 Πηρείη	Πήρεια	xref.follow
 Πιθηκοῦσαι	Πιθηκοῦσσαι	xref.follow
+Πιλᾶτος	Πειλᾶτος	ind.nt_names_ei.peilatos
 Πλακίη	Πλακία	xref.follow
 Πληϊάς	Πλειάς	xref.follow
 Πολίχνη	Πολίχνα	xref.follow
@@ -226,9 +231,9 @@ lemma	redirect	rule
 Σέραπις	Σάραπις	xref.follow
 Σαβός	Σάβος	xref.follow
 Σαδδουκαῖος	Σαδδουκαῖοι	ind.saddoukaios
-Σαλείμ	Σαλίμ	ind.nt_itacism.saleim
+Σαλίμ	Σαλείμ	ind.nt_names_ei.saleim
 Σαμάτης	Σαρμάτης	xref.follow
-Σεμεείν	Σεμεΐν	ind.nt_itacism.semeein
+Σεμεΐν	Σεμεείν	ind.nt_names_ei.semeein
 Σιμουντίς	Σιμοεντίς	xref.follow
 Σιμύλος	Σῖμος	xref.follow
 Σκοτοῦσσα	Σκοτόεσσα	xref.follow
@@ -268,6 +273,7 @@ lemma	redirect	rule
 Φιλῶτις	Φιλωτίς	xref.follow
 Φλέγρη	Φλέγρα	xref.follow
 Χαράδρη	Χαράδρα	xref.follow
+Χοραζίν	Χοραζείν	ind.nt_names_ei.chorazein
 α	Α	letters.capital
 αἰαῖ	αἶ	xref.follow
 αἰγιθαλός	αἰγίθαλλος	xref.follow
@@ -1730,8 +1736,8 @@ lemma	redirect	rule
 ἇλος	ἧλος	xref.follow
 Ἀβροκόμης	Ἀβροκόμας	names.attic
 Ἀγαμεμνόνιος	Ἀγαμεμνόνειος	prec.bailly
-Ἀδδεί	Ἀδδί	ind.nt_itacism.addei
-Ἀδμείν	Ἀδμίν	ind.nt_itacism.admein
+Ἀδδί	Ἀδδεί	ind.nt_names_ei.addei
+Ἀδμίν	Ἀδμείν	ind.nt_names_ei.admein
 Ἀζήν	Ἀζάν	xref.follow
 Ἀζωτός	Ἄζωτος	xref.follow
 Ἀθύρ	Ἄθυρ	xref.follow
@@ -1743,7 +1749,7 @@ lemma	redirect	rule
 Ἀμπρακιήτης	Ἀμπρακιώτης	xref.follow
 Ἀμφιθέη	Ἀμφιθέα	xref.follow
 Ἀνδρομέδη	Ἀνδρομέδα	xref.follow
-Ἀντείπας	Ἀντίπας	ind.nt_itacism.anteipas
+Ἀντίπας	Ἀντείπας	ind.nt_names_ei.anteipas
 Ἀπάμη	Ἀπάμα	xref.follow
 Ἀπολλωνιακός	Ἀπολλώνιος	prec.lsj
 Ἀπρίλλιος	Ἀπρίλιος	xref.follow
@@ -1751,7 +1757,7 @@ lemma	redirect	rule
 Ἀρισταγόρη	Ἀρισταγόρα	xref.follow
 Ἀρισταγόρης	Ἀρισταγόρας	names.attic
 Ἀριστοφόων	Ἀριστοφῶν	xref.follow
-Ἀρνεί	Ἀρνί	ind.nt_itacism.arnei
+Ἀρνί	Ἀρνεί	ind.nt_names_ei.arnei
 Ἀρταμίτιον	Ἀρτεμίσιον	xref.follow
 Ἀρτοξέρξης	Ἀρταξέρξης	xref.follow
 Ἀρχίδημος	Ἀρχίδαμος	xref.follow
@@ -1762,6 +1768,7 @@ lemma	redirect	rule
 Ἀσσακηνός	Ἀσσακανός	xref.follow
 Ἀφίδναζέ	Ἀφίδναζε	prec.bailly
 Ἀφεταί	Ἀφέται	xref.follow
+Ἀχίμ	Ἀχείμ	ind.nt_names_ei.acheim
 Ἀχαιϊκός	Ἀχαϊκός	xref.follow
 Ἀχιλήϊος	Ἀχίλλειος	xref.follow
 Ἀχὰζ	Ἀχάζ	names.pleiades
@@ -1943,12 +1950,12 @@ lemma	redirect	rule
 ἕο	οὗ	prec.logeion_parse
 ἕρκειος	ἑρκεῖος	xref.follow
 ἕρσα	ἕρση	xref.follow
-Ἐλιακείμ	Ἐλιακίμ	ind.nt_itacism.eliakeim
+Ἐλιακίμ	Ἐλιακείμ	ind.nt_names_ei.eliakeim
 Ἐπιάλτης	Ἐφιάλτης	xref.follow
 Ἐρίφη	Ἐρίφα	xref.follow
 Ἐρξίης	Ἐρξείης	prec.lsj
 Ἐρύκα	Ἐρύκη	xref.follow
-Ἐσλεί	Ἐσλί	ind.nt_itacism.eslei
+Ἐσλί	Ἐσλεί	ind.nt_names_ei.eslei
 Ἑλλάνιος	Ἑλλήνιος	xref.follow
 Ἑρμουπολίτης	Ἑρμοπολίτης	xref.follow
 Ἑρμούπολις	Ἑρμόπολις	xref.follow
@@ -1980,9 +1987,10 @@ lemma	redirect	rule
 ἥττων	ἥσσων	xref.follow
 ἦρ	ἔαρ	prec.logeion_parse
 ἧσσον	ἥσσων	prec.logeion_parse
+Ἠλίας	Ἠλείας	ind.nt_names_ei.eleias
 Ἠπιδανός	Ἀπιδανός	xref.follow
-Ἡλίας	Ἠλίας	xref.follow
-Ἡλεί	Ἡλί	ind.nt_itacism.elei
+Ἡλί	Ἡλεί	ind.nt_names_ei.elei
+Ἡλίας	Ἠλείας	ind.nt_names_ei.eleias
 Ἡρώδης	Ἡρῴδης	xref.follow
 Ἡσαΐας	Ἠσαΐας	ind.hesaias
 ἰήσιμος	ἰάσιμος	prec.logeion_parse
@@ -2014,15 +2022,18 @@ lemma	redirect	rule
 ἵστωρ	ἴστωρ	xref.follow
 ἶθαρ	εἶθαρ	prec.lsj
 ἶσος	ἴσος	xref.follow
+Ἰάϊρος	Ἰάειρος	ind.nt_names_ei.iaeiros
 Ἰήλυσος	Ἰάλυσος	xref.follow
 Ἰήσων	Ἰάσων	xref.follow
+Ἰεριχώ	Ἰερειχώ	ind.nt_names_ei.iereicho
 Ἰησονίδης	Ἰασονίδης	xref.follow
 Ἰθωμάτας	Ἰθωμήτας	xref.follow
 Ἰλισσός	Ἱλισός	xref.follow
 Ἰσαγόρης	Ἰσαγόρας	names.attic
 Ἰσκαριώτης	Ἰσκαριώθ	ind.iskariotes
 Ἰψός	Ἴψος	xref.follow
-Ἰωρείμ	Ἰωρίμ	ind.nt_itacism.ioreim
+Ἰωρίμ	Ἰωρείμ	ind.nt_names_ei.ioreim
+Ἰωσίας	Ἰωσείας	ind.nt_names_ei.ioseias
 Ἱερουσαλήμ	Ἱεροσόλυμα	ind.hierousalem
 Ἱππίης	Ἱππίας	xref.follow
 Ἴων	Ἴωνες	ind.iones
@@ -2100,6 +2111,7 @@ lemma	redirect	rule
 ὅπερ	ὅσπερ	xref.follow
 ὅσα	ὅσος	prec.logeion_parse
 Ὀβριάρεως	Βριάρεως	xref.follow
+Ὀζίας	Ὀζείας	ind.nt_names_ei.ozeias
 Ὀνάσιμος	Ὀνήσιμος	xref.follow
 Ὀνάτας	Ὀνήτης	xref.follow
 Ὀρνειαί	Ὀρνεαί	xref.follow

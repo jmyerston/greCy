@@ -59,12 +59,12 @@ the last column) and is applied to the tables and the gold standard.
 | Παίων | Παίονες | the LSJ ethnic entry is plural | 8 Dec 2026 | `ind.paiones` |
 | Ἱερουσαλήμ | Ἱεροσόλυμα | one city, one lemma, as the gold has it | 8 Dec 2026 | `ind.hierousalem` |
 | Μαριάμ | Μαρία | one name, as the gold has it | 8 Dec 2026 | `ind.mariam` |
-| Δαυείδ | Δαυίδ | NT name with no dictionary entry: the gold's spelling | 8 Dec 2026 | `ind.daueid` |
+| Δαυίδ | Δαυείδ | NT name with no dictionary entry; ει headword as attested (first ruled Δαυίδ, as the gold) | 8 Dec 2026 | `ind.daueid` |
 | Ἡσαΐας | Ἠσαΐας | NT name with no dictionary entry: the gold's spelling | 8 Dec 2026 | `ind.hesaias` |
 | Ἰσκαριώτης | Ἰσκαριώθ | NT name with no dictionary entry: the gold's lemma | 8 Dec 2026 | `ind.iskariotes` |
 | ἐπείρομαι | ἐπέρομαι | Ionic verb under the Attic one | 8 Dec 2026 | `ind.epeiromai` |
 | Σαδδουκαῖος | Σαδδουκαῖοι | LSJ has only the plural (ethnonyms as the dictionary writes them) | 8 Dec 2026 | `ind.saddoukaios` |
-| Βενιαμείν, Ἐλιακείμ, Μελχεί, Ἡλεί, Ἐσλεί, Σεμεείν, Νηρεί, Ἀδδεί, Ἰωρείμ, Ἀδμείν, Ἀρνεί, Σαλείμ, Λευείς, Ἀντείπας | Βενιαμίν, Ἐλιακίμ, Μελχί, Ἡλί, Ἐσλί, Σεμεΐν, Νηρί, Ἀδδί, Ἰωρίμ, Ἀδμίν, Ἀρνί, Σαλίμ, Λευί, Ἀντίπας | Semitic NT names take ι, not ει, the Nestle-Aland convention; ει spellings are lookup surface forms (27 added) | 8 Dec 2026 | `ind.nt_itacism.*` |
+| Δαυίδ, Πιλᾶτος, Ἠλίας, Ἰεριχώ, Νεφθαλίμ, Ἰάϊρος, Ὀζίας, Ἰωσίας, Ἀχίμ, Χοραζίν, Γεθσημανί, Κίς, Λευί, Ἐλιακίμ, Βενιαμίν, Ἀντίπας | Δαυείδ, Πειλᾶτος, Ἠλείας, Ἰερειχώ, Νεφθαλείμ, Ἰάειρος, Ὀζείας, Ἰωσείας, Ἀχείμ, Χοραζείν, Γεθσημανεί, Κείς, Λευεί, Ἐλιακείμ, Βενιαμείν, Ἀντείπας | Semitic NT names keep the text's ει in the headword wherever it is attested in the corpus (also Μελχεί, Ἡλεί, Ἐσλεί, Σεμεείν, Νηρεί, Ἀδδεί, Ἰωρείμ, Ἀδμείν, Ἀρνεί, Σαλείμ, Λευείς, which the gold already had); the ι spellings are lookup surface forms. Replaces the same day's Nestle-Aland ι choice | 8 Dec 2026 | `ind.nt_names_ei.*`, `ind.daueid` |
 | χράομαι | χράω | LSJ and Bailly have only a bare pointer to χράω (bare stubs are followed); stated here because LSJ's headword list counts χράομαι as a full entry | 8 Dec 2026 | `ind.chraomai` |
 | ἰδού | ὁράω | imperative of ὁράω | 8 Dec 2026 | `prec.logeion_parse` (person_parses) |
 | ἐπειδάν | ἐπεί | Logeion's parse | 8 Dec 2026 | `prec.logeion_parse` (person_parses) |

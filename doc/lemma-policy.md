@@ -181,12 +181,14 @@ pointer depends on what kind of pointer it is.
   plural goes under the singular (`xref.names_plural`: Γέται → Γέτης).
   Where LSJ has a plural ethnic entry, the singular goes under it too (8 Dec 2026: Ἴων →
   Ἴωνες, Παίων → Παίονες; Σαδδουκαῖος → Σαδδουκαῖοι).
-* **NT names with no dictionary entry follow the gold** (8 Dec 2026): Δαυίδ, Ἠσαΐας, Ἰσκαριώθ;
+* **NT names with no dictionary entry follow the gold** (8 Dec 2026): Δαυείδ (ει, see below), Ἠσαΐας, Ἰσκαριώθ;
   Ἱερουσαλήμ and Μαριάμ are merged into Ἱεροσόλυμα and Μαρία.
-* **Semitic NT names are spelled with ι, not ει, as in Nestle-Aland** (8 Dec 2026):
-  Βενιαμίν, Ἐλιακίμ, Μελχί, Λευί, Ἀντίπας, Πιλᾶτος, Ἠλίας (`ind.nt_itacism.*`). The ει spellings
-  of the PROIEL text (Βενιαμείν, Πειλᾶτος) are added to the lookup table as surface forms of
-  the ι headword. There is no spelling-lenient matching (ει = ι) anywhere in the lemmatizer.
+* **Semitic NT names keep the ει of the text in the headword, consistently, wherever the ει
+  spelling is attested in the corpus** (8 Dec 2026; greCy is for classical Greek, so the
+  PROIEL text's spelling wins over Nestle-Aland's ι): Δαυείδ, Πειλᾶτος, Ἠλείας, Ἰερειχώ,
+  Λευεί, Βενιαμείν, Ἐλιακείμ ... (27 names, `ind.nt_names_ei.*`, `ind.daueid`). The ι spellings
+  (Δαυίδ, Πιλᾶτος, Βενιαμίν) are surface forms of the ει headword in the lookup table. There is
+  no spelling-lenient matching (ει = ι) anywhere in the lemmatizer.
 * **Names are matched exactly**: a name is never respelled by accent, breathing or diaeresis
   alone; only an ending changed by declension may move the accent (see
   [lemmatizer.md](lemmatizer.md)).

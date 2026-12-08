@@ -97,6 +97,31 @@ def _acute(s: str) -> str:
     return _ud.normalize("NFC", _ud.normalize("NFD", s).replace(_GRAVE, _ACUTE))
 
 
+def _name_form(token: Token) -> str:
+    """A name form as a lemma is written: the token's NORM (spaCy grc lex_attrs: grave -> acute,
+    the second accent an enclitic throws back dropped, Ὀνήσιλός τις -> ὀνήσιλος) with the
+    capital of the text restored. Where NORM is some other word (a lexeme_norm table entry),
+    or spaCy's grc NORM is the plain lowercase form, only grave -> acute applies."""
+    text = token.text
+    norm = token.norm_
+    if norm and norm != text.lower() and _fold(norm) == _fold(text).lower():
+        if text[:1].isupper():
+            norm = _ud.normalize("NFC", _ud.normalize("NFD", norm)[:1].upper() + _ud.normalize("NFD", norm)[1:])
+        return norm
+    return _acute(text)
+
+
+def _units(s: str) -> list:
+    """A word as (letter, diacritics) pairs, grave as acute, for comparing spellings."""
+    out = []
+    for c in _ud.normalize("NFD", s).replace(_GRAVE, _ACUTE):
+        if _ud.combining(c) and out:
+            out[-1] = (out[-1][0], out[-1][1] + c)
+        else:
+            out.append((c, ""))
+    return [(b, "".join(sorted(m))) for b, m in out]
+
+
 # A native Greek word ends in a vowel, ν, ρ, ς, ξ or ψ (κ only in οὐκ/ἐκ, which are not names).
 _GREEK_FINALS = set("αεηιουωνρσξψ")
 
@@ -179,7 +204,7 @@ class NameRules:
             if lemma and lemma != string and lemma[:1].isupper() and _foreign_ending(lemma):
                 return self.settle(lemma)  # the lookup table's own foreign name (Μολόχ -> Μόλοχ)
             known = self.candidates(token, string)  # the index spelling of a known name, no rules
-            return self.settle(known[0] if known else _acute(string))
+            return self.settle(known[0] if known else _name_form(token))
         if lemma and lemma[:1].isupper() and lemma != string:
             return self.settle(lemma)
         new = self.candidates(token, lemma)
@@ -200,7 +225,7 @@ class NameRules:
         known place in -α/-η rather than to a masculine ethnic or adjective (Πυθίη -> Πυθία, not
         Πύθιος; Ἰουδαίας -> Ἰουδαία, not Ἰουδαῖος). A name is never respelled by accent,
         breathing or diaeresis alone."""
-        form = _acute(string)
+        form = _name_form(token)
         if form in self._index:
             indeclinable = ((self.protect_indeclinable and not token.morph.get("Case"))
                             or (self.foreign_endings and _foreign_ending(string)))
@@ -226,8 +251,8 @@ class NameRules:
         exc = self._exc.get(string) or self._exc.get(_acute(string))
         if exc:
             return list(exc)
-        if unlemmatized and _acute(string) in self._index:  # an attested spelling stays (Αἰάκης)
-            return [_acute(string)]
+        if unlemmatized and _name_form(token) in self._index:  # an attested spelling stays (Αἰάκης)
+            return [_name_form(token)]
         if self.protect_indeclinable and not token.morph.get("Case"):
             return []  # indeclinable: no Greek endings
         if self.foreign_endings and _foreign_ending(string):
@@ -251,27 +276,42 @@ class NameRules:
         return names[0]
 
     def _apply_rules(self, string: str, token: Token) -> list:
-        """Names from the suffix rules. Only a changed ending is matched against the index
-        without diacritics, because the accent moves with the ending (Φιλίππου -> Φίλιππος,
-        Περικλέους -> Περικλῆς); the stem's letters and breathing must match, and the form
-        itself counts only when spelled exactly as a known name (no respelling by accent)."""
+        """Names from the suffix rules. A changed ending is matched against the index without
+        diacritics, because the accent moves with the ending (Φιλίππου -> Φίλιππος, Περικλέους ->
+        Περικλῆς). A rule whose output differs from the form only in diacritics (the dative
+        Μαλήνῃ -> Μαλήνη) gives a name only if the stem before the ending is spelled exactly as
+        in the form; the form itself counts only when spelled exactly as a known name."""
         a = _fold(string)
         feats = set(str(f) for f in token.morph)
         groups = [rules for need, rules in self._groups if need <= feats]
-        cands = []
+        cands, same_j = [], {}
         for j in range(len(a)):  # longest matching suffix first
             for rules in groups:
                 for new in rules.get(a[j:], ()):
-                    if a[:j] + new != a:
-                        cands.append(a[:j] + new)
-            if cands and (not self.backoff or any(self._name(c, string) for c in cands)):
+                    c = a[:j] + new
+                    if c == a:
+                        same_j.setdefault(c, j)
+                    else:
+                        cands.append(c)
+            found = cands + [c for c in same_j if self._same_stem(c, token, same_j[c])]
+            if found and (not self.backoff or any(self._name(c, string) for c in found)):
                 break
         out = [n for n in (self._name(c, string) for c in dict.fromkeys(cands)) if n]
-        form = _acute(string)
+        for c, j in same_j.items():
+            n = self._same_stem(c, token, j)
+            if n and n not in out:
+                out.append(n)
+        form = _name_form(token)
         if form in self._index and form not in out:
             out.append(form)
         return out
 
+    def _same_stem(self, key: str, token: Token, j: int):
+        """The known name for key if its first j letters carry the form's own diacritics."""
+        n = self._name(key, token.text)
+        if n and _units(n)[:j] == _units(_name_form(token))[:j]:
+            return n
+        return None
 
 # ---------------------------------------------------------------------------------------------
 # Morpheus step. For each token it picks, among the analyses of the pure-Python Morpheus port
