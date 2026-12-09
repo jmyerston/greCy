@@ -19,7 +19,6 @@ records, and write their results into a greCy checkout.
 | `grc_lemma_rules_groups.json` | `{"propn": [[rule_set, [Feat=Val, ...]], ...]}` | 46 groups | Which rule sets apply to which case/number/gender |
 | `grc_lemma_redirect.json` | `{lemma: lemma}` | 2,180 lemmata | Step 5: fallback lemmata through the rule file (optional table; rebuild with greCy-tools' `build_lemma_redirect.py` after rule-file changes) |
 | `grc_lexeme_norm.json` | `{form: norm}` | 3,527 | Token norms (`[initialize.lookups]`) |
-| `grc_propn_attic.tsv` | name → Attic name, with source | | Record of the Ionic → Attic name respellings |
 
 ## The lookup table
 
@@ -89,7 +88,8 @@ greCy-tools' `lemma_lookup/grecy_tables/build_propn_rule_tables.py`:
   Logeion and the capitalised lemmas of the lookup table, each spelled as the highest authority
   spells it;
 * the `propn` exceptions are training forms that the rules get wrong, hand entries (gods,
-  indeclinable months) and the Attic spelling of names (`grc_propn_attic.tsv`).
+  indeclinable months) and the Attic spelling of names (greCy-tools'
+  `lemma_lookup/grecy_tables/grc_propn_attic.tsv`).
 
 The script keeps the non-name keys of the exception table when it rewrites it.
 
