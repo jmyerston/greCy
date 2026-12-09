@@ -40,6 +40,25 @@ The small (`_sm`) models do not use Morpheus (`morpheus = false`): they lemmatiz
 
 ikelos and the Morpheus stem library it bundles are licensed under MPL-2.0.
 
+#### Held-out lemma test
+
+The look-up table is large (1.2 million forms) and partly built from GLAUx, which contains the UD-PROIEL texts, so the lemma score on the UD-PROIEL test set is optimistic. The held-out test measures the lemmatizer on texts that neither the tables nor the training data contain:
+
+```
+python -m weasel assets
+python -m weasel run heldout        # heldout-build, heldout-tag, heldout-eval
+```
+
+The default test set is [PapyGreek](https://github.com/papygreek/papygreek-treebanks) (documentary papyri, 3rd c. BCE – 6th c. CE; CC BY-SA 4.0), fetched as an asset and not stored here. Documentary papyri are absent from GLAUx and from the UD treebanks, so the shipped tables are used as they are. The test uses the editor's regularised layer (`form_reg`, `lemma_reg`); editorial sigla are removed from the forms, and gaps and letter numerals are left out.
+
+- `heldout-build` prepares each unit in `corpus/heldout/UNIT/`: the gold sentences (`gold.conllu`), the lemma tables, and the training split from which the lemmatizer learns its Morpheus tables. The gold lemmata of another treebank follow other conventions (PapyGreek follows Perseus practice), so they are converted to greCy's: homonym digits removed, spelling as in LSJ, Bailly or LGPN, names capitalised and in their Attic spelling, and, if present, the headword decisions of the lemma rule file (greCy-tools `validate_lemmas.py --conllu corpus/heldout/UNIT/gold_raw.conllu --out DIR/validate_UNIT`, passed as `heldout_gold_maps`; for example εἶπον → λέγω). The original lemma is kept as `RawLemma=` and scored too.
+- `heldout-tag` tags the gold sentences with `heldout_model` (gold tokenization, its lemmatizers left out).
+- `heldout-eval` runs the lemmatizer of `scripts/custom_functions.py` and writes `metrics/heldout/UNIT.json` and `metrics/heldout/summary.md`. The score is spaCy's `lemma_acc` (exact match on every token). Also reported: the look-up table alone, words whose form is not in the training split, and the raw gold.
+
+Other units (`scripts/heldout/units.json`, chosen with `heldout_units`): `ptnk` (UD-PTNK, Septuagint Genesis and Ruth), and `nt`, `herodotus` and single NT books from UD-PROIEL. These texts are in the tables, so for them `heldout-build` rebuilds the tables without them: GLAUx without their documents and without any sentence sharing a five-word sequence with them (quotations), the look-up table without forms attested only there, and the proper-noun and Morpheus tables from the training split without them. This needs the GLAUx dump (`grecy_tools`: a greCy-tools checkout with `data/glaux_bundle/*.tsv.gz` and `data/lexica`). The tagger is not retrained, so for UD-PROIEL texts only the dev and test sentences are unseen by it (reported separately).
+
+The released models always ship the complete tables; the held-out test is the leak-free measurement.
+
 
 ### Installation
 

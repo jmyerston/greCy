@@ -37,6 +37,18 @@ vars:
   # extra flags for `gh release create` (empty for a final release)
   release_flags: ""
   gpu: 0
+  # held-out lemma test (scripts/heldout): the trained pipeline whose tagger is used, the units to
+  # hold out (scripts/heldout/units.json; e.g. "papygreek ptnk nt herodotus"), and a greCy-tools checkout
+  # with its lexica and the GLAUx dump (data/glaux_bundle/*.tsv.gz, not in git)
+  heldout_model: "training/transformer/proiel/model-best"
+  heldout_units: "papygreek"
+  grecy_tools: "../greCy-tools"
+  # headword decisions for another treebank's gold lemmata, from the lemma rule file: greCy-tools'
+  # validate_lemmas.py --conllu corpus/heldout/UNIT/gold_raw.conllu --out <this>/validate_UNIT (optional)
+  heldout_gold_maps: "../greCy-tools/data/logeion_check"
+  papygreek_ref: "main"
+  treebank_ptnk: "UD_Ancient_Greek-PTNK"
+  ptnk_ref: "r2.17"
 
 # These are the directories that the project needs. The project CLI will make
 # sure that they always exist.
@@ -52,6 +64,23 @@ assets:
 
  - dest: 'assets/${vars.vectors_lg}'
    url: 'https://zenodo.org/record/5733373/files/grc_floret_cbow_nn2_xn10_b200k_dim300.floret'
+
+ - dest: 'assets/${vars.treebank_ptnk}/grc_ptnk-ud-train.conllu'
+   url: 'https://raw.githubusercontent.com/UniversalDependencies/${vars.treebank_ptnk}/${vars.ptnk_ref}/grc_ptnk-ud-train.conllu'
+   description: 'Ancient Greek PTNK UD treebank (Septuagint: Genesis, Ruth), CC BY-SA 4.0; gold for the held-out lemma test'
+
+ - dest: 'assets/${vars.treebank_ptnk}/grc_ptnk-ud-dev.conllu'
+   url: 'https://raw.githubusercontent.com/UniversalDependencies/${vars.treebank_ptnk}/${vars.ptnk_ref}/grc_ptnk-ud-dev.conllu'
+
+ - dest: 'assets/${vars.treebank_ptnk}/grc_ptnk-ud-test.conllu'
+   url: 'https://raw.githubusercontent.com/UniversalDependencies/${vars.treebank_ptnk}/${vars.ptnk_ref}/grc_ptnk-ud-test.conllu'
+
+ - dest: 'assets/papygreek'
+   git:
+     repo: 'https://github.com/papygreek/papygreek-treebanks'
+     branch: '${vars.papygreek_ref}'
+     path: 'documentary'
+   description: 'PapyGreek Treebanks v3.0 (documentary papyri; CC BY-SA 4.0): gold for the held-out lemma test (default unit). Commit used for the README numbers: 0e5139b'
 
 
 workflows:
@@ -78,6 +107,10 @@ workflows:
     - pack-transformer-proiel
     - pack-transformer-perseus
     - pack-transformer-ner
+  heldout:
+    - heldout-build
+    - heldout-tag
+    - heldout-eval
 
 commands:
 
@@ -418,6 +451,36 @@ commands:
   #     - "training/lemmatizer/greCy_lemmatizer/model-best"
   #   outputs_no_cache:
   #     - "packages/${vars.pack_name_grecy}_trf-${vars.package_version}/dist/grc_${vars.pack_name_grecy}config_trf-${vars.package_version}.tar.gz"
+
+## Held-out lemma test (leak-free; see README "Held-out lemma test")
+
+  - name: heldout-build
+    help: "Prepare the held-out units (${vars.heldout_units}): gold sentences (other treebanks' lemmata converted to greCy's convention) and their lemma tables (shipped tables for PapyGreek; for units inside the tables, the tables rebuilt without them and without texts quoting them)"
+    script:
+      - "python scripts/heldout/build_heldout.py --units ${vars.heldout_units} --glaux ${vars.grecy_tools}/data/glaux_bundle --grecy-tools ${vars.grecy_tools} --gold-maps ${vars.heldout_gold_maps}"
+    deps:
+      - "assets/${vars.treebank_proiel}/${vars.train_name_proiel}.conllu"
+      - "assets/papygreek"
+      - "data/lookup_normalization/grc_lemma_lookup.json"
+      - "data/lookup_normalization/grc_lemma_exc.json"
+      - "scripts/heldout/units.json"
+      - "scripts/heldout/build_heldout.py"
+
+  - name: heldout-tag
+    help: "Tag the held-out gold sentences with ${vars.heldout_model} (gold tokenization, its lemmatizers left out)"
+    script:
+      - "python scripts/heldout/tag_heldout.py ${vars.heldout_model} --units ${vars.heldout_units} --gpu-id ${vars.gpu}"
+    deps:
+      - "${vars.heldout_model}"
+
+  - name: heldout-eval
+    help: "Lemmatize the held-out units with the held-out tables and score them: metrics/heldout/UNIT.json and metrics/heldout/summary.md"
+    script:
+      - "python scripts/heldout/eval_heldout.py --units ${vars.heldout_units}"
+    deps:
+      - "scripts/custom_functions.py"
+    outputs:
+      - "metrics/heldout/summary.md"
 
 ## Publishing to GitHub
 
