@@ -1,13 +1,20 @@
 # The lemmatizer
 
-greCy has a single lemmatizer component, `lemmatizer`, defined in `scripts/custom_functions.py`.
-It is built the way spaCy builds its own language-specific lemmatizers (Spanish, Modern Greek,
-Catalan, French): a subclass of `spacy.pipeline.Lemmatizer`, registered for Ancient Greek
+greCy has a single lemmatizer component, `grecy_lemmatizer`, defined in
+`scripts/custom_functions.py`. It is built the way spaCy builds its own language-specific
+lemmatizers (Spanish, Modern Greek, Catalan, French): a subclass of `spacy.pipeline.Lemmatizer`, registered for Ancient Greek
 (`grc`), running in `rule` mode, and reading standard spaCy lookup tables (see
 [lemma-tables.md](lemma-tables.md)). It sits after the tagger and morphologizer, because it
 uses the part of speech (UPOS) and morphological features they predict:
 
-    ... morphologizer, tagger, parser, lemmatizer ...
+    ... morphologizer, tagger, parser, grecy_lemmatizer ...
+
+Its name is its own, so spaCy's standard `lemmatizer` stays available for Ancient Greek and the
+two can run in one pipeline, for example spaCy's lookup lemmatizer on the shipped table before
+greCy's (set `overwrite = true` on `grecy_lemmatizer` for it to replace the lookup lemmas):
+
+    nlp.add_pipe("lemmatizer", config={"mode": "lookup"})
+    nlp.add_pipe("grecy_lemmatizer", config={"overwrite": True})
 
 ## Order of the steps
 
@@ -91,7 +98,7 @@ lemmatizer (`lemma_rules`, `lemma_rules_groups`), and checked against a list of 
 
 ## Options
 
-Set in the `[components.lemmatizer]` block of a config file:
+Set in the `[components.grecy_lemmatizer]` block of a config file:
 
 | Option | Default | Meaning |
 |---|---|---|

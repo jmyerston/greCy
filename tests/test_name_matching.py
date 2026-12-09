@@ -82,7 +82,7 @@ def test_place_before_ethnic(names, vocab):
 @pytest.fixture(scope="module")
 def shipped():
     nlp = spacy.blank("grc")
-    nlp.add_pipe("lemmatizer", config={"morpheus": False})
+    nlp.add_pipe("grecy_lemmatizer", config={"morpheus": False})
     nlp.initialize()
     return nlp
 
@@ -94,4 +94,4 @@ def shipped():
 def test_nt_names_ei(shipped, form, lemma):
     # Semitic NT names: ει headword where attested; the ι spelling is a surface form (Dec 8)
     doc = Doc(shipped.vocab, words=[form], pos=["PROPN"], morphs=["Case=Nom|Gender=Masc|Number=Sing"])
-    assert shipped.get_pipe("lemmatizer")(doc)[0].lemma_ == lemma
+    assert shipped.get_pipe("grecy_lemmatizer")(doc)[0].lemma_ == lemma

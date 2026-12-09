@@ -13,7 +13,7 @@ import custom_functions as cf  # noqa: E402,F401
 
 def make(redirect=None, lookup=None):
     nlp = spacy.blank("grc")
-    lem = nlp.add_pipe("lemmatizer", config={"morpheus": False})
+    lem = nlp.add_pipe("grecy_lemmatizer", config={"morpheus": False})
     lk = Lookups()
     for t in ("lemma_index", "lemma_rules", "lemma_rules_groups"):
         lk.add_table(t, {})
@@ -27,7 +27,7 @@ def make(redirect=None, lookup=None):
 
 def lemma(nlp, word, pos="NOUN"):
     doc = Doc(nlp.vocab, words=[word], pos=[pos], morphs=["Case=Nom|Number=Sing"])
-    return nlp.get_pipe("lemmatizer")(doc)[0].lemma_
+    return nlp.get_pipe("grecy_lemmatizer")(doc)[0].lemma_
 
 
 def test_fallback_lemma_is_redirected():
@@ -50,7 +50,7 @@ def test_no_table_no_change():
 
 def test_shipped_table_is_found():
     nlp = spacy.blank("grc")
-    lem = nlp.add_pipe("lemmatizer", config={"morpheus": False})
+    lem = nlp.add_pipe("grecy_lemmatizer", config={"morpheus": False})
     lem.initialize()
     assert lem.lookups.has_table("lemma_redirect")
     assert lem.redirect("Ἱερουσαλήμ") == "Ἱεροσόλυμα"

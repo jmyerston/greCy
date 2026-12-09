@@ -13,14 +13,14 @@ import custom_functions as cf  # noqa: E402,F401
 @pytest.fixture(scope="module")
 def nlp():
     nlp = spacy.blank("grc")
-    nlp.add_pipe("lemmatizer", config={"morpheus": False})
+    nlp.add_pipe("grecy_lemmatizer", config={"morpheus": False})
     nlp.initialize()
     return nlp
 
 
 def lemma(nlp, word, pos, morph):
     doc = Doc(nlp.vocab, words=[word], pos=[pos], morphs=[morph])
-    return nlp.get_pipe("lemmatizer")(doc)[0].lemma_
+    return nlp.get_pipe("grecy_lemmatizer")(doc)[0].lemma_
 
 
 @pytest.mark.parametrize("word,pos,morph,expected", [

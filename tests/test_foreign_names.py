@@ -28,14 +28,14 @@ def test_greek_ending(word):
 @pytest.fixture(scope="module")
 def lemmatizer():
     nlp = spacy.blank("grc")
-    nlp.add_pipe("lemmatizer", config={"morpheus": False})
+    nlp.add_pipe("grecy_lemmatizer", config={"morpheus": False})
     nlp.initialize()
     return nlp
 
 
 def lemma(nlp, word, morph="Case=Nom|Gender=Masc|Number=Sing"):
     doc = Doc(nlp.vocab, words=[word], pos=["PROPN"], morphs=[morph])
-    return nlp.get_pipe("lemmatizer")(doc)[0].lemma_
+    return nlp.get_pipe("grecy_lemmatizer")(doc)[0].lemma_
 
 
 @pytest.mark.parametrize("word,expected", [
@@ -63,6 +63,6 @@ def test_egyptian_months_self_map(lemmatizer, month):
 
 def test_switch_off(lemmatizer):
     nlp = spacy.blank("grc")
-    nlp.add_pipe("lemmatizer", config={"morpheus": False, "foreign_endings": False})
+    nlp.add_pipe("grecy_lemmatizer", config={"morpheus": False, "foreign_endings": False})
     nlp.initialize()
     assert lemma(nlp, "Ἀτάδ") != "Ἀτάδ"

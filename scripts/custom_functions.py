@@ -1,7 +1,7 @@
 """greCy custom code: the Ancient Greek lemmatizer and its lookup tables.
 
 The lemmatizer follows spaCy's language-specific lemmatizers (spacy/lang/es, el, ca, fr): one
-component, registered for Ancient Greek as "lemmatizer", that subclasses spacy.pipeline.Lemmatizer
+component, registered for Ancient Greek as "grecy_lemmatizer", that subclasses spacy.pipeline.Lemmatizer
 and works in "rule" mode. Its tables are the standard spaCy tables, one file per table, named
 as in spacy-lookups-data (grc_<table>.json[.gz] in data/lookup_normalization) and registered for
 the language "grc", so spacy.lookups.load_lookups("grc", ...) and the lemmatizer's own
@@ -482,7 +482,7 @@ class MorpheusModel:
         """Learn the tables from the gold docs of the training corpus (``get_examples``).
 
         Known lemma spellings also come from the lookup lemmatizer's table, when the pipeline has
-        one (``nlp.get_pipe("lemmatizer")``) or one is passed as ``lookups``.
+        one (spaCy's own ``lemmatizer``, e.g. in lookup mode) or one is passed as ``lookups``.
         """
         if get_examples is None:
             return
@@ -623,7 +623,7 @@ class AncientGreekLemmatizer(Lemmatizer):
     """Ancient Greek lemmatizer: spaCy's Lemmatizer, mode "rule", with the steps described at
     the top of this file (lookup, Morpheus, names)."""
 
-    def __init__(self, vocab, model=None, name: str = "lemmatizer", *, mode: str = "rule",
+    def __init__(self, vocab, model=None, name: str = "grecy_lemmatizer", *, mode: str = "rule",
                  overwrite: bool = False, scorer: Optional[Callable] = lemmatizer_score,
                  morpheus: bool = True, min_convention_forms: int = 3,
                  use_lookup_tiebreak: bool = True, lookup_weight: float = 2.0,
@@ -735,7 +735,7 @@ class AncientGreekLemmatizer(Lemmatizer):
 
 
 @AncientGreek.factory(
-    "lemmatizer",
+    "grecy_lemmatizer",
     assigns=["token.lemma"],
     default_config={
         "model": None, "mode": "rule", "overwrite": False,

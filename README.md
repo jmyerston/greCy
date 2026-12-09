@@ -24,7 +24,7 @@ For most annotation work, `grc_proiel_trf` is a better choice than a general-pur
 
 After having tested spaCy's built-in neural lemmatizer and lookup tables, I have decided to integrate into greCy, Morpheus, the Perseus morphological analyser, through [ikelos](https://github.com/jmyerston/ikelos), a pure-Python port.
 
-greCy has one lemmatizer component, `lemmatizer`, built like spaCy's own language lemmatizers (Spanish, Modern Greek, Catalan, French): a subclass of spaCy's `Lemmatizer`, registered for Ancient Greek (`grc`), in `rule` mode. For each word it takes, in order:
+greCy has one lemmatizer component, `grecy_lemmatizer`, built like spaCy's own language lemmatizers (Spanish, Modern Greek, Catalan, French): a subclass of spaCy's `Lemmatizer`, registered for Ancient Greek (`grc`), in `rule` mode. For each word it takes, in order:
 
 1. the lemma of the greCy look-up table (`lemma_lookup`);
 2. the Morpheus analysis that best fits the part of speech and morphology predicted by the model, with its lemma mapped to the conventions of the treebank the model was trained on (for example εἶπον → λέγω); the look-up lemma breaks ties and is kept for words Morpheus does not know;
